@@ -1,0 +1,111 @@
+================================================================================
+Loading dataset...
+Dataset loaded successfully.
+Shape: (9000, 17)
+Columns: ['Field', 'Career', 'GPA', 'Extracurricular_Activities', 'Internships', 'Projects', 'Leadership_Positions', 'Field_Specific_Courses', 'Research_Experience', 'Coding_Skills', 'Communication_Skills', 'Problem_Solving_Skills', 'Teamwork_Skills', 'Analytical_Skills', 'Presentation_Skills', 'Networking_Skills', 'Industry_Certifications']
+================================================================================
+Categorical features: ['Field']
+Numeric features: ['GPA', 'Extracurricular_Activities', 'Internships', 'Projects', 'Leadership_Positions', 'Field_Specific_Courses', 'Research_Experience', 'Coding_Skills', 'Communication_Skills', 'Problem_Solving_Skills', 'Teamwork_Skills', 'Analytical_Skills', 'Presentation_Skills', 'Networking_Skills', 'Industry_Certifications']
+Number of target classes: 90
+================================================================================
+Creating train/test split...
+Train shape: (7200, 16)
+Test shape : (1800, 16)
+================================================================================
+Taking stratified chunk from training set: 30%
+Chunk shape: (2160, 16)
+================================================================================
+Starting cross-validation on stratified chunk...
+
+--------------------------------------------------------------------------------
+Running model: Logistic Regression
+Completed: Logistic Regression
+Elapsed time     : 2.61 seconds
+Train Accuracy   : 0.1059
+CV Accuracy      : 0.0116
+Train F1 Weighted: 0.0947
+CV F1 Weighted   : 0.0106
+Overfit gap (Train F1 - CV F1): 0.0841
+--------------------------------------------------------------------------------
+Running model: Decision Tree
+Completed: Decision Tree
+Elapsed time     : 1.81 seconds
+Train Accuracy   : 0.1264
+CV Accuracy      : 0.0120
+Train F1 Weighted: 0.1213
+CV F1 Weighted   : 0.0067
+Overfit gap (Train F1 - CV F1): 0.1146
+--------------------------------------------------------------------------------
+Running model: Random Forest
+Completed: Random Forest
+Elapsed time     : 2.59 seconds
+Train Accuracy   : 0.9964
+CV Accuracy      : 0.0088
+Train F1 Weighted: 0.9964
+CV F1 Weighted   : 0.0077
+Overfit gap (Train F1 - CV F1): 0.9888
+--------------------------------------------------------------------------------
+Running model: Extra Trees
+Completed: Extra Trees
+Elapsed time     : 0.81 seconds
+Train Accuracy   : 0.9988
+CV Accuracy      : 0.0097
+Train F1 Weighted: 0.9988
+CV F1 Weighted   : 0.0085
+Overfit gap (Train F1 - CV F1): 0.9904
+--------------------------------------------------------------------------------
+Running model: KNN
+Completed: KNN
+Elapsed time     : 0.11 seconds
+Train Accuracy   : 1.0000
+CV Accuracy      : 0.0148
+Train F1 Weighted: 1.0000
+CV F1 Weighted   : 0.0141
+Overfit gap (Train F1 - CV F1): 0.9859
+--------------------------------------------------------------------------------
+Running model: Linear SVC
+Completed: Linear SVC
+Elapsed time     : 0.37 seconds
+Train Accuracy   : 0.0981
+CV Accuracy      : 0.0093
+Train F1 Weighted: 0.0739
+CV F1 Weighted   : 0.0073
+Overfit gap (Train F1 - CV F1): 0.0667
+--------------------------------------------------------------------------------
+Running model: RBF SVC
+Completed: RBF SVC
+Elapsed time     : 1.06 seconds
+Train Accuracy   : 0.5546
+CV Accuracy      : 0.0153
+Train F1 Weighted: 0.5566
+CV F1 Weighted   : 0.0142
+Overfit gap (Train F1 - CV F1): 0.5424
+--------------------------------------------------------------------------------
+Running model: Gradient Boosting
+Completed: Gradient Boosting
+Elapsed time     : 68.50 seconds
+Train Accuracy   : 1.0000
+CV Accuracy      : 0.0106
+Train F1 Weighted: 1.0000
+CV F1 Weighted   : 0.0101
+Overfit gap (Train F1 - CV F1): 0.9899
+--------------------------------------------------------------------------------
+
+Final ranked results:
+
+              Model  Train_Accuracy_Mean  CV_Accuracy_Mean  Train_F1_Weighted_Mean  CV_F1_Weighted_Mean  Overfit_Gap  Elapsed_Seconds
+            RBF SVC             0.554630          0.015278                0.556566             0.014214     0.542352         1.061404
+                KNN             1.000000          0.014815                1.000000             0.014077     0.985923         0.113662
+Logistic Regression             0.105903          0.011574                0.094651             0.010592     0.084059         2.608459
+  Gradient Boosting             1.000000          0.010648                1.000000             0.010131     0.989869        68.503165
+        Extra Trees             0.998843          0.009722                0.998844             0.008480     0.990364         0.811514
+      Random Forest             0.996412          0.008796                0.996409             0.007659     0.988750         2.586603
+         Linear SVC             0.098148          0.009259                0.073914             0.007252     0.066662         0.367298
+      Decision Tree             0.126389          0.012037                0.121299             0.006716     0.114583         1.809560
+
+================================================================================
+Cross-validation screening completed.
+Results CSV saved to : C:\PROJECTS\MINOR PROJECT\career_guidence_code\career_prediction\outputs\multi_model_cv_results_chunk.csv
+Results TXT saved to : C:\PROJECTS\MINOR PROJECT\career_guidence_code\career_prediction\outputs\multi_model_cv_results_chunk.txt
+Total script time    : 78.06 seconds
+================================================================================

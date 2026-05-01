@@ -1,0 +1,97 @@
+{
+  "doc_id": "handbook_2024",
+  "page_number": 34,
+  "blocks": [
+    {
+      "x0": 40.50412368774414,
+      "y0": 97.94972229003906,
+      "x1": 348.86334228515625,
+      "y1": 115.98971557617188,
+      "text": "Entry-level (0-2 years’ experience): These AI/ML professionals earn an annual salary of Rs. 4-8 \nlakhs."
+    },
+    {
+      "x0": 40.50412368774414,
+      "y0": 124.3497085571289,
+      "x1": 354.9906311035156,
+      "y1": 142.38970947265625,
+      "text": "Early career (2-5 years’ experience): These AI/ML professionals earn an annual salary of Rs. 8-15 \nlakhs."
+    },
+    {
+      "x0": 40.50412368774414,
+      "y0": 150.7497100830078,
+      "x1": 359.3137512207031,
+      "y1": 168.78970336914062,
+      "text": "Mid-career (5-10 years’ experience): These AI/ML professionals earn an annual salary of Rs. 15-30 \nlakhs."
+    },
+    {
+      "x0": 40.50412368774414,
+      "y0": 177.14968872070312,
+      "x1": 337.02996826171875,
+      "y1": 195.189697265625,
+      "text": "Experienced (10-15 years of experience): These highly experienced AI/ML professionals can \ncommand an annual salary ranging from Rs. 30-60 lakhs."
+    },
+    {
+      "x0": 40.50412368774414,
+      "y0": 203.5496826171875,
+      "x1": 360.1552734375,
+      "y1": 230.38967895507812,
+      "text": "Senior-level (15+ years of experience): These senior AI/ML professionals with extensive experience\n and leadership roles can earn an annual salary of Rs. 60 lakhs or more, depending on various \nfactors."
+    },
+    {
+      "x0": 6.670924186706543,
+      "y0": 366.0353088378906,
+      "x1": 64.34540557861328,
+      "y1": 380.4554748535156,
+      "text": "TOP RECRUITERS"
+    },
+    {
+      "x0": 244.0526580810547,
+      "y0": 51.31060028076172,
+      "x1": 378.4269104003906,
+      "y1": 65.73077392578125,
+      "text": "REMUNERATION/SALARY (INDICATIVE)"
+    },
+    {
+      "x0": 7.147759914398193,
+      "y0": 270.5667724609375,
+      "x1": 358.22900390625,
+      "y1": 305.6668395996094,
+      "text": "Note:  Above salary ranges are indicative and can vary significantly based on factors such as the specific\norganization, industry, and location (metro cities generally offer higher salaries), and the individual's skillset,\nexperience level, and qualifications. Moreover, specialized domains like computer vision, natural language\nprocessing, or deep learning can command higher salaries compared to general AI/ML roles."
+    },
+    {
+      "x0": 30.131874084472656,
+      "y0": 426.37091064453125,
+      "x1": 91.74296569824219,
+      "y1": 548.1781616210938,
+      "text": "Amazon\nMicrosoft\nSalesforce\nIBM\nNvidia\nAccenture\nTCS\nInfosys\nWipro\nHCL Technologies\nTech Mahindra\nFlipkart\nAdani Power"
+    },
+    {
+      "x0": 7.147759914398193,
+      "y0": 320.5087890625,
+      "x1": 376.6846008300781,
+      "y1": 338.2754821777344,
+      "text": "Note: Professionals with advanced degrees (e.g. Ph.D.) or those working in cutting-edge research & development\nroles may also command higher salaries than the ranges mentioned above."
+    },
+    {
+      "x0": 149.66282653808594,
+      "y0": 426.3631591796875,
+      "x1": 238.88816833496094,
+      "y1": 548.7526245117188,
+      "text": "Google \nMyntra\nPaytm\nUbisoft\nOla\nUber\nSwiggy\nZomato\nByju's\nFractal Analytics\nReliance Industries\nHotstar (Disney+ Hotstar)\nSamsung"
+    },
+    {
+      "x0": 278.5094299316406,
+      "y0": 426.3631591796875,
+      "x1": 353.6036376953125,
+      "y1": 548.7526245117188,
+      "text": "Apple \nMuSigma\nUpGrad\nGreyOrange\nQure.ai\nAther Energy\nOptum (UnitedHealth \nGroup)\nCargill\nDeloitte\nSiemens\nNovartis\nShell"
+    },
+    {
+      "x0": 12.530935287475586,
+      "y0": 584.9209594726562,
+      "x1": 353.6424865722656,
+      "y1": 599.6810302734375,
+      "text": "Copyright © EnrichMyCareer\n33\nSupported by: State Innovation and \nTransformation Aayog (SITA), Govt. of Assam"
+    }
+  ]
+}

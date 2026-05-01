@@ -1,0 +1,125 @@
+{
+  "doc_id": "volume2_complete",
+  "page_number": 206,
+  "blocks": [
+    {
+      "x0": 22.26609992980957,
+      "y0": 739.3218994140625,
+      "x1": 35.22610092163086,
+      "y1": 751.462890625,
+      "text": "644"
+    },
+    {
+      "x0": 41.7599983215332,
+      "y0": 43.47608947753906,
+      "x1": 195.50787353515625,
+      "y1": 58.76078796386719,
+      "text": "WHERE WILL YOU WORK"
+    },
+    {
+      "x0": 43.29999923706055,
+      "y0": 73.16310119628906,
+      "x1": 285.3760986328125,
+      "y1": 98.49390411376953,
+      "text": "Places of Work: You can work in the IT Department of \norganisations in a wide range of industries."
+    },
+    {
+      "x0": 43.150001525878906,
+      "y0": 111.23310852050781,
+      "x1": 287.0795593261719,
+      "y1": 149.26385498046875,
+      "text": "Work Environment: The work timings are typically 5 to \n6 days a week for 8 to 9 hours per day. Shift system is \napplicable."
+    },
+    {
+      "x0": 43.41999816894531,
+      "y0": 162.00306701660156,
+      "x1": 274.46478271484375,
+      "y1": 187.3306884765625,
+      "text": "Entrepreneurship: You can pursue freelancing in this \nprofession."
+    },
+    {
+      "x0": 43.630001068115234,
+      "y0": 196.6699981689453,
+      "x1": 260.03350830078125,
+      "y1": 207.36672973632812,
+      "text": "Opportunities for work exist for differently obied in this field."
+    },
+    {
+      "x0": 43.84000015258789,
+      "y0": 245.83407592773438,
+      "x1": 195.46327209472656,
+      "y1": 260.5679931640625,
+      "text": "WHERE WILL YOU STUDY?"
+    },
+    {
+      "x0": 42.63999938964844,
+      "y0": 270.2950744628906,
+      "x1": 326.31365966796875,
+      "y1": 295.80389404296875,
+      "text": "The course is offered by the Department of Computer Science. \nThis list of Institutes is indicative only"
+    },
+    {
+      "x0": 42.779998779296875,
+      "y0": 307.7330627441406,
+      "x1": 307.7716064453125,
+      "y1": 460.80389404296875,
+      "text": "GOVERNMENT INSTITUTES \nl . CR Rao Advanced Institute of Mathematics \nStatistics and Computer Science, Hyderabad, Telangana \n2. Ayya Nadar Janaki Ammal College, Sivakasi, Tamil Nadu \n3. Atma Ram Sanatan Dharma College, New Delhi \n4. Asutosh College, Kolkata, West Bengal \n5. Bhaskaracharya College of Applied Sciences, New Delhi \n6. College of Applied Science, Kundara Kallam, Kerala \n7. Government Engineering College, Bikaner, Rajasthan \n8. East Calcutta Girls College, Kolkata, West Bengal \n9. National Institute of Electronics & Information Technology \n(NIELIT), New Delhi"
+    },
+    {
+      "x0": 42.57960510253906,
+      "y0": 472.7330627441406,
+      "x1": 310.6186218261719,
+      "y1": 689.7330932617188,
+      "text": "PRIVATE INSTITUTES \n(Please check if Institute is affiliated and accredited \nwith UGC and AICTE before applying) \nl . Annai College of Arts and Science, Vilathur, Tamil Nadu \n2. AD Patel Institute of Technology, New Vallabh Nagar, \nGujarat \n3. All India Institute of Management Studies, Chennai, \nTamil Nadu \n4. Acropolis Institute of Management Studies and \nResearch, Indore, Madhya Pradesh \n5. Acharya Prafulla Chandra College, Kolkata, West Bengal \n6. Bapatla Engineering College, Bapatla, Andhra Pradesh \n7. Bonnie Foi College, Bhopal, Madhya Pradesh \n8. Birla Institute of Technology and Science, Pilani, Rajasthan \n9. Manipal Institute of Technology, Manipal, Karnataka \nl 0. Vellore Institute of Technology, Vellore, Tamil Nadu \nl l . Thapar University, Patiala, Punjab"
+    },
+    {
+      "x0": 42.86000061035156,
+      "y0": 702.2330932617188,
+      "x1": 292.12908935546875,
+      "y1": 727.9691162109375,
+      "text": "Information on Institute rankings is available at -\nhttps/ /www.nirfindia.org/Rankings/2023/Ranking.html"
+    },
+    {
+      "x0": 340.6099853515625,
+      "y0": 76.70606994628906,
+      "x1": 495.6481628417969,
+      "y1": 91.99076843261719,
+      "text": "EXPECTED GROWTH PATH"
+    },
+    {
+      "x0": 341.7799987792969,
+      "y0": 96.69306945800781,
+      "x1": 516.08203125,
+      "y1": 134.723876953125,
+      "text": "Help Desk Technician ➔ Administrator/ \nNetwork Administrator ➔ Systems \nArchitect/ Design Architect"
+    },
+    {
+      "x0": 332.760009765625,
+      "y0": 547.47607421875,
+      "x1": 535.620849609375,
+      "y1": 562.7608032226562,
+      "text": "EXAMPLE FROM THE FIELD ~"
+    },
+    {
+      "x0": 333.17529296875,
+      "y0": 566.8626708984375,
+      "x1": 552.6109619140625,
+      "y1": 645.5123901367188,
+      "text": "Billy Abbas is a Service Desk Analyst from \nLeeds, UK who has completed his bachelor \nof science (BS) in information technology. He \nwas also among the SDI best Service desk \nanalyst finalists. He is currently affiliated with \nthe Leeds Beckett University.*"
+    },
+    {
+      "x0": 332.8904113769531,
+      "y0": 656.601318359375,
+      "x1": 553.32275390625,
+      "y1": 696.1590576171875,
+      "text": "Source: https://www.servicedeskinstitute.com \n/we-had-a-chat-to-our-service-desk-a na lys \nt-of-the-year-2020-finalists/"
+    },
+    {
+      "x0": 333.5799865722656,
+      "y0": 704.985107421875,
+      "x1": 538.6006469726562,
+      "y1": 726.7387084960938,
+      "text": "*The above information is for training purposes only \nand will not be used for any commercial gains"
+    }
+  ]
+}

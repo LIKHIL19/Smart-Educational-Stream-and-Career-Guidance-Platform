@@ -1,0 +1,321 @@
+{
+  "doc_id": "handbook_2024",
+  "page_number": 224,
+  "blocks": [
+    {
+      "x0": 10.307003021240234,
+      "y0": 39.97426986694336,
+      "x1": 116.63848876953125,
+      "y1": 51.174278259277344,
+      "text": "Study/Course Pathway 4:"
+    },
+    {
+      "x0": 158.74267578125,
+      "y0": 70.59014892578125,
+      "x1": 231.27194213867188,
+      "y1": 85.62353515625,
+      "text": "Complete a minimum 2-\nyear ITI (Industrial Training"
+    },
+    {
+      "x0": 159.77394104003906,
+      "y0": 85.25686645507812,
+      "x1": 230.22967529296875,
+      "y1": 92.95689392089844,
+      "text": "Institute) training from a"
+    },
+    {
+      "x0": 160.43995666503906,
+      "y0": 92.59022521972656,
+      "x1": 229.56466674804688,
+      "y1": 100.29025268554688,
+      "text": "n institute approved by t"
+    },
+    {
+      "x0": 177.31956481933594,
+      "y0": 99.923583984375,
+      "x1": 212.6905517578125,
+      "y1": 107.62361145019531,
+      "text": "he government"
+    },
+    {
+      "x0": 63.654476165771484,
+      "y0": 82.4971923828125,
+      "x1": 135.7657470703125,
+      "y1": 90.19722747802734,
+      "text": "Clear Class X with Science"
+    },
+    {
+      "x0": 87.7815170288086,
+      "y0": 88.45555114746094,
+      "x1": 111.6368179321289,
+      "y1": 96.15557861328125,
+      "text": "& Maths"
+    },
+    {
+      "x0": 258.8599853515625,
+      "y0": 73.28497314453125,
+      "x1": 326.543701171875,
+      "y1": 86.94335174560547,
+      "text": "Join the Fitters/Petty\n Officers course and star"
+    },
+    {
+      "x0": 261.3378601074219,
+      "y0": 85.20167541503906,
+      "x1": 324.0660095214844,
+      "y1": 92.9017105102539,
+      "text": "t working in commerci"
+    },
+    {
+      "x0": 263.2499694824219,
+      "y0": 91.1600341796875,
+      "x1": 322.15557861328125,
+      "y1": 104.81842041015625,
+      "text": "al ships in engine rating \npositions."
+    },
+    {
+      "x0": 10.524292945861816,
+      "y0": 134.01571655273438,
+      "x1": 116.64717102050781,
+      "y1": 145.21568298339844,
+      "text": "Study/Course Pathway 5:"
+    },
+    {
+      "x0": 50.50077819824219,
+      "y0": 180.5937957763672,
+      "x1": 122.61210632324219,
+      "y1": 188.2938232421875,
+      "text": "Clear Class X with Science"
+    },
+    {
+      "x0": 74.62783813476562,
+      "y0": 186.55215454101562,
+      "x1": 98.48316955566406,
+      "y1": 194.25218200683594,
+      "text": "& Maths"
+    },
+    {
+      "x0": 154.83262634277344,
+      "y0": 154.02938842773438,
+      "x1": 219.4418487548828,
+      "y1": 169.0627899169922,
+      "text": "Join the 6 months\n General Purpose Ratin"
+    },
+    {
+      "x0": 161.25648498535156,
+      "y0": 168.6961212158203,
+      "x1": 213.01756286621094,
+      "y1": 176.39614868164062,
+      "text": "g (GP Rating) cour"
+    },
+    {
+      "x0": 152.84173583984375,
+      "y0": 176.0294952392578,
+      "x1": 221.427490234375,
+      "y1": 191.06288146972656,
+      "text": "se conducted by \nthe Directorate General"
+    },
+    {
+      "x0": 157.1099853515625,
+      "y0": 190.69622802734375,
+      "x1": 217.16517639160156,
+      "y1": 198.39625549316406,
+      "text": "(DG) of Shipping, (GoI"
+    },
+    {
+      "x0": 151.55982971191406,
+      "y0": 198.0295867919922,
+      "x1": 222.71414184570312,
+      "y1": 220.39634704589844,
+      "text": ") and start work\ning in commercial ships in deck \nor engine rating positions."
+    },
+    {
+      "x0": 10.576376914978027,
+      "y0": 235.8243408203125,
+      "x1": 116.5950927734375,
+      "y1": 247.02430725097656,
+      "text": "Study/Course Pathway 6:"
+    },
+    {
+      "x0": 50.50077819824219,
+      "y0": 282.40252685546875,
+      "x1": 122.61210632324219,
+      "y1": 290.1025695800781,
+      "text": "Clear Class X with Science"
+    },
+    {
+      "x0": 74.62783813476562,
+      "y0": 288.36090087890625,
+      "x1": 98.48316955566406,
+      "y1": 296.0609436035156,
+      "text": "& Maths"
+    },
+    {
+      "x0": 157.5538787841797,
+      "y0": 274.1596984863281,
+      "x1": 225.77664184570312,
+      "y1": 289.193115234375,
+      "text": "Join the Saloon Rating\n course and start workin"
+    },
+    {
+      "x0": 159.82406616210938,
+      "y0": 288.8264465332031,
+      "x1": 223.50929260253906,
+      "y1": 303.8598327636719,
+      "text": "g in commercial ships in \nsaloon rating positions."
+    },
+    {
+      "x0": 30.329195022583008,
+      "y0": 360.5726013183594,
+      "x1": 75.5670166015625,
+      "y1": 368.2725830078125,
+      "text": "Clear Class XII in"
+    },
+    {
+      "x0": 31.374767303466797,
+      "y0": 367.90594482421875,
+      "x1": 74.51704406738281,
+      "y1": 375.6059265136719,
+      "text": "Science Strea"
+    },
+    {
+      "x0": 34.61174774169922,
+      "y0": 375.2392883300781,
+      "x1": 71.28600311279297,
+      "y1": 382.93927001953125,
+      "text": "m (with Physic"
+    },
+    {
+      "x0": 38.29990005493164,
+      "y0": 382.5726013183594,
+      "x1": 67.60409545898438,
+      "y1": 390.2725830078125,
+      "text": "s, Chemist"
+    },
+    {
+      "x0": 42.53948211669922,
+      "y0": 389.90594482421875,
+      "x1": 63.35824966430664,
+      "y1": 397.6059265136719,
+      "text": "ry, Maths)"
+    },
+    {
+      "x0": 101.80946350097656,
+      "y0": 361.5154724121094,
+      "x1": 147.9492645263672,
+      "y1": 376.5487976074219,
+      "text": "Complete a 3-\nyear Engineering"
+    },
+    {
+      "x0": 103.42079162597656,
+      "y0": 376.1821594238281,
+      "x1": 146.33758544921875,
+      "y1": 383.88214111328125,
+      "text": "Diploma from"
+    },
+    {
+      "x0": 109.0568618774414,
+      "y0": 383.5154724121094,
+      "x1": 140.69305419921875,
+      "y1": 391.2154541015625,
+      "text": "a Polytechn"
+    },
+    {
+      "x0": 114.0842056274414,
+      "y0": 390.84881591796875,
+      "x1": 135.66207885742188,
+      "y1": 398.5487976074219,
+      "text": "ic college"
+    },
+    {
+      "x0": 171.59732055664062,
+      "y0": 368.84393310546875,
+      "x1": 220.42115783691406,
+      "y1": 383.87725830078125,
+      "text": "Get Lateral Entry\n into B.Tech, B.E., o"
+    },
+    {
+      "x0": 177.62010192871094,
+      "y0": 383.5106201171875,
+      "x1": 214.39459228515625,
+      "y1": 391.2106018066406,
+      "text": "r B.Sc. courses"
+    },
+    {
+      "x0": 239.6125030517578,
+      "y0": 364.23681640625,
+      "x1": 286.90179443359375,
+      "y1": 371.9367980957031,
+      "text": "Complete Electro"
+    },
+    {
+      "x0": 240.2140655517578,
+      "y0": 371.5701599121094,
+      "x1": 286.3044128417969,
+      "y1": 386.6034851074219,
+      "text": "Technical Office\nr Training or oth"
+    },
+    {
+      "x0": 241.81106567382812,
+      "y0": 386.23681640625,
+      "x1": 284.7014465332031,
+      "y1": 393.9367980957031,
+      "text": "er similar courses"
+    },
+    {
+      "x0": 308.872314453125,
+      "y0": 361.5154724121094,
+      "x1": 354.9624938964844,
+      "y1": 376.54876708984375,
+      "text": "Join as Electro\n Technical Office"
+    },
+    {
+      "x0": 311.0923767089844,
+      "y0": 376.1820983886719,
+      "x1": 352.7330322265625,
+      "y1": 383.882080078125,
+      "text": "r or Higher in t"
+    },
+    {
+      "x0": 314.6444396972656,
+      "y0": 383.5154113769531,
+      "x1": 349.1845703125,
+      "y1": 398.5487060546875,
+      "text": "he Engine \nDepartment."
+    },
+    {
+      "x0": 11.03644847869873,
+      "y0": 337.6330871582031,
+      "x1": 116.23224639892578,
+      "y1": 348.83306884765625,
+      "text": "Study/Course Pathway 7:"
+    },
+    {
+      "x0": 6.8457536697387695,
+      "y0": 422.28448486328125,
+      "x1": 373.73095703125,
+      "y1": 448.71771240234375,
+      "text": "Note:  Lateral Entry Route: If you hold a diploma in engineering or are in the process of completing the 1st year of\nengineering in mechanical or electrical disciplines, you can opt for direct admission into the 2nd year of the B.E.\nMarine Engineering program, which spans over 3 years."
+    },
+    {
+      "x0": 6.8457536697387695,
+      "y0": 464.85028076171875,
+      "x1": 373.576904296875,
+      "y1": 499.95013427734375,
+      "text": "Note:  There are 2 ways to pursue a career in the merchant navy after completing class 12 – as a cadet or an\nengineer. For both positions, it is mandatory to have completed the Science stream (Physics, Chemistry, Maths)\nwith a minimum of 60% overall in 12th and 50% in English. To become a cadet, you can pursue a B.Sc. To become\nan engineer, you will have to complete your B. Tech."
+    },
+    {
+      "x0": 6.8457536697387695,
+      "y0": 516.82763671875,
+      "x1": 374.2853088378906,
+      "y1": 543.2608032226562,
+      "text": "Note:  To become an Engineer in the Merchant Navy, you'll need to pursue a bachelor's degree in Marine\nEngineering/Naval Architecture & Offshore Engineering/Petroleum Engineering/Mechanical Engineering/ Harbour\n& Ocean Engineering/Civil Engineering/Electrical & Electronics Engineering."
+    },
+    {
+      "x0": 12.530935287475586,
+      "y0": 584.9209594726562,
+      "x1": 355.306884765625,
+      "y1": 599.6810302734375,
+      "text": "Copyright © EnrichMyCareer\n223\nSupported by: State Innovation and\nTransformation Aayog (SITA), Govt. of Assam"
+    }
+  ]
+}

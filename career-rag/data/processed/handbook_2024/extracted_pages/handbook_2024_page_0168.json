@@ -1,0 +1,90 @@
+{
+  "doc_id": "handbook_2024",
+  "page_number": 168,
+  "blocks": [
+    {
+      "x0": 87.48014068603516,
+      "y0": 229.30897521972656,
+      "x1": 305.90869140625,
+      "y1": 239.38897705078125,
+      "text": "Average salary of a Software Developer in India is Rs. 7.8 LPA."
+    },
+    {
+      "x0": 87.48014068603516,
+      "y0": 248.50897216796875,
+      "x1": 301.0243225097656,
+      "y1": 258.5889587402344,
+      "text": "The average salary of a Web Designer in India is Rs. 3.6 LPA."
+    },
+    {
+      "x0": 87.48014068603516,
+      "y0": 267.7089538574219,
+      "x1": 306.2536315917969,
+      "y1": 277.7889404296875,
+      "text": "The average salary of a System Analyst in India is Rs. 10.2 LPA."
+    },
+    {
+      "x0": 5.84765625,
+      "y0": 49.744388580322266,
+      "x1": 81.37828826904297,
+      "y1": 64.16455841064453,
+      "text": "KEY SKILLS REQUIRED"
+    },
+    {
+      "x0": 44.68973159790039,
+      "y0": 87.33890533447266,
+      "x1": 342.7069091796875,
+      "y1": 126.21886444091797,
+      "text": "IT domain knowledge (e.g. Programming skills esp. in HTML, CSS, JavaScript, Python,\nR etc., Testing and Debugging etc.), Communication, Problem-solving, Numerical\nAptitude, Analytical, Teamwork, Logical Reasoning, Critical Thinking, Interpersonal,\nAttention to detail etc."
+    },
+    {
+      "x0": 242.29638671875,
+      "y0": 163.89332580566406,
+      "x1": 376.6706237792969,
+      "y1": 178.31350708007812,
+      "text": "REMUNERATION/SALARY (INDICATIVE)"
+    },
+    {
+      "x0": 7.4084086418151855,
+      "y0": 331.9139404296875,
+      "x1": 373.34228515625,
+      "y1": 349.6805725097656,
+      "text": "Note: The above salary figures are indicative data, and can vary based on one’s knowledge/qualifications, skills,\nexperience, location, job profile, organization, industry, and market conditions."
+    },
+    {
+      "x0": 7.01953125,
+      "y0": 376.87420654296875,
+      "x1": 64.69400787353516,
+      "y1": 391.29437255859375,
+      "text": "TOP RECRUITERS"
+    },
+    {
+      "x0": 28.904170989990234,
+      "y0": 431.04620361328125,
+      "x1": 88.75112915039062,
+      "y1": 540.299072265625,
+      "text": "Infosys\nAccenture\nTCS\nWipro\nTech Mahindra\nCognizant \nTechnologies\nL&T Mindtree\nHCL Technologies\nCisco Systems\nMeta (Facebook)\nGoogle"
+    },
+    {
+      "x0": 157.0944061279297,
+      "y0": 431.04620361328125,
+      "x1": 231.13980102539062,
+      "y1": 540.299072265625,
+      "text": "Amazon\nApple\nMicrosoft Corporation\nIBM\nOracle Corporation\nCapgemini\nIntel\nHP\nAdobe\nGenpact\nMphasis\nReliance Jio"
+    },
+    {
+      "x0": 287.2787170410156,
+      "y0": 431.04620361328125,
+      "x1": 313.1663513183594,
+      "y1": 467.7660827636719,
+      "text": "Flipkart\nUBER\nDeloitte\nAirtel"
+    },
+    {
+      "x0": 12.530935287475586,
+      "y0": 584.9209594726562,
+      "x1": 354.6920166015625,
+      "y1": 599.6810302734375,
+      "text": "Copyright © EnrichMyCareer\n167\nSupported by: State Innovation and \nTransformation Aayog (SITA), Govt. of Assam"
+    }
+  ]
+}

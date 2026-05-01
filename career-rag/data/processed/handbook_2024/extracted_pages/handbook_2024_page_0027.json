@@ -1,0 +1,125 @@
+{
+  "doc_id": "handbook_2024",
+  "page_number": 27,
+  "blocks": [
+    {
+      "x0": 11.327163696289062,
+      "y0": 64.19385528564453,
+      "x1": 366.2240295410156,
+      "y1": 101.99396514892578,
+      "text": "Artificial Intelligence (AI) and Machine Learning (ML) are at the core of a technological revolution that\nis transforming the way we live, work, and interact with the world around us. These cutting-edge fields\nleverage advanced algorithms and computational power to enable machines to learn from\nexperience, adapt, and make decisions based on data."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 110.86067199707031,
+      "x1": 369.4999694824219,
+      "y1": 139.32742309570312,
+      "text": "AI refers to computer software or system that mimics human cognition, performing complex tasks and\nlearning from them. ML, a subfield of AI, uses algorithms trained on data to create adaptable models\ncapable of various tasks."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 148.19410705566406,
+      "x1": 357.9148864746094,
+      "y1": 185.99423217773438,
+      "text": "AI & ML professionals are responsible for developing and implementing intelligent systems that can\nlearn from data, identify patterns, and make predictions or decisions without being explicitly\nprogrammed. They work on developing algorithms, training models, and deploying AI solutions to\nsolve complex problems."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 194.8609161376953,
+      "x1": 363.9069519042969,
+      "y1": 213.99432373046875,
+      "text": "People who want to build a career or grow in this field need to have a strong background in statistics,\nmathematics, computer science, and programming languages such as Python, R, etc."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 222.8610076904297,
+      "x1": 364.8029479980469,
+      "y1": 260.6611328125,
+      "text": "The applications of AI and ML are vast and far-reaching, spanning industries such as healthcare,\nfinance, retail, transportation, and entertainment. From personalized medicine and fraud detection to\nself-driving cars and intelligent virtual assistants, these technologies are revolutionizing the way we\nlive and work, offering unprecedented efficiency, accuracy, and convenience."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 269.5278015136719,
+      "x1": 364.9499206542969,
+      "y1": 297.9945983886719,
+      "text": "The AI landscape is rapidly evolving, with many recent developments such as the advent of\nGenerative AI like ChatGPT and others (that creates original content like text, images, or videos based\non user prompts) that’s set to add up to $4.4 trillion to the global economy annually."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 306.86126708984375,
+      "x1": 360.8619689941406,
+      "y1": 335.3280334472656,
+      "text": "The impact of AI on jobs is a topic of debate. While AI could replace around 300 million full-time jobs\nglobally, it also has the potential to create new roles. Routine task-oriented jobs are at the greatest\nrisk. Ultimately, balancing the threat and opportunity of AI will shape our future workforce."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 344.1947326660156,
+      "x1": 357.5087585449219,
+      "y1": 372.6614990234375,
+      "text": "As AI & ML continue to advance, they hold the promise of solving some of humanity's most pressing\nchallenges, from climate change & disease prevention to sustainable energy & resource\nmanagement."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 381.5281677246094,
+      "x1": 361.015869140625,
+      "y1": 400.6615905761719,
+      "text": "With the rapid growth of AI & ML, job prospects in this field are promising, and professionals have the\nopportunity to work on cutting-edge projects that can make a significant impact in the world."
+    },
+    {
+      "x0": 11.327163696289062,
+      "y0": 409.52825927734375,
+      "x1": 366.5319519042969,
+      "y1": 428.66168212890625,
+      "text": "Specializations/Domains of AI & ML: Machine Learning, Neural Networks, Deep Learning, Computer\nVision, Natural Language Processing, Data Mining, Robotics, Expert Systems, Autonomous Systems etc."
+    },
+    {
+      "x0": 6.458348274230957,
+      "y0": 42.4510498046875,
+      "x1": 96.75008392333984,
+      "y1": 56.87122344970703,
+      "text": "ABOUT CAREER IN AI & ML"
+    },
+    {
+      "x0": 138.79788208007812,
+      "y0": 442.0245056152344,
+      "x1": 374.75091552734375,
+      "y1": 456.4446716308594,
+      "text": "ELIGIBILITY CRITERIA FOR STUDYING OR PURSUING AI & ML IN INDIA"
+    },
+    {
+      "x0": 96.69168853759766,
+      "y0": 495.8155517578125,
+      "x1": 293.93267822265625,
+      "y1": 520.7823486328125,
+      "text": "Complete 10+2 in Science Stream from a recognized\nboard with Physics, Chemistry and Maths as compulsory\nsubjects."
+    },
+    {
+      "x0": 96.69168853759766,
+      "y0": 526.1489868164062,
+      "x1": 263.3003845214844,
+      "y1": 543.5324096679688,
+      "text": "60%-80% minimum aggregate scores in 10+2 or\nequivalent exam as specified by the institution."
+    },
+    {
+      "x0": 96.69168853759766,
+      "y0": 548.8990478515625,
+      "x1": 263.76239013671875,
+      "y1": 566.282470703125,
+      "text": "Qualifying scores in entrances like JEE Main, JEE\nAdvanced, or institution-specific entrance tests."
+    },
+    {
+      "x0": 21.4443359375,
+      "y0": 465.8597106933594,
+      "x1": 157.38905334472656,
+      "y1": 480.2798767089844,
+      "text": "FOR UNDERGRADUATE (UG) PROGRAMS"
+    },
+    {
+      "x0": 12.530935287475586,
+      "y0": 584.9209594726562,
+      "x1": 353.6368103027344,
+      "y1": 599.6810302734375,
+      "text": "Copyright © EnrichMyCareer\n26\nSupported by: State Innovation and \nTransformation Aayog (SITA), Govt. of Assam"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "persist_dir": "C:\\PROJECTS\\MINOR PROJECT\\career_guidence_code\\career-rag\\data\\chroma\\books",
+  "collection": "books_rag",
+  "count": 2859,
+  "model": "all-MiniLM-L6-v2",
+  "queries": [
+    {
+      "query": "How to become a nurse after 12th? course fee and income",
+      "results": [
+        {
+          "rank": 1,
+          "id": "volume1_complete_card_0180_course_fee",
+          "metadata": {
+            "doc_id": "volume1_complete",
+            "section": "COURSE FEE",
+            "pages": "[359, 360]",
+            "career": "NURSE",
+            "volume": 1,
+            "card_id": "volume1_complete_card_0180"
+          },
+          "text_preview": "The approx. course fee ranges between\nINR 10,000-1,00,000* for the full course\nThese figures are estimated numbers and\nwill vary from Institute to Institute.\nl . Complete l 0+2 in the Science stream\nPhysics, Chemistry and Biology)\n2. Complete a Bachelor's degree (B.Sc/PB B.Sc)\nin Nursing (GNM/Post Basic/ANM)\nOR\nComplete Bachelor's degree, followed by a\nMaster's degree (M.Sc) in Nursing (General or\nother specifications)\nOR\nComplete a Diploma or certificate in Nursing.\nThere are various entrance exams for the\nnursing department, such as the AIIMS Nursing\nentrance examination, Indian Army Nursing Exam.\nThe exams vary from institution to\ninstitution and no entrance exam necessary for\nDiploma courses.\nPlease check the duration of the course during enrolment\nQ ~T~~~~!~~ ~a~~f~~~S and are indicat"
+        },
+        {
+          "rank": 2,
+          "id": "volume1_complete_card_0166_course_fee",
+          "metadata": {
+            "doc_id": "volume1_complete",
+            "card_id": "volume1_complete_card_0166",
+            "volume": 1,
+            "pages": "[331, 332]",
+            "career": "GENERAL NURSE AND MIDWIFE (GNMJ",
+            "section": "COURSE FEE"
+          },
+          "text_preview": "The approx. course fee ranges between\nINR 4,790- 1,60,000* for the full course\nThese figures are estimated numbers and\nwill vary from Institute to Institute.\nl . Complete l 0+2 in the Science stream\nPhysics, Chemistry, Biology)\n2. Complete a Bachelor's degree (B.Sc) in\nNursing.\nOR\nComplete a Bachelor's degree followed by a\nMaster's degree in the same field .\nOR\nOpt for the GNM nursing degree/diploma after\nclearing state specific entrance exams such as\nWB GNM, MH GNM, Assam GNM, Kerala GNM\nand so on.\nFor admissions, you must qualify exams such as\nNEET, AIIMS BSc Nursing, JENPAS, JIPMER and so\non.\nPlease check the duration of the course during enrolment\nQ ~~s~~;!~a~\nt~~~f~~:S and are indicative\nand subiect to change\nThe approx. salary for a GNM ranges\nbetween INR 8,000 - 35 ,000* per month\nS"
+        },
+        {
+          "rank": 3,
+          "id": "volume1_complete_card_0148_course_fee",
+          "metadata": {
+            "pages": "[295, 296]",
+            "career": "AUXILIARY NURSE MIDWIFERY (ANMJ",
+            "section": "COURSE FEE",
+            "volume": 1,
+            "card_id": "volume1_complete_card_0148",
+            "doc_id": "volume1_complete"
+          },
+          "text_preview": "The approx. course fee ranges between\nINR 35,000 - 88,000* for the full course\nThese figures are estimated numbers and\nwill vary from Institute to Institute.\nl . Complete l 0+2 in the Science stream\nPhysics, Chemistry and Biology)\n2. Pursue a Bachelor's degree (B.Sc) in Nursing\nGNM/ANM)\n3. Pursue a Diploma course in Nursing (ANM or\nAuxiliary Nursing Midwifery)\nEntrance is merit based in many colleges while few\ncolleges have an ANM Entrance exam.\nPlease check the duration of the course during enrolment\nQ .~!~!~!~~e!~~e~~d are indicative\nand subiect to change\nThe approx. salary of an Auxiliary Nurse\nMidwifery ranges between INR 5,000 - 17,000*\nper month\nSource: bit.ly/ 3Wf P 1 Su"
+        }
+      ]
+    },
+    {
+      "query": "Scholarships or loans for engineering after 12th",
+      "results": [
+        {
+          "rank": 1,
+          "id": "volume2_complete_card_0089_scholarships",
+          "metadata": {
+            "career": "ARTIFICIAL INTELLIGENCE ENGINEER",
+            "pages": "[177, 178]",
+            "section": "SCHOLARSHIPS",
+            "doc_id": "volume2_complete",
+            "card_id": "volume2_complete_card_0089",
+            "volume": 2
+          },
+          "text_preview": "There are a few engineering-specific scholarships, such\nas lnduslnd Foundation Scholarship, Baba Gurbachan\nSingh Scholarship Scheme, Samsung Star Scholar\nProgramme 2022, Central Sector Scheme of\nScholarships, JSPN Scholarship 2022, NTPC Scholarship\nScheme 2022, Foundation for Excellence Scholarship\n2022, RD Sethna Loan Scholarship. For more you can visit\nthe below-mentioned websites:\nPlease visit www.scholarships.gov.in for all latest\ndetails. This will take you to the National Scholarship\nPortal. Under this portal there are central government\nschemes offered by different departments, UGC/ AICTE\nSchemes and State Schemes .\nScholarships are made available by institutes\nthemselves based on merit.*\nAvailability of these scholarships vary from time to time)"
+        },
+        {
+          "rank": 2,
+          "id": "volume2_complete_card_0101_scholarships",
+          "metadata": {
+            "doc_id": "volume2_complete",
+            "career": "FULL STACK DEVELOPER",
+            "card_id": "volume2_complete_card_0101",
+            "section": "SCHOLARSHIPS",
+            "volume": 2,
+            "pages": "[201, 202]"
+          },
+          "text_preview": "Engineering specific scholarships - You can opt\nfor engineering-specific scholarships such as\nlnduslnd Foundation Scholarship, Baba Gurbachan\nSingh Scholarship Scheme, Samsung Star Scholar\nProgramme 2022, Central Sector Scheme of\nScholarships, JSPN Scholarship 2022 and so on.*\nNational Scholarship Portal - Please visit\nwww.scholarships.gov.in Under this portal there\nare Central Government schemes offered by\ndifferent Departments, UGC/ AICTE Schemes and\nState Schemes.*\n~\nWAY\nScholarships are also available in the Institutes\nbased on merit.*\n1. Complete 10+2 in the Science stream\nPhysics, Chemistry and Mathematics)\n2. Complete a Bachelor's degree\nB.Tech/B.Sc./BCA/B.E.) in Computer\nScience/Information System\nOR\nComplete a Bachelor's degree followed by a\nMaster's degree (M.Tech/M.Sc./MCA/M.E.)"
+        },
+        {
+          "rank": 3,
+          "id": "volume2_complete_card_0092_scholarships",
+          "metadata": {
+            "card_id": "volume2_complete_card_0092",
+            "career": "BLOCKCHAIN DEVELOPER",
+            "pages": "[183, 184]",
+            "volume": 2,
+            "section": "SCHOLARSHIPS",
+            "doc_id": "volume2_complete"
+          },
+          "text_preview": "Engineering specific scholarships - You can opt\nfor engineering-specific scholarships such as\nlnduslnd Foundation Scholarship, Baba Gurbachan\nSingh Scholarship Scheme, Samsung Star Scholar\nProgramme 2022, Central Sector Scheme of\nScholarships, JSPN Scholarship 2022 and so on.*\nNational Scholarship Portal - Please visit\nwww.scholarships.gov.in Under this portal there\nare Central Government schemes offered by\ndifferent Departments, UGC/ AICTE Schemes and\nState Schemes.*\nScholarships are also available in the Institutes\nbased on merit.*\nAvailability of these scholarships can vary from\ntime to time)"
+        }
+      ]
+    },
+    {
+      "query": "Expected income/salary for software engineer and education pathway",
+      "results": [
+        {
+          "rank": 1,
+          "id": "volume2_complete_card_0101_course_fee",
+          "metadata": {
+            "pages": "[201, 202]",
+            "card_id": "volume2_complete_card_0101",
+            "volume": 2,
+            "career": "FULL STACK DEVELOPER",
+            "section": "COURSE FEE",
+            "doc_id": "volume2_complete"
+          },
+          "text_preview": "The approx. course fee ranges between\nINR 55,000 - 10,00,000*\nThese figures are estimated numbers and\nwill vary from Institute to Institute.\nThe approx. salary of Full Stack Developer a\nranges between INR 24,000 - 1,67,000* per\nmonth*\nSource: https//www.payscale.com/\nresearch/lN/Job=Full_Stack_Software_\nEngineerjSalary\nWHERE WILL YOU WORK\nPlaces of Work: You can work in IT companies ."
+        },
+        {
+          "rank": 2,
+          "id": "volume2_complete_card_0107_course_fee",
+          "metadata": {
+            "card_id": "volume2_complete_card_0107",
+            "doc_id": "volume2_complete",
+            "volume": 2,
+            "career": "PROGRAMMER/CODER/SOFTWARE ENGINEER",
+            "section": "COURSE FEE",
+            "pages": "[213, 214]"
+          },
+          "text_preview": "The approx. course fee ranges between\nINR 30,000 - 10,00,000*\nThese figures are estimated numbers and\nwill vary from Institute to Institute.\nl . Complete l 0+2 in the Science stream (Physics,\nChemistry and Mathematics)\n2. Complete a Bachelor's degree\nB.Tech/B.Sc/BCA/B.E.) in Computer\nScience/Information System\nOR\nComplete a Bachelor's degree followed by a\nMaster's degree (M.Tech/M.Sc/MCA/M.E.) in the\nsame field\nOR\nPursue a PG Diploma in Information System\nPlease check the duration of the course during enrolment\nThe approx. salary of a Programmer/\nCoder/Software Engineer ranges\nbetween INR 20,750 - 83,334* per month\nSource: https://www.payscale.com/ research/ lN\nJob=Software _Engineer_ %2F _Developer_ %2F\nProgrammer/ Salary\nWHERE WILL YOU WORK\nPlaces of Work: You can work in IT companies."
+        },
+        {
+          "rank": 3,
+          "id": "volume2_complete_card_0109_course_fee",
+          "metadata": {
+            "card_id": "volume2_complete_card_0109",
+            "volume": 2,
+            "pages": "[217, 218]",
+            "section": "COURSE FEE",
+            "doc_id": "volume2_complete",
+            "career": "SOFTWARE APPLICATION PACKAGER"
+          },
+          "text_preview": "~\nThe approx. course fee ranges between\n~<9 INR 10,000- 5,00,000*\nW\nThese figures are estimated numbers and\nwill vary from Institute to Institute.\nl . Complete l 0+2 in the Science stream (Physics,\nChemistry and Mathematics)\n2. Complete a Bachelor's degree\nB.Tech/B.Sc/BCA/B.E.) in Computer\nScience/Information System\nOR\nComplete a Bachelor's degree followed by a\nMaster's degree (M.Tech/M.Sc/MCA/M.E.) in the\nsame field\nPlease check the duration of the course during enrolment\nThe approx. salary of a Software\nApplication Packager ranges between\nINR 23,000 -1,00,000* per month*\nSource: https:l/in.talent.com/salary?-\niob=application+packaging\nWHERE WILL YOU WORK\nPlaces of Work: You can work in IT companies and\nMultinational companies."
+        }
+      ]
+    }
+  ]
+}

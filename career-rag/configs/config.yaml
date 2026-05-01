@@ -1,0 +1,16 @@
+output_root: "data/processed"
+
+books:
+  - doc_id: "volume1_complete"
+    volume: 1
+    pdf_path: "data/raw_pdfs/volume1/Volume 1 complete.pdf"
+
+  - doc_id: "volume2_complete"
+    volume: 2
+    pdf_path: "data/raw_pdfs/volume2/Volume 2 complete.pdf"
+
+
+pipeline:
+  top_band_y: 140
+  min_chunk_chars: 40
+  pages_per_card: 2

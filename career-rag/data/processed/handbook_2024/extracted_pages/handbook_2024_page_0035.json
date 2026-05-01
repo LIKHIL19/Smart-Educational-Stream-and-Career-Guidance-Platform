@@ -1,0 +1,111 @@
+{
+  "doc_id": "handbook_2024",
+  "page_number": 35,
+  "blocks": [
+    {
+      "x0": 6.22265625,
+      "y0": 49.369388580322266,
+      "x1": 56.4635124206543,
+      "y1": 63.7895622253418,
+      "text": "GAP ANALYSIS"
+    },
+    {
+      "x0": 10.871877670288086,
+      "y0": 77.37721252441406,
+      "x1": 364.5997009277344,
+      "y1": 105.84396362304688,
+      "text": "A gap analysis of a prospective career in Artificial Intelligence (AI) and Machine Learning (ML) in India\ninvolves examining the discrepancies between the current state of affairs and the desired state in\nterms of skills, knowledge, and competencies. Here’s a detailed analysis:"
+    },
+    {
+      "x0": 10.871877670288086,
+      "y0": 114.71066284179688,
+      "x1": 155.1993408203125,
+      "y1": 124.51068878173828,
+      "text": "1. Current State of AI & ML Career in India"
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 133.3773956298828,
+      "x1": 365.922119140625,
+      "y1": 161.84414672851562,
+      "text": "Educational Pathways: Degrees in computer science, data science, and specialized programs in AI\n & ML (B.Tech, M.Tech, Ph.D.), along with online courses and certifications (Coursera, edX, Udacity \netc.)."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 170.71083068847656,
+      "x1": 370.0721740722656,
+      "y1": 189.84423828125,
+      "text": "Diverse Roles: Roles include AI/ML engineers, data scientists, research scientists, software engineers, \nand AI consultants among others."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 198.71092224121094,
+      "x1": 351.5819091796875,
+      "y1": 217.8443145751953,
+      "text": "Industry Adoption: AI & ML are being adopted across sectors such as IT, finance, healthcare, e-\ncommerce, manufacturing, agriculture, education, and entertainment."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 226.7110137939453,
+      "x1": 369.97198486328125,
+      "y1": 245.8444061279297,
+      "text": "Employment Opportunities: Available in tech companies, startups, research institutions, and diverse \nindustries, and as consultants or freelancers."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 254.7111053466797,
+      "x1": 364.4742736816406,
+      "y1": 283.1778564453125,
+      "text": "Skill Requirements: Proficiency in programming (Python, R), understanding of algorithms and data\n structures, experience with ML frameworks (TensorFlow, PyTorch), data analysis, and problem-\nsolving skills."
+    },
+    {
+      "x0": 10.871877670288086,
+      "y0": 292.0445556640625,
+      "x1": 156.08135986328125,
+      "y1": 301.8446044921875,
+      "text": "2. Desired State of AI & ML Career in India"
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 310.71124267578125,
+      "x1": 338.09185791015625,
+      "y1": 329.84466552734375,
+      "text": "Advanced Skill Sets: Professionals should possess advanced skills in deep learning, natural \nlanguage processing, computer vision, reinforcement learning, and big data technologies."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 338.7113342285156,
+      "x1": 350.9345703125,
+      "y1": 357.8447570800781,
+      "text": "Global Competency: Knowledge and skills that align with international industry standards and \npractices to ensure global competitiveness."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 366.71142578125,
+      "x1": 327.8055725097656,
+      "y1": 385.8448486328125,
+      "text": "Continuous Professional Development: Emphasis on ongoing learning, certification, and \nspecialization to keep up with rapid advancements in AI & ML technologies."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 394.7115173339844,
+      "x1": 349.7234802246094,
+      "y1": 413.8449401855469,
+      "text": "Technological Proficiency: Proficiency in using state-of-the-art AI tools, cloud platforms (AWS, \nGoogle Cloud, Azure), and collaborative tools (Git, Docker)."
+    },
+    {
+      "x0": 22.76644515991211,
+      "y0": 422.71160888671875,
+      "x1": 348.6289367675781,
+      "y1": 441.84503173828125,
+      "text": "Ethical and Responsible AI: Integration of ethical AI practices, data privacy, and responsible AI \ndevelopment principles in training and practice."
+    },
+    {
+      "x0": 12.530935287475586,
+      "y0": 584.9209594726562,
+      "x1": 353.8669128417969,
+      "y1": 599.6810302734375,
+      "text": "Copyright © EnrichMyCareer\n34\nSupported by: State Innovation and \nTransformation Aayog (SITA), Govt. of Assam"
+    }
+  ]
+}

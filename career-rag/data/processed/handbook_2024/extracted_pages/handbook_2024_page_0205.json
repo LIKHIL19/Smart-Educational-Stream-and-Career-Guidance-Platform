@@ -1,0 +1,216 @@
+{
+  "doc_id": "handbook_2024",
+  "page_number": 205,
+  "blocks": [
+    {
+      "x0": 11.083909034729004,
+      "y0": 78.74832153320312,
+      "x1": 115.00914001464844,
+      "y1": 89.94833374023438,
+      "text": "Study/Course Pathway 1:"
+    },
+    {
+      "x0": 10.307003021240234,
+      "y0": 166.57872009277344,
+      "x1": 115.79473876953125,
+      "y1": 177.7787322998047,
+      "text": "Study/Course Pathway 2:"
+    },
+    {
+      "x0": 159.6508026123047,
+      "y0": 206.48020935058594,
+      "x1": 234.01768493652344,
+      "y1": 224.246826171875,
+      "text": "Pursue Integrated\nProgram (B.Sc. + M.Sc.)"
+    },
+    {
+      "x0": 163.38320922851562,
+      "y0": 223.81350708007812,
+      "x1": 230.2709503173828,
+      "y1": 232.91348266601562,
+      "text": "Statistics for 5 years"
+    },
+    {
+      "x0": 50.47943115234375,
+      "y0": 210.9401092529297,
+      "x1": 116.6562728881836,
+      "y1": 227.0817413330078,
+      "text": "Study Class XII in\nScience Stream with"
+    },
+    {
+      "x0": 72.73851013183594,
+      "y0": 225.02342224121094,
+      "x1": 94.38867950439453,
+      "y1": 234.12339782714844,
+      "text": "Maths"
+    },
+    {
+      "x0": 270.12188720703125,
+      "y0": 207.5660400390625,
+      "x1": 344.7747497558594,
+      "y1": 216.666015625,
+      "text": "Pursue PhD in Statistics"
+    },
+    {
+      "x0": 270.3165283203125,
+      "y0": 214.60769653320312,
+      "x1": 344.5729064941406,
+      "y1": 230.74932861328125,
+      "text": "or related field for 3-5\nyears OR take up a job."
+    },
+    {
+      "x0": 33.36061096191406,
+      "y0": 110.20220947265625,
+      "x1": 80.25848388671875,
+      "y1": 119.30221557617188,
+      "text": "Study Class XII"
+    },
+    {
+      "x0": 37.34694290161133,
+      "y0": 117.24388885498047,
+      "x1": 76.26273345947266,
+      "y1": 133.3855743408203,
+      "text": "in Science\nStream with"
+    },
+    {
+      "x0": 45.97976303100586,
+      "y0": 131.3272247314453,
+      "x1": 67.6300048828125,
+      "y1": 140.42724609375,
+      "text": "Maths"
+    },
+    {
+      "x0": 122.28820037841797,
+      "y0": 107.49966430664062,
+      "x1": 182.11473083496094,
+      "y1": 116.59968566894531,
+      "text": "Pursue B.A./B.Sc. in"
+    },
+    {
+      "x0": 116.00823974609375,
+      "y0": 116.16635131835938,
+      "x1": 188.39288330078125,
+      "y1": 133.9330596923828,
+      "text": "Statistics/Applied\nStatistics Or B.Stats for"
+    },
+    {
+      "x0": 135.76219177246094,
+      "y0": 133.49972534179688,
+      "x1": 168.6351318359375,
+      "y1": 142.59974670410156,
+      "text": "3-4 years"
+    },
+    {
+      "x0": 211.9254608154297,
+      "y0": 107.49966430664062,
+      "x1": 267.4813232421875,
+      "y1": 116.59966278076172,
+      "text": "Pursue M.A./M.Sc."
+    },
+    {
+      "x0": 216.6988983154297,
+      "y0": 116.16632843017578,
+      "x1": 262.69970703125,
+      "y1": 125.26632690429688,
+      "text": "in Statistics Or"
+    },
+    {
+      "x0": 220.0927734375,
+      "y0": 124.83299255371094,
+      "x1": 259.3205261230469,
+      "y1": 133.9329833984375,
+      "text": "M.Stats for 2"
+    },
+    {
+      "x0": 229.8766326904297,
+      "y0": 133.49966430664062,
+      "x1": 249.52099609375,
+      "y1": 142.5996551513672,
+      "text": "years"
+    },
+    {
+      "x0": 311.7325744628906,
+      "y0": 103.16934967041016,
+      "x1": 355.412841796875,
+      "y1": 112.26934814453125,
+      "text": "Pursue PhD in"
+    },
+    {
+      "x0": 303.23516845703125,
+      "y0": 111.83601379394531,
+      "x1": 363.9130859375,
+      "y1": 138.2693328857422,
+      "text": "Statistics or\nrelated field for 3-\n5 years OR take up"
+    },
+    {
+      "x0": 324.74102783203125,
+      "y0": 137.8360137939453,
+      "x1": 342.4016418457031,
+      "y1": 146.93600463867188,
+      "text": "a job."
+    },
+    {
+      "x0": 4.1015625,
+      "y0": 47.45970153808594,
+      "x1": 233.16555786132812,
+      "y1": 61.87987518310547,
+      "text": "EDUCATIONAL/CAREER PATHWAYS (HOW TO PURSUE STATISTICS)"
+    },
+    {
+      "x0": 7.934665679931641,
+      "y0": 266.6484680175781,
+      "x1": 368.486083984375,
+      "y1": 284.4150695800781,
+      "text": "Note: After the completion of UG degree, the candidate can either apply for relevant entry-level jobs based on\ntheir skills & interest, or they can opt for a PG degree/diploma course in Mathematics and/or Statistics."
+    },
+    {
+      "x0": 0.3358054757118225,
+      "y0": 310.5646057128906,
+      "x1": 361.9529113769531,
+      "y1": 324.9847717285156,
+      "text": "FEW RECOGNIZED COLLEGES/INSTITUTES PROVIDING MATHEMATICS AND STATISTICS COURSES IN INDIA"
+    },
+    {
+      "x0": 71.48175811767578,
+      "y0": 341.8369140625,
+      "x1": 135.07191467285156,
+      "y1": 474.6086120605469,
+      "text": "Indian Statistical\n Institute (ISI), \nMultiple Locations\nIndian Institute of\n Technology (IITs), \nMultiple Locations\nIndian Institute of\n Science (IISc.), \nBangalore\nIndian Institute of\n Science Educatio\nn & Research (IISER), \nMultiple Locations\nSt. Xavier's College,\n Mumbai and \nKolkata\nSt. Stephen's \nCollege, Delhi"
+    },
+    {
+      "x0": 165.6958770751953,
+      "y0": 341.512939453125,
+      "x1": 228.82394409179688,
+      "y1": 478.1934509277344,
+      "text": "National Institute\n for Scienc\ne Education a\nnd Research (NISER), \nBhubaneswar\nFergusson College, \nPune\nBITS, Pilani\nTata Institute of\n Fundamenta\nl Research (TIFR), \nMultiple Locations\nLoyola College, \nChennai\nDelhi\n Technologica\nl University (DTU), \nDelhi\nAshoka University, \nSonipat"
+    },
+    {
+      "x0": 258.7257080078125,
+      "y0": 341.512939453125,
+      "x1": 320.098388671875,
+      "y1": 451.3933410644531,
+      "text": "Hans Raj College, \nDelhi\nHindu College, \nDelhi\nChrist University, \nBangalore\nBanaras Hindu\n University, \nVaranasi\nAmity University, \nNoida\nVIT, Vellore\nShoolini University, \nSolan\nLady Shri Ram \nCollege, Delhi"
+    },
+    {
+      "x0": 6.431558609008789,
+      "y0": 499.06689453125,
+      "x1": 331.82708740234375,
+      "y1": 508.1669616699219,
+      "text": "Note: This List is not exhaustive and does not indicate any preferred order or rankings of institutions."
+    },
+    {
+      "x0": 6.431558609008789,
+      "y0": 517.736328125,
+      "x1": 379.0110168457031,
+      "y1": 535.5030517578125,
+      "text": "Note: Some institutions may conduct (or consider) entrance exams for admission to degree courses in Maths and\nStatistics, which may require qualifying scores from students to get admission in the college/university."
+    },
+    {
+      "x0": 12.530935287475586,
+      "y0": 584.9209594726562,
+      "x1": 355.7812194824219,
+      "y1": 599.6810302734375,
+      "text": "Copyright © EnrichMyCareer\n204\nSupported by: State Innovation and \nTransformation Aayog (SITA), Govt. of Assam"
+    }
+  ]
+}

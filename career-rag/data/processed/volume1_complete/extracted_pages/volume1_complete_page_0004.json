@@ -1,0 +1,34 @@
+{
+  "doc_id": "volume1_complete",
+  "page_number": 4,
+  "blocks": [
+    {
+      "x0": 24.498199462890625,
+      "y0": 739.3218994140625,
+      "x1": 32.99420166015625,
+      "y1": 751.462890625,
+      "text": "xx"
+    },
+    {
+      "x0": 62.700401306152344,
+      "y0": 44.4224739074707,
+      "x1": 529.3005981445312,
+      "y1": 154.10890197753906,
+      "text": "Real Estate Consultant\n245\nRelationship Manager\n247\nRisk Manager\n249\nService Fulfilment Executive\n251\nStock Broker\n253\nTax Auditor\n255\nVenture Capitalist\n257"
+    },
+    {
+      "x0": 62.700401306152344,
+      "y0": 166.78060913085938,
+      "x1": 529.0202026367188,
+      "y1": 515.4608764648438,
+      "text": "Education and Training\nAcademic Researcher\n261\nAccent Trainer\n263\nAssistant Professor\n265\nAssistant Teacher\n267\nCareer Counsellor\n269\nCurriculum Developer\n271\nForeign Language Teacher\n273\nInterpreter\n275\nLecturer (College and University)\n277\nLexicographer\n279\nLibrarian\n281\nLinguist\n283\nPhysical Educator \n285\nPhysical Fitness Trainer\n287\nPre-school Educator\n289\nReferee (Football)\n291\nSchool Counsellor\n293\nSchool Teacher\n295\nSpecial Educator\n297\nTrainer\n299\nTranslator\n301"
+    },
+    {
+      "x0": 62.70050048828125,
+      "y0": 533.1326293945312,
+      "x1": 529.0202026367188,
+      "y1": 738.8983764648438,
+      "text": "Health and Wellness\nAcupuncturist\n305\nAnaesthesiologist\n307\nAromatherapist\n309\nAthlete Development Specialist\n311\nAuxiliary Nurse Midwifery (ANM)\n313\nAyurveda Doctor\n315\nBacteriologist\n317\nCardiologist\n319\nCaregiver – Persons with Disabilities (Non-clinical)\n321\nChiropractor\n323\nClinical Psychologist\n325\nCosmetic Dermatologist\n327"
+    }
+  ]
+}

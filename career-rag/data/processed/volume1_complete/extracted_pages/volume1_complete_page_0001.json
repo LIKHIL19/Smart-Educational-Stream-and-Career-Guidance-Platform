@@ -1,0 +1,34 @@
+{
+  "doc_id": "volume1_complete",
+  "page_number": 1,
+  "blocks": [
+    {
+      "x0": 263.38409423828125,
+      "y0": 37.883766174316406,
+      "x1": 331.8920593261719,
+      "y1": 60.71576690673828,
+      "text": "Contents"
+    },
+    {
+      "x0": 63.97600173950195,
+      "y0": 82.09416198730469,
+      "x1": 530.3062744140625,
+      "y1": 128.4940185546875,
+      "text": "Introduction \nxiii\nAbout Career Cards \nxiii\nUtilising Career Cards \nxiii"
+    },
+    {
+      "x0": 63.97600173950195,
+      "y0": 145.11117553710938,
+      "x1": 530.2982788085938,
+      "y1": 525.5502319335938,
+      "text": "Agriculture and Allied Sciences\nAgricultural Engineer\n3\nAgronomist\n5\nAnimal Health Worker\n7\nAquaculture Worker\n9\nDairy Farmer/Entrepreneur\n11\nDairy Technologist\n13\nFarmer: Backyard Poultry/Small Poultry\n15\nFish and Sea Food Processor\n17\nFisheries Development Officer\n19\nFisheries Extension Officer\n21\nFisheries Officer\n23\nFishery Technician/Aquaculture Technician\n25\nFlorist\n27\nHorticulturist\n29\nHydroponics Technician\n31\nPisciculturist\n33\nSeed Technologist\n35\nShrimp Farmer\n37\nSoil Scientist\n39\nTea Plantation Manager\n41\nVegetable Grower\n43\nVeterinarian \n45\nVineyard Grower\n47"
+    },
+    {
+      "x0": 63.97600173950195,
+      "y0": 538.2219848632812,
+      "x1": 530.2969970703125,
+      "y1": 728.302978515625,
+      "text": "Arts, Media, Marketing and Entertainment\nActor\n51\nAnchor\n53\nAnimator\n55\nArchivist\n57\nArt Dealer\n59\nArt Director\n61\nArt Historian\n63\nArtist\n65\nBlogger\n67\nBrand Manager\n69\nCalligrapher\n71"
+    }
+  ]
+}

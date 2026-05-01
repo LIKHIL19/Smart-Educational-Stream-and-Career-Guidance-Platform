@@ -1,0 +1,65 @@
+req_id,applies_to_type,applies_to_id,subject_name,requirement_level,min_level,notes
+SR201,stream,BTECH_CSE,Mathematics,mandatory,12,Engineering eligibility
+SR202,stream,BTECH_CSE,Physics,mandatory,12,Core engineering
+SR203,stream,BTECH_MECH,Mathematics,mandatory,12,Engineering eligibility
+SR204,stream,BTECH_MECH,Physics,mandatory,12,Mechanics base
+SR205,stream,BTECH_CIVIL,Mathematics,mandatory,12,Structural math
+SR206,stream,BTECH_CIVIL,Physics,mandatory,12,Engineering base
+SR207,stream,BTECH_EEE,Mathematics,mandatory,12,Electrical math
+SR208,stream,BTECH_EEE,Physics,mandatory,12,Electromagnetics
+SR209,stream,BTECH_ECE,Mathematics,mandatory,12,Circuit math
+SR210,stream,BTECH_ECE,Physics,mandatory,12,Electronics base
+SR211,stream,BTECH_IT,Mathematics,mandatory,12,IT eligibility
+SR212,stream,BTECH_IT,Physics,mandatory,12,Engineering base
+SR213,stream,MBBS,Biology,mandatory,12,Medical eligibility
+SR214,stream,MBBS,Chemistry,mandatory,12,Medical eligibility
+SR215,stream,MBBS,Physics,mandatory,12,Medical eligibility
+SR216,stream,BDS,Biology,mandatory,12,Dental eligibility
+SR217,stream,BDS,Chemistry,mandatory,12,Medical base
+SR218,stream,BAMS,Biology,mandatory,12,Ayurveda base
+SR219,stream,BHMS,Biology,mandatory,12,Homeopathy base
+SR220,stream,BSC_NURSING,Biology,mandatory,12,Nursing eligibility
+SR221,stream,BPHARM,Chemistry,mandatory,12,Pharma base
+SR222,stream,BPT,Biology,mandatory,12,Physiotherapy base
+SR223,stream,BVSC,Biology,mandatory,12,Veterinary base
+SR224,stream,BSC_BIOTECH,Biology,mandatory,12,Life sciences
+SR225,stream,BSC_MICRO,Biology,mandatory,12,Microbiology base
+SR226,stream,BSC_FORENSIC,Chemistry,mandatory,12,Forensic analysis
+SR227,stream,BSC_PHY,Physics,mandatory,12,Core physics
+SR228,stream,BSC_CHEM,Chemistry,mandatory,12,Chemical science
+SR229,stream,BSC_MATH,Mathematics,mandatory,12,Math specialization
+SR230,stream,BSTAT,Mathematics,mandatory,12,Statistics base
+SR231,stream,BARCH,Mathematics,mandatory,12,Architecture eligibility
+SR232,stream,BARCH,Physics,mandatory,12,Design physics
+SR233,stream,BCA,Mathematics,preferred,12,Programming logic
+SR234,stream,BCA,Computer Science,preferred,12,Software base
+SR235,stream,BCOM_H,Accountancy,mandatory,12,Commerce base
+SR236,stream,BCOM_AF,Accountancy,mandatory,12,Finance base
+SR237,stream,BCOM_BI,Accountancy,mandatory,12,Banking base
+SR238,stream,BBA,Any,mandatory,12,Open to all streams
+SR239,stream,BMS,Any,mandatory,12,Open to all streams
+SR240,stream,BCOM_LLB,Any,mandatory,12,Integrated law
+SR241,stream,BA_LLB,Any,mandatory,12,Integrated law
+SR242,stream,BBA_LLB,Any,mandatory,12,Integrated law
+SR243,stream,BA_ECO,Economics,mandatory,12,Economics base
+SR244,stream,BA_PSY,Any,mandatory,12,Arts stream
+SR245,stream,BA_ENG,Any,mandatory,12,Arts stream
+SR246,stream,BA_HIS,Any,mandatory,12,Arts stream
+SR247,stream,BA_POL,Any,mandatory,12,Arts stream
+SR248,stream,BA_SOC,Any,mandatory,12,Arts stream
+SR249,stream,BJMC,Any,mandatory,12,Media studies
+SR250,stream,BFA,Any,mandatory,12,Creative arts
+SR251,stream,BDES,Any,mandatory,12,Design aptitude
+SR252,stream,BHM,Any,mandatory,12,Hospitality
+SR253,stream,BTTM,Any,mandatory,12,Tourism
+SR254,stream,BLIB,Any,mandatory,12,Library studies
+SR255,stream,BSW,Any,mandatory,12,Social work
+SR256,stream,INT_MBA,Any,mandatory,12,Direct MBA entry
+SR257,stream,CA,Accountancy,mandatory,12,CA eligibility
+SR258,stream,CS,Any,mandatory,12,Company law
+SR259,stream,CFA,Mathematics,mandatory,12,Finance analytics
+SR260,stream,BHMCT,Any,mandatory,12,Hotel & catering
+SR261,stream,BSC_AGRI,Biology,mandatory,12,Agriculture base
+SR262,stream,BSC_AVI,Mathematics,mandatory,12,Aviation eligibility
+SR263,stream,DIP_AVI,Any,mandatory,12,Aviation training
+SR264,stream,BSC_NAUT,Mathematics,mandatory,12,Navigation eligibility

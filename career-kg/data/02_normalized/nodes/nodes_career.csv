@@ -1,0 +1,609 @@
+career_id,career_name,career_category,related_streams,typical_duties,required_skills,recommended_education_path,job_type,is_government_role,future_growth_outlook,required_certifications,work_environment,difficulty_level,source_file
+C10_001,Postal GDS (Grameen Dak Sewak),Government Support,Arts/General,Mail delivery and branch office support,Basic literacy;local navigation;time management,10th pass + departmental training,Part-time/Contract,Yes,Stable,,Rural outdoor,Low,career_catalog_C10_CLEAN.csv
+C10_002,Forest Guard,Government Security,Science/General,Forest patrol and wildlife protection,Physical fitness;alertness;basic ecology,10th/12th pass + selection training,Full-time,Yes,Stable,Govt training,Outdoor/Forest,Medium,career_catalog_C10_CLEAN.csv
+C10_003,Home Guard,Public Safety,General,Assist police and disaster response,Discipline;physical fitness;teamwork,10th pass + training,Part-time/Volunteer,Yes,Moderate,Govt training,Outdoor/Field,Medium,career_catalog_C10_CLEAN.csv
+C10_004,Peon/Office Attendant,Administrative Support,Arts/General,File movement and office errands,Communication;basic organization,10th pass,Full-time,Yes,Stable,,Office,Low,career_catalog_C10_CLEAN.csv
+C10_005,Driver (Govt Vehicle),Transport Services,General,Drive and maintain official vehicles,Driving skills;vehicle basics,10th pass + valid driving license,Full-time,Yes,Stable,LMV/HMV License,Outdoor/On-road,Medium,career_catalog_C10_CLEAN.csv
+C10_006,Staff Nurse Aide,Healthcare Support,Science,Assist nurses in basic patient care,Caregiving;hygiene awareness,10th pass + aide training,Full-time,Yes,Moderate,Health aide certificate,Hospital/Clinic,Medium,career_catalog_C10_CLEAN.csv
+C10_007,DEO (Data Entry Operator),Administrative IT,Commerce/Arts,Digitize and update records,Typing;computer basics,10th/12th pass + computer course,Full-time,Yes,Moderate,Computer certificate,Office,Low,career_catalog_C10_CLEAN.csv
+C10_008,Clerk Assistant,Administrative Support,Commerce/Arts,Filing and basic clerical work,Organization;basic accounting,10th/12th pass,Full-time,Yes,Stable,,Office,Low,career_catalog_C10_CLEAN.csv
+C10_009,Postman,Government Delivery,Arts/General,Mail sorting and delivery,Navigation;punctuality,10th pass + departmental training,Full-time,Yes,Stable,,Outdoor/Office mix,Medium,career_catalog_C10_CLEAN.csv
+C10_010,Anganwadi Worker,Social Welfare,Arts/General,Child nutrition and preschool activities,Community work;basic health knowledge,10th pass + ICDS training,Full-time,Yes,Stable,Govt training,Rural community,Low,career_catalog_C10_CLEAN.csv
+C10_011,Jail Warder,Correctional Services,General,Prison security and inmate supervision,Discipline;physical fitness,10th/12th pass + training,Full-time,Yes,Stable,Govt training,Prison,Medium,career_catalog_C10_CLEAN.csv
+C10_012,Security Guard,Security Services,General,Protect government premises,Vigilance;physical fitness,10th pass + guard training,Full-time,Yes,Moderate,Security training,Indoor/Outdoor,Low,career_catalog_C10_CLEAN.csv
+C10_013,Hostel Warden Assistant,Education Support,Arts/General,Supervise students and facilities,Discipline;communication,10th/12th pass,Full-time,Yes,Stable,,Hostel campus,Low,career_catalog_C10_CLEAN.csv
+C10_014,Patwari Assistant,Revenue Administration,Arts/Commerce,Assist land record maintenance,Record keeping;local law basics,10th/12th pass + training,Full-time,Yes,Stable,Govt training,Office/Field,Medium,career_catalog_C10_CLEAN.csv
+C10_015,LDC (Lower Division Clerk),Administrative Clerical,Commerce/Arts,Typing and file handling,Typing accuracy;office tools,10th/12th pass + typing test,Full-time,Yes,Stable,Typing certification,Office,Low,career_catalog_C10_CLEAN.csv
+C10_016,Rojgar Sahayak,Employment Services,Arts/General,Assist job placement programs,Communication;data handling,10th/12th pass,Full-time,Yes,Moderate,,Office/Field,Low,career_catalog_C10_CLEAN.csv
+C10_017,Panchayat Sachiv,Local Governance,Arts/General,Village administration support,Documentation;public interaction,10th/12th pass + training,Full-time,Yes,Stable,Govt training,Rural office,Medium,career_catalog_C10_CLEAN.csv
+C10_018,Railway Group D Helper,Railway Services,General,Track cleaning and stores assistance,Physical stamina;teamwork,10th pass + training,Full-time,Yes,Stable,Railway training,Outdoor/Industrial,Medium,career_catalog_C10_CLEAN.csv
+C10_019,RBI Office Attendant,Banking Support,Commerce,Office maintenance and assistance,Discipline;basic banking awareness,10th pass,Full-time,Yes,Stable,,Office,Low,career_catalog_C10_CLEAN.csv
+C10_020,BRO Cook,Defense Support,General,Prepare food for army units,Cooking skills;hygiene,10th pass + training,Full-time,Yes,Stable,BRO training,Remote/Outdoor,Medium,career_catalog_C10_CLEAN.csv
+C10_021,BRO Mason,Construction Support,General,Road and infrastructure construction,Masonry skills;physical endurance,10th pass + skill training,Full-time,Yes,Stable,Trade certificate,Outdoor/Construction,High,career_catalog_C10_CLEAN.csv
+C10_022,Stenographer Assistant,Clerical Specialist,Commerce/Arts,Shorthand typing and documentation,Shorthand;typing speed,10th/12th pass + stenography course,Full-time,Yes,Stable,Steno certificate,Office,Medium,career_catalog_C10_CLEAN.csv
+C10_023,Solar Panel Installer,Renewable Energy,Vocational,Install and maintain solar systems,Electrical basics;field safety,10th pass + solar training,Full-time,No,High,Solar technician certificate,Outdoor/Field,Medium,career_catalog_C10_CLEAN.csv
+C10_024,Green Construction Labor,Sustainable Construction,Vocational,Eco-friendly building work,Manual skills;safety awareness,10th pass + skill training,Contract,No,Moderate,,Construction site,High,career_catalog_C10_CLEAN.csv
+C10_025,Urban Horticulture Worker,Urban Services,General,Maintain parks and gardens,Gardening skills;plant care,10th pass,Full-time,Yes,Moderate,,Outdoor,Low,career_catalog_C10_CLEAN.csv
+C10_026,Beautician Assistant,Beauty Services,Vocational,Assist salon services,Grooming basics;customer handling,10th pass + beauty course,Full-time,No,Moderate,Beauty certificate,Indoor salon,Low,career_catalog_C10_CLEAN.csv
+C10_027,Carpenter Apprentice,Skilled Trades,Vocational,Assist woodwork and furniture making,Tool handling;measurement,10th pass + apprenticeship,Apprentice,No,High,Trade apprenticeship,Workshop,Medium,career_catalog_C10_CLEAN.csv
+C10_028,Automotive Painter,Automobile Trades,Vocational,Vehicle body painting and finishing,Color matching;spray handling,10th pass + trade training,Full-time,No,Moderate,Trade certificate,Workshop,Medium,career_catalog_C10_CLEAN.csv
+C10_029,Health Sanitary Inspector Helper,Public Health,Science,Assist hygiene inspections,Observation;reporting,10th pass + training,Full-time,Yes,Stable,Health training,Field/Office,Medium,career_catalog_C10_CLEAN.csv
+C10_030,IT Helpdesk Technician,IT Support,Science/IT,User computer troubleshooting,Hardware basics;communication,10th/12th pass + IT course,Full-time,No,High,IT support certificate,Office,Medium,career_catalog_C10_CLEAN.csv
+C10_031,Data Entry Operator (Private),Back Office IT,Commerce,Database record input,Typing;software basics,10th/12th pass + computer course,Full-time,No,Moderate,Computer certificate,Office,Low,career_catalog_C10_CLEAN.csv
+C10_032,Hardware Repair Technician,IT Services,Science/IT,PC and printer repairs,Hardware diagnostics,10th pass + hardware course,Full-time,No,High,Hardware certification,Workshop/Field,Medium,career_catalog_C10_CLEAN.csv
+C10_033,Web Design Assistant,IT Creative,IT,Assist basic website creation,HTML/CSS basics,10th/12th pass + web course,Freelance/Full-time,No,High,Web design certificate,Office/Remote,Medium,career_catalog_C10_CLEAN.csv
+C10_034,Cyber Cafe Operator,IT Services,General,Manage internet kiosks,Computer operation;customer service,10th pass,Full-time,No,Low,,Indoor shop,Low,career_catalog_C10_CLEAN.csv
+C10_035,Photoshop Operator,Creative Media,Arts,Image editing for print/digital,Design tools;creativity,10th pass + design course,Full-time,No,Moderate,Design certificate,Office/Studio,Medium,career_catalog_C10_CLEAN.csv
+C10_036,Tally Operator,Accounting Support,Commerce,Accounting data entry,Tally software;basic accounts,10th/12th pass + Tally course,Full-time,No,High,Tally certification,Office,Medium,career_catalog_C10_CLEAN.csv
+C10_037,Pharmacy Assistant,Healthcare Support,Science,Medicine dispensing support,Drug knowledge;accuracy,10th/12th pass + pharmacy aide course,Full-time,No,Moderate,Pharmacy aide certificate,Pharmacy,Medium,career_catalog_C10_CLEAN.csv
+C10_038,Lab Assistant,Medical Diagnostics,Science,Assist sample testing,Laboratory basics;precision,10th/12th pass + lab training,Full-time,No,Moderate,Lab assistant certificate,Lab,Medium,career_catalog_C10_CLEAN.csv
+C10_039,Nursing Aide,Healthcare Support,Science,Patient care assistance,Caregiving;hygiene,10th pass + nursing aide course,Full-time,No,High,Nursing aide certificate,Hospital,Medium,career_catalog_C10_CLEAN.csv
+C10_040,Medical Records Clerk,Healthcare Admin,Commerce,Manage patient records,Documentation;confidentiality,10th/12th pass + records course,Full-time,No,Moderate,,Hospital office,Low,career_catalog_C10_CLEAN.csv
+C10_041,Electrician Apprentice,Skilled Trades,Vocational,Electrical wiring and installs,Electrical safety;tools,10th pass + ITI,Apprentice,No,High,ITI Electrician,Construction/Field,High,career_catalog_C10_CLEAN.csv
+C10_042,Plumber Helper,Skilled Trades,Vocational,Assist plumbing repairs,Manual skills;tool use,10th pass + training,Full-time,No,Moderate,,Construction/Field,Medium,career_catalog_C10_CLEAN.csv
+C10_043,Welder Assistant,Industrial Trades,Vocational,Assist metal joining,Equipment handling;safety,10th pass + welding course,Full-time,No,High,Welding certificate,Workshop,High,career_catalog_C10_CLEAN.csv
+C10_044,Mechanic Helper,Automobile Services,Vocational,Assist vehicle repair,Mechanical basics,10th pass + training,Full-time,No,High,,Garage,Medium,career_catalog_C10_CLEAN.csv
+C10_045,Machine Operator,Manufacturing,General,Operate factory machinery,Machine handling;safety,10th pass + training,Full-time,No,High,,Factory,Medium,career_catalog_C10_CLEAN.csv
+C10_046,Assembly Line Worker,Manufacturing,General,Product assembly tasks,Repetition handling;accuracy,10th pass,Full-time,No,Moderate,,Factory,Low,career_catalog_C10_CLEAN.csv
+C10_047,Quality Checker,Manufacturing Quality,General,Inspect product defects,Attention to detail,10th/12th pass,Full-time,No,Moderate,,Factory,Medium,career_catalog_C10_CLEAN.csv
+C10_048,Packaging Worker,Logistics,General,Product packing and labeling,Speed;accuracy,10th pass,Full-time,No,Moderate,,Warehouse,Low,career_catalog_C10_CLEAN.csv
+C10_049,Indian Army Soldier,Defense,General,National defense duties,Physical fitness;discipline,10th/12th pass + selection,Full-time,Yes,Stable,Military training,Field/Remote,High,career_catalog_C10_CLEAN.csv
+C10_050,Railway Track Maintainer,Railway Services,General,Track and bridge upkeep,Physical endurance;alertness,10th pass + training,Full-time,Yes,Stable,Railway training,Outdoor,High,career_catalog_C10_CLEAN.csv
+C10_051,SSC MTS (Office Helper),Government Support,General,General office duties,Discipline;basic literacy,10th pass + SSC exam,Full-time,Yes,Stable,,Office,Low,career_catalog_C10_CLEAN.csv
+C10_052,Police Constable,Law Enforcement,General,Maintain law and order,Physical fitness;public handling,10th/12th pass + training,Full-time,Yes,Stable,Police training,Field,High,career_catalog_C10_CLEAN.csv
+C10_053,Sales Promoter,Retail Sales,Commerce,Product promotion,Communication;persuasion,10th pass,Full-time,No,Moderate,,Retail floor,Low,career_catalog_C10_CLEAN.csv
+C10_054,Cashier,Retail Operations,Commerce,Billing and payments,Basic math;POS handling,10th pass,Full-time,No,Moderate,,Indoor retail,Low,career_catalog_C10_CLEAN.csv
+C10_055,Accounts Clerk,Accounting Support,Commerce,Bookkeeping assistance,Accounting basics,10th/12th pass + course,Full-time,No,High,,Office,Medium,career_catalog_C10_CLEAN.csv
+C10_056,Inventory Assistant,Logistics,Commerce,Stock tracking and updates,Organization;data entry,10th pass,Full-time,No,Moderate,,Warehouse,Low,career_catalog_C10_CLEAN.csv
+C10_057,Hotel Room Attendant,Hospitality,General,Room cleaning and service,Time management;cleanliness,10th pass,Full-time,No,Moderate,,Hotel,Low,career_catalog_C10_CLEAN.csv
+C10_058,Kitchen Helper,Hospitality,General,Food preparation assistance,Hygiene;teamwork,10th pass,Full-time,No,Moderate,,Kitchen,Low,career_catalog_C10_CLEAN.csv
+C10_059,Tour Guide Assistant,Travel & Tourism,Arts,Support tourist activities,Communication;local knowledge,10th pass,Seasonal,No,Moderate,,Outdoor/Travel,Low,career_catalog_C10_CLEAN.csv
+C10_060,Farm Labor Supervisor,Agriculture,General,Supervise farm activities,Leadership;crop knowledge,10th pass,Full-time,No,Moderate,,Outdoor farm,Medium,career_catalog_C10_CLEAN.csv
+C10_061,Dairy Worker,Agriculture,General,Milk collection and handling,Animal care basics,10th pass,Full-time,No,Moderate,,Dairy farm,Low,career_catalog_C10_CLEAN.csv
+C10_062,Poultry Farm Helper,Agriculture,General,Bird feeding and care,Animal handling,10th pass,Full-time,No,Moderate,,Poultry farm,Low,career_catalog_C10_CLEAN.csv
+C10_063,Delivery Driver,Logistics,General,Deliver goods,Navigation;driving,10th pass + license,Full-time,No,High,Driving license,Outdoor,Medium,career_catalog_C10_CLEAN.csv
+C10_064,Taxi Driver,Transport,General,Passenger transport,Driving;customer service,10th pass + license,Full-time,No,Moderate,Driving license,Outdoor,Medium,career_catalog_C10_CLEAN.csv
+C10_065,Warehouse Loader,Logistics,General,Load and unload goods,Physical strength,10th pass,Full-time,No,Moderate,,Warehouse,High,career_catalog_C10_CLEAN.csv
+C10_066,Tailor Assistant,Garment Services,Vocational,Assist stitching work,Hand sewing basics,10th pass + tailoring course,Full-time,No,Moderate,,Workshop,Low,career_catalog_C10_CLEAN.csv
+C10_067,Beauty Salon Helper,Beauty Services,Vocational,Assist salon operations,Customer handling;grooming,10th pass,Full-time,No,Moderate,,Salon,Low,career_catalog_C10_CLEAN.csv
+C10_068,Event Setup Worker,Event Services,General,Stage and venue setup,Manual skills;coordination,10th pass,Contract,No,Moderate,,Outdoor/Indoor,Medium,career_catalog_C10_CLEAN.csv
+C10_069,Digital Marketing Intern,Digital Services,Commerce/IT,Social media posting and support,Content basics;tools,10th/12th pass + course,Internship,No,High,,Office/Remote,Medium,career_catalog_C10_CLEAN.csv
+DIP_001,Chemical Plant Operator,Process Engineering,Chemical,Monitor reactors and plant processes,Process control;chemical safety,Diploma Chemical Engineering,Full-time,No,High,,Industrial plant,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_002,Foundry Technician,Manufacturing,Mechanical,Metal casting and mold handling,Heat handling;precision,Diploma Mechanical Engineering,Full-time,No,Moderate,,Foundry,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_003,Boiler Operator,Power & Utilities,Mechanical,Steam generation and boiler maintenance,Pressure systems;monitoring,Diploma Mechanical Engineering,Full-time,No,High,Boiler competency certificate,Factory/Plant,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_004,CNC Machine Operator,Advanced Manufacturing,Mechanical,Operate CNC cutting machines,G-code basics;machine setup,Diploma Mechanical Engineering,Full-time,No,High,,Workshop,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_005,Robotics Technician,Industrial Automation,Mechanical/Electronics,Robot programming and maintenance,Automation basics;PLC logic,Diploma Mechatronics,Full-time,No,High,,Factory,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_006,PLC Programmer,Automation & Controls,Electrical/Electronics,Develop ladder logic programs,PLC programming;debugging,Diploma Electrical/Electronics,Full-time,No,High,PLC certification,Factory,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_007,SCADA Operator,Process Automation,Electrical/Electronics,Monitor automated systems,SCADA software;analysis,Diploma Electrical/Electronics,Full-time,No,High,,Control room,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_008,Elevator Technician,Building Services,Electrical,Install and maintain elevators,Electrical safety;mechanics,Diploma Electrical Engineering,Full-time,No,High,,High-rise buildings,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_009,Fire Fighting Equipment Technician,Industrial Safety,Mechanical,Install and service safety systems,Fire safety standards,Diploma Mechanical Engineering,Full-time,No,High,Fire safety certification,Industrial sites,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_010,Piping Supervisor,Oil & Gas Projects,Mechanical,Supervise pipeline installation,Piping drawings;coordination,Diploma Mechanical Engineering,Full-time,No,High,,Construction site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_011,Workshop Foreman,Industrial Supervision,Mechanical,Manage shop floor operations,Leadership;planning,Diploma Mechanical Engineering,Full-time,No,Moderate,,Workshop,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_012,Garage Supervisor,Automobile Services,Automobile,Oversee service bays and staff,Diagnostics;team handling,Diploma Automobile Engineering,Full-time,No,Moderate,,Garage,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_013,Lab Calibration Technician,Quality Assurance,Electronics,Test and calibrate instruments,Measurement accuracy,Diploma Electronics Engineering,Full-time,No,High,,Calibration lab,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_014,Metrology Technician,Manufacturing QA,Mechanical,Precision measurement tasks,Gauges;standards,Diploma Mechanical Engineering,Full-time,No,High,,QA lab,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_015,Non-Destructive Testing Technician,Inspection & QA,Mechanical,Ultrasonic/radiography testing,Material inspection,Diploma Mechanical Engineering,Full-time,No,High,NDT Level certification,Field/Plant,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_016,Painting Booth Operator,Surface Engineering,Mechanical,Industrial coating operations,Surface finishing,Diploma Mechanical Engineering,Full-time,No,Moderate,,Paint booth,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_017,Battery Assembly Technician,EV Manufacturing,Electrical,Assemble battery cells and packs,Electrical handling,Diploma Electrical Engineering,Full-time,No,High,,EV plant,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_018,Solar Panel Technician,Renewable Energy,Electrical,Install and maintain PV systems,Electrical wiring;field safety,Diploma Electrical Engineering,Full-time,No,High,,Outdoor/Field,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_019,Wind Turbine Technician,Renewable Energy,Electrical,Maintain turbines and blades,Electrical systems;climbing,Diploma Electrical Engineering,Full-time,No,High,,Wind farms,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_020,Biomedical Equipment Technician,Healthcare Engineering,Electronics,Maintain hospital devices,Electronics diagnostics,Diploma Biomedical/Electronics,Full-time,No,High,,Hospital,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_021,Telecom Tower Technician,Telecommunications,Electronics,Install and service BTS towers,RF basics;climbing,Diploma Electronics Engineering,Full-time,No,High,,Outdoor towers,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_022,Data Center Technician,IT Infrastructure,Electronics/IT,Maintain servers and racks,Networking basics,Diploma Electronics/IT,Full-time,No,High,,Data center,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_023,PCB Assembler,Electronics Manufacturing,Electronics,Solder and assemble PCBs,Soldering precision,Diploma Electronics Engineering,Full-time,No,Moderate,,Electronics plant,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_024,Drone Technician,Aerospace Tech,Electronics,Assemble and repair UAVs,Electronics;mechanics,Diploma Electronics Engineering,Full-time,No,High,,Workshop/Field,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_025,3D Printing Operator,Advanced Manufacturing,Mechanical,Operate additive manufacturing machines,CAD basics;materials,Diploma Mechanical Engineering,Full-time,No,High,,Prototype lab,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_026,Marine Electrical Technician,Marine Engineering,Electrical,Ship electrical wiring and systems,Dual power systems,Diploma Marine Electrical,Full-time,No,High,,Shipyard/Ship,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_027,Railway Signal Technician,Railway Engineering,Electronics,Maintain railway signaling systems,Diploma Electronics Engineering,Diploma Electronics Engineering,Full-time,Yes,Stable,,Railway field,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_028,Airport Ground Equipment Technician,Aviation Ground Ops,Mechanical,Maintain baggage loaders and tugs,Mechanical maintenance,Diploma Mechanical Engineering,Full-time,No,High,,Airport apron,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_029,Smart Meter Installer,Power Distribution,Electrical,Install smart energy meters,Meter wiring,Diploma Electrical Engineering,Full-time,No,High,,Field/Residential,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_030,EV Charging Station Technician,EV Infrastructure,Electrical,Install EV charging units,Power electronics basics,Diploma Electrical Engineering,Full-time,No,High,,Outdoor/Urban,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_031,Junior Engineer (Civil),Construction Engineering,Civil,Site supervision and measurements,Surveying;planning,Diploma Civil Engineering,Full-time,Yes,Stable,,Construction site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_032,Junior Engineer (Mechanical),Industrial Engineering,Mechanical,Machine maintenance and supervision,Maintenance planning,Diploma Mechanical Engineering,Full-time,Yes,Stable,,Factory,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_033,Junior Engineer (Electrical),Electrical Engineering,Electrical,Power systems supervision,Electrical systems,Diploma Electrical Engineering,Full-time,Yes,Stable,,Plant/Site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_034,CAD Draughtsman,Engineering Design,Civil/Mechanical,Prepare technical drawings,AutoCAD,Diploma Civil/Mechanical,Full-time,No,High,,Office,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_035,Quality Control Technician,Manufacturing QA,Mechanical,Inspect product quality,Standards knowledge,Diploma Mechanical Engineering,Full-time,No,High,,Factory QA,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_036,Maintenance Technician,Industrial Maintenance,Mechanical/Electrical,Repair industrial equipment,Fault diagnosis,Diploma Engineering,Full-time,No,High,,Industrial unit,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_037,Production Supervisor,Manufacturing Operations,Mechanical,Oversee assembly line,Line balancing,Diploma Mechanical Engineering,Full-time,No,High,,Factory floor,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_038,Electronics Technician,Service Engineering,Electronics,Repair appliances and circuits,Circuit analysis,Diploma Electronics Engineering,Full-time,No,High,,Service center,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_039,IT Support Technician,IT Services,IT,Network and hardware support,Troubleshooting,Diploma IT/Computer Engg,Full-time,No,High,,Office,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_040,Software Tester,IT Quality Assurance,IT,Manual testing and bug reporting,Testing fundamentals,Diploma IT/CS,Full-time,No,High,,Office,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_041,Civil Site Supervisor,Infrastructure Projects,Civil,Monitor construction works,Site coordination,Diploma Civil Engineering,Full-time,No,High,,Construction site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_042,Mechanical Fitter,Heavy Industry,Mechanical,Assembly and fitting of machinery,Tool usage,Diploma Mechanical Engineering,Full-time,No,High,,Workshop,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_043,Electrical Supervisor,Power Systems,Electrical,Supervise panel installations,Panel wiring,Diploma Electrical Engineering,Full-time,No,High,,Industrial site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_044,Instrumentation Technician,Process Control,Instrumentation,Maintain sensors and controllers,Instrumentation calibration,Diploma Instrumentation,Full-time,No,High,,Process plant,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_045,Automobile Technician,Automotive Services,Automobile,Vehicle diagnostics and repair,Diagnostics,Diploma Automobile Engineering,Full-time,No,High,,Service station,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_046,Network Technician,Networking & Telecom,IT,LAN/WAN setup and maintenance,Networking,Diploma IT/Networking,Full-time,No,High,,Office/Field,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_047,Survey Assistant,Surveying & Mapping,Civil,Land measurement tasks,Survey instruments,Diploma Civil Engineering,Full-time,No,Moderate,,Outdoor field,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_048,Tool Room Operator,Precision Engineering,Mechanical,Tool manufacturing and machining,Precision machining,Diploma Mechanical Engineering,Full-time,No,High,,Tool room,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_049,Welding Inspector,Fabrication QA,Mechanical,Weld quality inspection,Weld testing,Diploma Mechanical Engineering,Full-time,No,High,Welding inspector cert,Industrial site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_050,HVAC Technician,Building Services,Mechanical,AC system installation and repair,HVAC servicing,Diploma Mechanical Engineering,Full-time,No,High,,Buildings/Hotels,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_051,Railway JE (Mechanical),Railway Engineering,Mechanical,Train maintenance,Rolling stock,Diploma Mechanical Engineering,Full-time,Yes,Stable,,Railway depot,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_052,SSC JE (Civil/Electrical),Government Engineering,Civil/Electrical,Govt project execution,Govt standards,Diploma + SSC exam,Full-time,Yes,Stable,,Field/Office,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_053,DRDO Technician,Defense Research,Mechanical/Electronics,Defense equipment support,Defense systems,Diploma Engineering,Full-time,Yes,Stable,,Research lab,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_054,BHEL Junior Engineer,Power Engineering,Mechanical/Electrical,Power plant machinery maintenance,Turbine systems,Diploma Engineering,Full-time,Yes,Stable,,Power plant,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_055,BSNL Telecom Assistant,Telecom PSU,Electronics,Network installations,Telecom basics,Diploma Electronics Engineering,Full-time,Yes,Stable,,Field/Exchange,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_056,PWD Overseer,Public Works,Civil,Road and building maintenance,Maintenance supervision,Diploma Civil Engineering,Full-time,Yes,Stable,,Field,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_057,IOCL Refinery Technician,Oil & Gas,Chemical,Refinery process operations,Process operations,Diploma Chemical Engineering,Full-time,Yes,Stable,,Refinery,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_058,ONGC Field Operator,Oil Exploration,Mechanical/Chemical,Drilling support operations,Rig operations,Diploma Engineering,Full-time,Yes,Stable,,Oil field,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_059,NTPC Electrical Technician,Power Generation,Electrical,Electrical maintenance tasks,Power maintenance,Diploma Electrical Engineering,Full-time,Yes,Stable,,Power plant,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_060,ISRO Technical Assistant,Aerospace Research,Mechanical/Electronics,Assembly and testing,Precision assembly,Diploma Engineering,Full-time,Yes,Stable,,Research lab,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_061,TCS IT Support,IT Services,IT,Enterprise IT support,ITIL basics,Diploma IT/CS,Full-time,No,High,,Office,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_062,L&T Site Engineer,Construction Projects,Civil,Project execution support,Execution planning,Diploma Civil Engineering,Full-time,No,High,,Construction site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_063,Tata Motors Mechanic,Automotive Manufacturing,Mechanical,Vehicle assembly and testing,Assembly skills,Diploma Mechanical Engineering,Full-time,No,High,,Manufacturing plant,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_064,Wipro Service Engineer,IT Services,IT,Client IT infrastructure support,Customer support,Diploma IT/CS,Full-time,No,High,,Office/Client site,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_065,Unitech Junior Architect,Construction Design,Civil,Assist building design,Drafting,Diploma Civil Engineering,Full-time,No,Moderate,,Design office,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_066,Bajaj Auto Technician,Automobile Manufacturing,Mechanical,Two-wheeler production support,Assembly,Diploma Mechanical Engineering,Full-time,No,High,,Factory,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_067,Reliance Energy Supervisor,Power Utilities,Electrical,Power distribution supervision,Grid operations,Diploma Electrical Engineering,Full-time,No,High,,Utility site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_068,Siemens Instrumentation Technician,Industrial Automation,Instrumentation,Control system servicing,PLC/Instrumentation,Diploma Instrumentation,Full-time,No,High,,Industrial site,High,career_catalog_DIPLOMA_CLEAN.csv
+DIP_069,Hero MotoCorp Fitter,Automotive Assembly,Mechanical,Production line fitting,Fitting skills,Diploma Mechanical Engineering,Full-time,No,High,,Factory,Medium,career_catalog_DIPLOMA_CLEAN.csv
+DIP_070,HPCL Process Technician,Refinery Operations,Chemical,Process unit monitoring,Process control,Diploma Chemical Engineering,Full-time,Yes,Stable,,Refinery,High,career_catalog_DIPLOMA_CLEAN.csv
+ITI_001,Health Sanitary Inspector,Public Health & Safety,Science,Inspect hygiene standards in public areas,Inspection;reporting,ITI Health Sanitary Inspector,Full-time,Yes,Stable,,Field/Institution,Medium,career_catalog_ITI_CLEAN.csv
+ITI_002,Baker & Confectioner,Food Production,Hospitality,Bread and pastry preparation,Baking techniques,ITI Baker & Confectioner,Full-time,No,Moderate,,Bakery,Medium,career_catalog_ITI_CLEAN.csv
+ITI_003,Foundryman,Metal Manufacturing,Mechanical,Metal melting and casting,Heat handling;casting,ITI Foundryman,Full-time,No,Moderate,,Foundry,High,career_catalog_ITI_CLEAN.csv
+ITI_004,Mechanic (Radio & TV),Electronics Repair,Electronics,Repair consumer electronic devices,Circuit diagnostics,ITI Electronics Mechanic,Full-time,No,Moderate,,Service shop,Medium,career_catalog_ITI_CLEAN.csv
+ITI_005,Insurance Agent,Financial Services,Commerce,Policy sales and customer acquisition,Sales;communication,12th + IRDA training,Commission,No,High,IRDA License,Field/Office,Low,career_catalog_ITI_CLEAN.csv
+ITI_006,Retail Sales Executive,Retail Services,Commerce,Customer service and billing,Communication;POS handling,ITI Retail or 12th,Full-time,No,Moderate,,Retail store,Low,career_catalog_ITI_CLEAN.csv
+ITI_007,Beauty Therapist,Beauty & Wellness,General,Provide salon treatments,Grooming skills,ITI Beauty & Wellness,Full-time,No,Moderate,,Salon,Low,career_catalog_ITI_CLEAN.csv
+ITI_008,Domestic Tailor,Garment Services,Vocational,Custom garment stitching,Pattern cutting,ITI Tailor,Self-employed,No,Moderate,,Workshop/Home,Low,career_catalog_ITI_CLEAN.csv
+ITI_009,Catering Assistant,Hospitality Services,Hospitality,Food service at events,Hygiene;coordination,ITI Catering/Hotel Trade,Contract,No,Moderate,,Event sites,Low,career_catalog_ITI_CLEAN.csv
+ITI_010,Agricultural Technician,Agriculture Services,Agriculture,Operate farm tools and machinery,Agri equipment handling,ITI Agriculture,Full-time,No,Moderate,,Farm/Field,Medium,career_catalog_ITI_CLEAN.csv
+ITI_011,Fishery Assistant,Aquaculture,Agriculture,Fish farming support,Fish handling,ITI Fishery,Full-time,No,Moderate,,Fish farm,Low,career_catalog_ITI_CLEAN.csv
+ITI_012,Horticulture Worker,Horticulture,Agriculture,Nursery and garden maintenance,Plant care,ITI Horticulture,Full-time,No,Moderate,,Gardens/Nursery,Low,career_catalog_ITI_CLEAN.csv
+ITI_013,Poultry Farm Supervisor,Animal Husbandry,Agriculture,Poultry operations oversight,Farm supervision,ITI Poultry Farming,Full-time,No,Moderate,,Poultry farm,Medium,career_catalog_ITI_CLEAN.csv
+ITI_014,Dairy Farm Operator,Dairy Production,Agriculture,Milk processing and handling,Dairy operations,ITI Dairy Technology,Full-time,No,Moderate,,Dairy farm,Medium,career_catalog_ITI_CLEAN.csv
+ITI_015,Sericulture Assistant,Silk Production,Agriculture,Silkworm rearing,Silk farming,ITI Sericulture,Full-time,No,Low,,Farm unit,Low,career_catalog_ITI_CLEAN.csv
+ITI_016,Apiculture Worker,Beekeeping,Agriculture,Honey extraction and hive care,Bee handling,ITI Apiculture,Full-time,No,Moderate,,Apiary,Low,career_catalog_ITI_CLEAN.csv
+ITI_017,Landscaping Technician,Outdoor Services,Agriculture,Garden layout and maintenance,Landscape tools,ITI Horticulture,Full-time,No,Moderate,,Parks/Resorts,Medium,career_catalog_ITI_CLEAN.csv
+ITI_018,Event Decorator,Event Services,General,Venue decoration setup,Creative arrangement,ITI Decoration/Vocational,Contract,No,Moderate,,Event sites,Medium,career_catalog_ITI_CLEAN.csv
+ITI_019,Security Supervisor,Security Services,General,Supervise security teams,Leadership;alertness,ITI Security + experience,Full-time,No,Moderate,,Commercial buildings,Medium,career_catalog_ITI_CLEAN.csv
+ITI_020,Fitness Trainer Assistant,Health & Fitness,General,Assist gym training sessions,Exercise basics,ITI Fitness Trainer,Full-time,No,High,,Gym,Medium,career_catalog_ITI_CLEAN.csv
+ITI_021,Yoga Instructor,Wellness,General,Yoga instruction,Yoga practice,ITI Yoga Instructor,Freelance,No,High,Yoga Certification,Studio,Low,career_catalog_ITI_CLEAN.csv
+ITI_022,Sports Coach,Sports Training,General,Train local teams,Coaching skills,ITI Sports Training,Contract,No,Moderate,,Playground,Medium,career_catalog_ITI_CLEAN.csv
+ITI_023,Music Teacher,Arts & Education,Arts,Teach music instruments/vocals,Musical proficiency,ITI Music/Vocational,Freelance,No,Moderate,,Studio/Classroom,Medium,career_catalog_ITI_CLEAN.csv
+ITI_024,Dance Instructor,Performing Arts,Arts,Dance training,Choreography,ITI Dance/Vocational,Freelance,No,Moderate,,Studio,Low,career_catalog_ITI_CLEAN.csv
+ITI_025,Driver (Heavy Vehicle),Transport & Logistics,General,Operate trucks and trailers,Heavy vehicle driving,10th + ITI Driving,Full-time,No,High,HVD License,Road/Field,Medium,career_catalog_ITI_CLEAN.csv
+ITI_026,Forklift Operator,Warehouse Operations,Mechanical,Material handling,Forklift control,ITI Operator Trade,Full-time,No,Moderate,,Warehouse,Medium,career_catalog_ITI_CLEAN.csv
+ITI_027,Crane Operator,Construction Equipment,Mechanical,Lifting operations,Load handling,ITI Crane Operator,Full-time,No,High,Operator license,Construction site,High,career_catalog_ITI_CLEAN.csv
+ITI_028,Delivery Supervisor,Logistics,General,Manage delivery routes,Coordination skills,ITI Logistics/Experience,Full-time,No,Moderate,,Office/Field,Medium,career_catalog_ITI_CLEAN.csv
+ITI_029,Traffic Marshal,Site Safety,General,Traffic control at sites,Safety awareness,ITI Safety/Training,Contract,No,Moderate,,Outdoor sites,Medium,career_catalog_ITI_CLEAN.csv
+ITI_030,Waste Management Technician,Environmental Services,General,Recycling and waste processing,Waste handling,ITI Environmental Trade,Full-time,Yes,High,,Plant/Field,Medium,career_catalog_ITI_CLEAN.csv
+ITI_031,Fitter,Mechanical Trades,Mechanical,Machine fitting and assembly,Precision fitting,ITI Fitter,Full-time,No,High,,Factory,High,career_catalog_ITI_CLEAN.csv
+ITI_032,Electrician,Electrical Trades,Electrical,Wiring installations,Electrical safety,ITI Electrician,Full-time,No,High,,Site/Building,High,career_catalog_ITI_CLEAN.csv
+ITI_033,Welder (Arc/Gas),Fabrication,Mechanical,Metal welding,Welding techniques,ITI Welder,Full-time,No,High,,Workshop,High,career_catalog_ITI_CLEAN.csv
+ITI_034,Turner,Machine Shop,Mechanical,Lathe machining,Machine handling,ITI Turner,Full-time,No,High,,Workshop,High,career_catalog_ITI_CLEAN.csv
+ITI_035,Mechanic (Motor Vehicle),Automobile Services,Automobile,Vehicle repairs,Diagnostics,ITI Motor Mechanic,Full-time,No,High,,Garage,Medium,career_catalog_ITI_CLEAN.csv
+ITI_036,Mechanic (Diesel),Heavy Vehicles,Automobile,Diesel engine repairs,Engine systems,ITI Diesel Mechanic,Full-time,No,High,,Transport depot,High,career_catalog_ITI_CLEAN.csv
+ITI_037,Plumber,Building Services,Mechanical,Pipe installations,Plumbing skills,ITI Plumber,Full-time,No,Moderate,,Buildings,Medium,career_catalog_ITI_CLEAN.csv
+ITI_038,Carpenter,Construction Trades,Mechanical,Woodwork and fittings,Carpentry tools,ITI Carpenter,Full-time,No,Moderate,,Construction site,Medium,career_catalog_ITI_CLEAN.csv
+ITI_039,Refrigeration/AC Technician,HVAC Services,Mechanical,Cooling system maintenance,Refrigeration systems,ITI RAC,Full-time,No,High,,Buildings/Plants,High,career_catalog_ITI_CLEAN.csv
+ITI_040,Draughtsman (Mechanical),Technical Design,Mechanical,Prepare mechanical drawings,CAD drafting,ITI Draughtsman Mechanical,Full-time,No,High,,Office,Medium,career_catalog_ITI_CLEAN.csv
+ITI_041,Draughtsman (Civil),Technical Design,Civil,Prepare building drawings,CAD drafting,ITI Draughtsman Civil,Full-time,No,High,,Office,Medium,career_catalog_ITI_CLEAN.csv
+ITI_042,Wireman,Electrical Assembly,Electrical,Panel and wiring works,Wiring accuracy,ITI Wireman,Full-time,No,High,,Industrial unit,High,career_catalog_ITI_CLEAN.csv
+ITI_043,Mason (Bricklayer),Construction,Civil,Masonry work,Brickwork skills,ITI Mason,Full-time,No,Moderate,,Construction site,High,career_catalog_ITI_CLEAN.csv
+ITI_044,Painter (Industrial),Surface Engineering,Mechanical,Industrial painting,Coating skills,ITI Painter,Full-time,No,Moderate,,Factory,Medium,career_catalog_ITI_CLEAN.csv
+ITI_045,Tool & Die Maker,Precision Manufacturing,Mechanical,Mould and die making,Precision machining,ITI Tool & Die Maker,Full-time,No,High,,Tool room,High,career_catalog_ITI_CLEAN.csv
+ITI_046,Instrumentation Mechanic,Process Control,Instrumentation,Maintain instruments,Calibration basics,ITI Instrument Mechanic,Full-time,No,High,,Process plant,High,career_catalog_ITI_CLEAN.csv
+ITI_047,Electroplater,Surface Treatment,Mechanical,Metal plating,Chemical handling,ITI Electroplater,Full-time,No,Moderate,,Plating unit,Medium,career_catalog_ITI_CLEAN.csv
+ITI_048,Moulder,Foundry Operations,Mechanical,Mould preparation,Casting methods,ITI Moulder,Full-time,No,Moderate,,Foundry,High,career_catalog_ITI_CLEAN.csv
+ITI_049,Sheet Metal Worker,Fabrication,Mechanical,Duct and panel fabrication,Sheet forming,ITI Sheet Metal Worker,Full-time,No,High,,Workshop,High,career_catalog_ITI_CLEAN.csv
+ITI_050,Motor Mechanic (2-Wheeler),Automobile Repair,Automobile,Bike servicing,Engine tuning,ITI Two-Wheeler Mechanic,Full-time,No,High,,Service center,Medium,career_catalog_ITI_CLEAN.csv
+ITI_051,Tractor Mechanic,Agricultural Machinery,Automobile,Farm equipment repair,Hydraulics basics,ITI Tractor Mechanic,Full-time,No,High,,Workshop/Farm,Medium,career_catalog_ITI_CLEAN.csv
+ITI_052,Electronics Mechanic,Electronics Services,Electronics,Circuit repairs,Component testing,ITI Electronics Mechanic,Full-time,No,High,,Service center,Medium,career_catalog_ITI_CLEAN.csv
+ITI_053,MMV (Mechanic Motor Vehicle),Advanced Auto Repair,Automobile,Complex vehicle diagnostics,Advanced diagnostics,ITI MMV,Full-time,No,High,,Garage,High,career_catalog_ITI_CLEAN.csv
+ITI_054,Fitter (Construction),Structural Works,Mechanical,Steel structure fitting,Structural assembly,ITI Fitter,Full-time,No,High,,Construction site,High,career_catalog_ITI_CLEAN.csv
+ITI_055,Pipe Fitter,Industrial Piping,Mechanical,Pipeline installation,Piping layout,ITI Pipe Fitter,Full-time,No,High,,Plant/Refinery,High,career_catalog_ITI_CLEAN.csv
+ITI_056,Boiler Attendant,Power & Utilities,Mechanical,Boiler operations,Steam safety,ITI Boiler Attendant,Full-time,No,High,Boiler Certificate,Power plant,High,career_catalog_ITI_CLEAN.csv
+ITI_057,Lift Operator/Maintainer,Building Services,Electrical,Elevator operation and upkeep,Lift systems,ITI Electrician/Fitter,Full-time,No,High,,High-rise buildings,Medium,career_catalog_ITI_CLEAN.csv
+ITI_058,Textile Mill Worker,Textile Manufacturing,Textile,Loom and weaving operations,Textile handling,ITI Textile Trade,Full-time,No,Moderate,,Mill,Medium,career_catalog_ITI_CLEAN.csv
+ITI_059,Leather Technician,Leather Industry,General,Footwear production,Leather processing,ITI Leather Trade,Full-time,No,Moderate,,Factory,Medium,career_catalog_ITI_CLEAN.csv
+ITI_060,Domestic Wireman,Residential Electrical,Electrical,Home wiring services,Electrical safety,ITI Wireman,Self-employed,No,High,,Homes,Medium,career_catalog_ITI_CLEAN.csv
+ITI_061,Hand Compositor,Printing Services,General,Manual print composition,Print layout skills,ITI Printing Trade,Full-time,No,Low,,Printing press,Low,career_catalog_ITI_CLEAN.csv
+ITI_062,Upholsterer,Furniture Services,General,Furniture padding and covering,Material handling,ITI Upholstery,Full-time,No,Moderate,,Workshop,Medium,career_catalog_ITI_CLEAN.csv
+ITI_063,Pattern Maker,Foundry Preparation,Mechanical,Mould pattern creation,Pattern design,ITI Pattern Maker,Full-time,No,High,,Foundry unit,High,career_catalog_ITI_CLEAN.csv
+PG_001,Senior Software Architect,IT Leadership,IT,Enterprise system architecture and governance,System design;technical leadership,M.Tech/M.S plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_002,AI Research Lead,AI and Research,Computer Science,Machine learning research leadership,Advanced ML;mathematics,PhD AI or ML,Full-time,No,High,,Research lab,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_003,Data Science Manager,Analytics Leadership,Data Science,Analytics team leadership,Data strategy;management,M.Sc or MBA plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_004,Cybersecurity Head,IT Security Leadership,IT,Enterprise security operations,Cyber risk leadership,M.Tech or certifications plus experience,Full-time,No,High,,SOC or Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_005,Cloud Solutions Architect,Cloud Architecture,IT,Multi cloud strategy design,Cloud architecture,M.Tech or B.Tech plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_006,Investment Banking Director,Finance Leadership,Commerce,Mergers and acquisitions deal leadership,Financial structuring,MBA Finance,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_007,Strategy Consultant,Management Consulting,Management,Enterprise transformation initiatives,Strategic analysis,MBA plus consulting experience,Full-time,No,High,,Client site,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_008,Chief Marketing Officer,Executive Leadership,Management,Brand and growth strategy ownership,Marketing leadership,MBA Marketing,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_009,HR Director,HR Leadership,Management,Talent and culture strategy,HR strategy,MBA HR,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_010,Finance Controller,Finance and Accounting,Commerce,Financial reporting and controls,Accounting leadership,CA or MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_011,Chief Operating Officer,Executive Leadership,Management,Operations optimization,Operational leadership,MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_012,Legal Counsel,Corporate Legal,Law,In house legal advisory,Corporate law,LLM or LLB plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_013,Research Director,Scientific Leadership,Science,Research program leadership,Research strategy,PhD,Full-time,Yes,High,,Lab or University,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_014,Dean or Professor,Academic Leadership,Any,Academic administration,Academic governance,PhD,Full-time,Yes,Stable,,University,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_015,Hospital CEO,Healthcare Leadership,Management,Hospital chain management,Healthcare leadership,MHA or MBA Healthcare,Full-time,No,High,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_016,Pharma R and D Head,Pharmaceutical Research,Pharmacy,Drug discovery leadership,Research strategy,PhD Pharmacy,Full-time,No,High,,R and D lab,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_017,Policy Advisor,Public Policy,Arts,Policy formulation,Policy analysis,MPP or PhD,Full-time,Yes,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_018,Economist,Economics and Policy,Economics,Economic forecasting,Econometrics,PhD Economics,Full-time,Yes,High,,Research office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_019,Actuarial Consultant,Insurance and Risk,Commerce,Risk modeling advisory,Advanced actuarial skills,Actuarial Fellowship,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_020,Forensic Accounting Expert,Financial Investigation,Commerce,Fraud investigation,Forensic audit,CA or CFE,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_021,Surgical Specialist,Medical Specialist,Medical,Advanced surgical procedures,Clinical mastery,MS or MCh,Full-time,No,High,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_022,Radiology Consultant,Medical Specialist,Medical,Diagnostic imaging leadership,Imaging expertise,MD Radiology,Full-time,No,High,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_023,Public Health Director,Public Health Leadership,Medical,Disease control programs,Public health strategy,MPH or MD,Full-time,Yes,High,,Government office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_024,Medical Superintendent,Hospital Administration,Medical,Clinical administration,Hospital operations,MD or MHA,Full-time,Yes,Stable,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_025,Venture Capital Analyst,Investment Analysis,Commerce,Startup evaluation,Valuation,MBA Finance,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_026,Private Equity Manager,Investment Management,Commerce,Portfolio management,Financial analysis,MBA Finance,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_027,Hedge Fund Manager,Capital Markets,Commerce,Trading strategies,Quantitative finance,MBA or PhD,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_028,Quantitative Analyst,Quant Finance,Mathematics,Algorithmic trading,Statistics;coding,Masters or PhD Quant,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_029,Risk Management Director,Enterprise Risk,Commerce,Enterprise risk frameworks,Risk governance,MBA or FRM,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_030,Compliance Director,Regulatory Affairs,Commerce,Regulatory oversight,Compliance law,MBA or LLM,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_031,ESG Consultant,Sustainability,Science,ESG reporting,Sustainability strategy,MBA or Environmental Science,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_032,Digital Transformation Head,Technology Leadership,IT,Enterprise technology modernization,Digital strategy,MBA or Engineering,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_033,Chief Product Officer,Product Leadership,IT,Product roadmap ownership,Product strategy,MBA or B.Tech,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_034,Engineering VP,Engineering Leadership,Engineering,Technology team leadership,Engineering management,M.Tech plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_035,Supply Chain Director,Supply Chain Leadership,Management,Global logistics strategy,Supply chain leadership,MBA Operations,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_036,Procurement Director,Sourcing Leadership,Management,Strategic sourcing,Vendor negotiation,MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_037,Real Estate Portfolio Manager,Real Estate Finance,Management,Property investment management,Investment analysis,MBA Finance,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_038,Infrastructure Project Director,Infrastructure Leadership,Civil,Mega project execution,Project leadership,M.Tech or MBA,Full-time,Yes,High,,Site or Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_039,Urban Development Consultant,Urban Planning,Planning,Smart city planning,Urban policy,M.Plan or PhD,Full-time,Yes,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_040,Media House CEO,Media Leadership,Management,Media business strategy,Executive leadership,MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_041,Film Production Head,Entertainment Finance,Arts,Film financing,Production leadership,Film degree or MBA,Full-time,No,High,,Studio,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_042,Music Label Executive,Music Business,Arts,Artist management,Music business management,MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_043,Luxury Brand Director,Luxury Management,Management,Brand leadership,Luxury brand strategy,MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_044,Hospitality Chain CEO,Hospitality Leadership,Management,Global hotel operations,Hospitality leadership,MBA Hospitality,Full-time,No,High,,Corporate office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_045,Airline Operations Director,Aviation Leadership,Aviation,Flight network strategy,Aviation operations,MBA Aviation,Full-time,No,High,,Airport HQ,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_046,Port Authority Manager,Maritime Operations,Marine,Port terminal management,Port operations,MBA or Marine Engineering,Full-time,Yes,High,,Port,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_047,Nuclear Plant Director,Nuclear Operations,Nuclear Engineering,Reactor safety leadership,Nuclear engineering,PhD or M.Tech,Full-time,Yes,High,,Plant,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_048,Space Program Manager,Aerospace Leadership,Aerospace,Satellite mission management,Mission planning,M.Tech or PhD,Full-time,Yes,High,,Space center,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_049,Defense R and D Director,Defense Research,Engineering,Weapons R and D oversight,Defense systems,PhD,Full-time,Yes,High,,Research lab,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_050,Diplomatic Service Officer,Foreign Service,Arts,International diplomacy,Foreign policy,IFS Exam,Full-time,Yes,High,,Embassies,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_051,Central Bank Executive,Monetary Policy,Economics,Policy formulation,Macroeconomics,Masters or PhD,Full-time,Yes,High,,Central bank,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_052,Stock Exchange Regulator,Market Regulation,Commerce,Market oversight,Capital markets law,SEBI selection,Full-time,Yes,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_053,Judicial Services,Judiciary,Law,Judicial adjudication,Constitutional law,Judicial exam,Full-time,Yes,High,,Court,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_054,Chief Risk Officer,Executive Risk,Commerce,Enterprise risk strategy,Risk leadership,MBA or FRM,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_055,Chief Compliance Officer,Executive Compliance,Commerce,Global compliance,Regulatory governance,MBA or LLM,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_056,Chief Information Security Officer,Cyber Leadership,IT,Security architecture,Cybersecurity leadership,M.Tech plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_057,Chief Data Officer,Data Leadership,IT,Data governance,Data strategy,Masters plus experience,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_058,Chief Sustainability Officer,ESG Leadership,Science,ESG integration,Sustainability governance,MBA Sustainability,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_059,Global Head of Innovation,Innovation Leadership,Engineering,R and D portfolio management,Innovation strategy,PhD or MBA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_060,Managing Partner,Professional Services,Management,Firm leadership,Executive management,MBA or CA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_061,Portfolio Fund Manager,Asset Management,Commerce,Multi asset investing,Portfolio strategy,MBA Finance,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_062,Head of Mergers and Acquisitions,Corporate Finance,Commerce,Deal execution,M and A strategy,MBA or CA,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_063,Turnaround Specialist,Corporate Restructuring,Management,Distressed asset revival,Restructuring strategy,MBA,Contract,No,High,,Client site,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_064,Private Jet Operations Director,Aviation Luxury,Aviation,Charter operations management,Aviation management,MBA Aviation,Full-time,No,Moderate,,Airport HQ,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_065,Luxury Yacht Captain,Maritime Elite,Marine,Vessel command,Navigation mastery,Master Mariner,Full-time,No,Moderate,,Ship,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_066,International Arbitration Counsel,Global Legal,Law,International dispute resolution,Arbitration law,LLM,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_067,Supreme Court Advocate,Constitutional Law,Law,Apex court litigation,Advanced advocacy,LLM plus AOR exam,Full-time,No,High,,Court,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_068,Anti Trust Regulator,Competition Law,Law,Market competition enforcement,Competition law,Selection exam,Full-time,Yes,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_069,Chief Medical Officer,Healthcare Policy,Medical,Medical governance,Clinical leadership,MD,Full-time,No,High,,Office or Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_070,Drug Regulatory Affairs Head,Pharma Regulation,Pharmacy,Drug approvals,Regulatory law,PhD or M.Pharm,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_071,Clinical Trial Director,Clinical Research,Medical,Clinical trials oversight,Trial governance,PhD or MD,Full-time,No,High,,Hospital or Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_072,Epidemic Intelligence Officer,Public Health Surveillance,Medical,Disease intelligence,Data epidemiology,MD or MPH,Full-time,Yes,High,,Field or Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_073,Global Health Policy Advisor,Global Health,Medical,International health policy,Health diplomacy,PhD or MPH,Full-time,Yes,High,,International office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_074,Nuclear Medicine Specialist,Medical Specialist,Medical,Radioisotope therapy,Advanced nuclear medicine,DM Nuclear Medicine,Full-time,No,High,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_075,Transplant Surgeon,Medical Specialist,Medical,Organ transplant procedures,Advanced surgery,MCh,Full-time,No,High,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_076,Robotics Surgery Lead,Advanced Surgery,Medical,Robotic surgical programs,Robotic surgery,MCh plus robotics training,Full-time,No,High,,Hospital,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_077,Chief Academic Officer,Academic Leadership,Education,Curriculum leadership,Academic governance,PhD,Full-time,Yes,High,,University,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_078,Vice Chancellor,University Leadership,Education,Institution leadership,Academic administration,PhD,Full-time,Yes,High,,University,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_079,Nobel Laureate Researcher,Elite Research,Science,Frontier science research,Scientific excellence,PhD,Full-time,No,Exceptional,,Research institute,Extreme,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_080,TED Fellow,Thought Leadership,Any,Global innovation advocacy,Thought leadership,Selection based,Contract,No,Exceptional,,Global forums,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_081,World Economic Forum Young Leader,Global Policy Leadership,Any,Global policy engagement,Leadership,Selection based,Contract,No,Exceptional,,Global forums,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_082,Rhodes Scholar,Academic Excellence,Any,Oxford research leadership,Academic excellence,Selection based,Contract,No,Exceptional,,University,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_083,Chief Evangelist,Tech Advocacy,IT,Product vision promotion,Communication;strategy,MBA or Engineering,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_084,Futurist Consultant,Strategic Foresight,Management,Trend forecasting,System thinking,Masters plus experience,Contract,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_085,Quantum Computing Lead,Quantum Technology,Physics,Quantum systems research,Quantum mechanics,PhD Physics or CS,Full-time,No,High,,Research lab,Extreme,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_086,Space Commercialization Director,Space Economy,Aerospace,Satellite business strategy,Space business,MBA or Aerospace,Full-time,No,High,,Office,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_087,Deep Sea Exploration Director,Ocean Research,Marine,Ocean resource mapping,Marine systems,PhD Marine Science,Full-time,Yes,High,,Research vessel,Extreme,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_088,Antarctic Research Station Head,Polar Research,Science,Polar science leadership,Extreme operations management,PhD,Full-time,Yes,High,,Polar station,Extreme,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_089,Chief Wildlife Warden,Forest Administration,Forestry,Wildlife enforcement,Conservation law,IFS Exam,Full-time,Yes,Stable,,Forest regions,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_090,UNESCO World Heritage Director,Cultural Preservation,Arts,Heritage site management,Heritage policy,Masters or PhD,Full-time,Yes,High,,Global sites,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_091,Arctic Council Science Advisor,Climate Policy,Science,Polar climate advisory,Climate science,PhD,Contract,Yes,High,,International forums,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PG_092,Global Seed Vault Curator,Agricultural Heritage,Agriculture,Seed conservation,Genetics;preservation,PhD Agriculture or Biology,Full-time,Yes,High,,Secure facility,High,career_catalog_PG_FINAL(1)_CLEAN.csv
+PHD_001,University Professor,Academia,Any,Academic teaching and independent research,Pedagogy;research leadership,PhD,Full-time,Yes,Stable,,University,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_002,Research Scientist,Scientific Research,Science,Frontier scientific innovation,Advanced experimentation;analysis,PhD,Full-time,Yes,High,,Research lab,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_003,R&D Director,Corporate Research,Engineering/Science,Technology development oversight,R&D strategy;leadership,PhD plus experience,Full-time,No,High,,Corporate R&D center,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_004,Principal Investigator,Research Leadership,Science,Grant funded project leadership,Grant management;research design,PhD,Full-time,Yes,High,,Research institute,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_005,Dean of Faculty,Academic Leadership,Any,Faculty governance and strategy,Academic administration,PhD plus experience,Full-time,Yes,Stable,,University,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_006,Patent Examiner,Intellectual Property,Engineering/Science,Patent application evaluation,Technical analysis;IP law,PhD or PG plus selection,Full-time,Yes,Stable,,Patent office,Medium,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_007,Technology Transfer Officer,Innovation Management,Science,University industry liaison,IP commercialization;negotiation,PhD or MBA,Full-time,No,High,,Innovation hub,Medium,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_008,Chief Scientific Officer,Biotech and Pharma,Science,Scientific strategy leadership,Research vision;governance,PhD,Full-time,No,High,,Corporate headquarters,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_009,AI Research Director,AI Research,Computer Science,Machine learning lab leadership,Advanced ML theory;leadership,PhD AI or CS,Full-time,No,High,,Research lab,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_010,Quantum Computing Lead,Quantum Technology,Physics/Computer Science,Quantum processor research,Quantum algorithms;theory,PhD Quantum Physics or CS,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_011,Policy Research Fellow,Public Policy,Arts/Science,Policy research and analysis,Policy analysis;writing,PhD,Full-time,Yes,High,,Think tank,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_012,Economic Advisor,Economics and Policy,Economics,Government economic advisory,Econometrics;forecasting,PhD Economics,Full-time,Yes,High,,Government office,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_013,Fellow National or International,Elite Research,Any,Independent advanced research,Research excellence,PhD,Contract,Yes,High,,Research institute,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_014,Vice Chancellor,University Leadership,Any,University administration,Academic governance,PhD plus senior experience,Full-time,Yes,High,,University,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_015,Nobel Prize Contender,Elite Research,Science,World class scientific discovery,Original research,PhD,Contract,No,Exceptional,,Global research labs,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_016,TED Global Speaker,Science Communication,Any,Global scientific communication,Public speaking,PhD or equivalent recognition,Contract,No,High,,Global forums,Medium,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_017,UNESCO Chair Professor,Global Academia,Any,International academic leadership,Policy research,PhD,Full-time,Yes,High,,University,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_018,Royal Society Fellow,Scientific Honor,Science,Scientific leadership and mentorship,Research excellence,PhD,Contract,No,Exceptional,,Research institutes,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_019,Institute Director,Research Administration,Science,Institute level leadership,Strategic management,PhD,Full-time,Yes,High,,Research institute,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_020,Startup CTO PhD Founder,Deep Tech Entrepreneurship,Engineering,Build deep tech ventures,System architecture;innovation,PhD,Full-time,No,High,,Startup,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_021,Forensic Research Head,Forensic Science,Science,Crime science research leadership,Forensic analytics,PhD Forensic Science,Full-time,Yes,High,,Forensic laboratory,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_022,Clinical Trial Principal,Clinical Research,Medical,Phase three clinical trials leadership,Clinical governance,MD or PhD,Full-time,No,High,,Hospital or CRO,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_023,Genomics Research Director,Biotech Research,Biology,Genomics research leadership,Genetic analysis,PhD Genomics,Full-time,No,High,,R&D laboratory,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_024,Climate Modeling Expert,Climate Science,Earth Science,Climate simulation and modeling,Computational modeling,PhD Climate Science,Full-time,Yes,High,,Research center,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_025,Astrophysics Observatory Head,Space Science,Physics,Telescope operations leadership,Astrophysics leadership,PhD Astrophysics,Full-time,Yes,High,,Observatory,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_026,Particle Physics Collaborator,Fundamental Physics,Physics,International collider experiments,Theoretical physics,PhD Physics,Full-time,No,High,,International labs,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_027,Biotech Patent Strategist,IP Strategy,Biotechnology,Patent commercialization strategy,IP law;biotech,PhD plus IP expertise,Full-time,No,High,,Office,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_028,National Security Researcher,Defense Policy,Science or Arts,Defense analytics research,Strategic analysis,PhD,Full-time,Yes,High,,Think tank,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_029,Space Science Mission Lead,Space Exploration,Engineering,Space mission leadership,Aerospace systems,PhD or M.Tech,Full-time,Yes,High,,Space center,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_030,Nuclear Physics Director,Nuclear Research,Physics,Reactor research leadership,Nuclear physics,PhD Nuclear Physics,Full-time,Yes,High,,Nuclear research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_031,Chief Innovation Officer,Corporate Innovation,Engineering,Deep tech commercialization,Innovation strategy,PhD or MBA,Full-time,No,High,,Corporate HQ,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_032,National Research Professor,Academic Honor,Any,Government funded research leadership,Research excellence,PhD,Full-time,Yes,Stable,,University,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_033,Global Science Policy Advisor,International Policy,Science,Advise global science bodies,Science diplomacy,PhD,Contract,Yes,High,,International offices,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_034,Max Planck Institute Director,Basic Research Leadership,Science,Elite research institute leadership,Fundamental research,PhD,Full-time,No,Exceptional,,Research institute,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_035,Nobel Laureate Committee Member,Scientific Governance,Science,Prize evaluation,Scientific judgment,PhD,Contract,No,Exceptional,,Academy,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_036,Breakthrough Prize Winner,Scientific Recognition,Science,Transformative scientific discoveries,Research excellence,PhD,Contract,No,Exceptional,,Global research labs,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_037,Fields Medal Mathematician,Mathematics Excellence,Mathematics,Mathematical breakthroughs,Abstract reasoning,PhD Mathematics,Contract,No,Exceptional,,University,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_038,Wolf Prize Recipient,Scientific Honor,Science,Lifetime scientific achievement,Research legacy,PhD,Contract,No,Exceptional,,Research institutes,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_039,Sanger Institute Group Leader,Genomics Leadership,Biology,Lead genomics teams,Genomic science,PhD,Full-time,No,High,,Research institute,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_040,Howard Hughes Medical Investigator,Biomedical Research,Medical,Independent biomedical research,Experimental medicine,PhD or MD,Full-time,No,Exceptional,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_041,Broad Institute Core Faculty,Genomics Innovation,Biology,Genome engineering research,CRISPR expertise,PhD,Full-time,No,High,,Research lab,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_042,DeepMind Research Scientist,Frontier AI,Computer Science,AGI research,Advanced ML theory,PhD AI or CS,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_043,OpenAI Technical Fellow,Frontier AI,Computer Science,Advanced AI systems research,LLM systems,PhD AI or CS,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_044,Anthropic AI Safety Lead,AI Safety,Computer Science,Responsible AI development,AI alignment,PhD AI or CS,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_045,xAI Fundamental Research,Theoretical AI,Physics or CS,Universe modeling research,Theoretical modeling,PhD Physics or CS,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_046,National Medal of Science Laureate,Scientific Honor,Science,National science leadership,Scientific impact,PhD,Contract,No,Exceptional,,Research institutes,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_047,Royal Society President,Scientific Governance,Science,Global science leadership,Academic diplomacy,PhD,Full-time,No,Exceptional,,Academy,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_048,NAS Member,Scientific Advisory,Science,National science policy advice,Scientific leadership,PhD,Contract,No,Exceptional,,Academies,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_049,Wildlife Conservation Director,Environmental Leadership,Environmental Science,Conservation program leadership,Ecology leadership,PhD Ecology,Full-time,Yes,High,,Field and office,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_050,Greenpeace Chief Scientist,Environmental Advocacy,Environmental Science,Climate research leadership,Environmental policy,PhD,Full-time,No,High,,Global offices,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_051,CERN Theory Division Head,Theoretical Physics,Physics,Lead theory programs,Quantum field theory,PhD Physics,Full-time,No,Exceptional,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_052,LIGO Scientific Collaboration Spokesperson,Astrophysics Leadership,Physics,Gravitational wave research leadership,Collaboration leadership,PhD Physics,Full-time,No,Exceptional,,Research centers,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_053,James Webb Space Telescope PI,Astronomy Leadership,Astrophysics,Cosmic observation leadership,Space instrumentation,PhD Astrophysics,Contract,Yes,Exceptional,,Space agency,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_054,Human Genome Project Successor,Post Genomics Research,Biology,Global genome initiatives,Systems biology,PhD Genomics,Full-time,No,Exceptional,,Research consortium,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_055,CRISPR Therapeutics CSO,Biotech Leadership,Biology,Gene editing commercialization,CRISPR science,PhD Biology,Full-time,No,High,,Biotech HQ,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_056,Quantum Error Correction Lead,Quantum Research,Physics,Fault tolerant quantum systems,Quantum information,PhD Physics,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_057,Fusion Energy Research Director,Energy Research,Physics,Fusion reactor research leadership,Plasma physics,PhD Physics,Full-time,Yes,High,,Research facility,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_058,Climate Intervention Geoengineering,Planetary Science,Earth Science,Geoengineering research,Climate modeling,PhD Climate Science,Full-time,No,High,,Research lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_059,Pandemic Preparedness Chief,Global Health,Medical,Global outbreak readiness,Epidemiology leadership,MD or PhD,Full-time,Yes,High,,International health organization,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_060,Synthetic Biology Professor,Bioengineering,Biology,Engineer biological systems,Synthetic biology,PhD Bioengineering,Full-time,Yes,High,,University lab,Extreme,career_catalog_PHD_FINAL(1)_CLEAN.csv
+PHD_061,Neurotechnology Ethics Chair,Tech Ethics,Neuroscience,Ethics of brain technology,Neuroethics,PhD Neuroscience,Full-time,Yes,High,,Policy institute,High,career_catalog_PHD_FINAL(1)_CLEAN.csv
+UG_001,Software Engineer,IT & Software,Engineering/IT,Application design and development,Programming;problem solving,B.Tech/B.Sc CS,Full-time,No,High,,Office/Remote,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_002,Data Analyst,Analytics & BI,Science/Commerce,Data reporting and insights,Excel;SQL;analysis,B.Sc/B.Com/B.Tech,Full-time,No,High,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_003,Financial Analyst,Finance,Commerce,Investment and financial analysis,Financial modeling,B.Com/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_004,Marketing Executive,Marketing,Commerce/Arts,Campaign execution and planning,Communication;analytics,BBA/MBA,Full-time,No,High,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_005,HR Executive,Human Resources,Any,Recruitment and employee relations,Hiring;communication,B.Com/BBA/MBA HR,Full-time,No,High,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_006,Civil Engineer,Engineering,Civil,Infrastructure project execution,Structural analysis,B.Tech Civil,Full-time,No,High,,Site/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_007,Mechanical Engineer,Engineering,Mechanical,Machine design and maintenance,CAD;mechanics,B.Tech Mechanical,Full-time,No,High,,Plant/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_008,Electrical Engineer,Engineering,Electrical,Power systems planning,Power engineering,B.Tech Electrical,Full-time,No,High,,Plant/Site,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_009,Doctor (MBBS),Healthcare,Medical,General medical practice,Clinical diagnosis,MBBS,Full-time,No,High,,Hospital,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_010,Chartered Accountant,Accounting & Finance,Commerce,Auditing and taxation,Accounting laws,CA qualification,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_011,Lawyer,Legal Services,Law,Litigation and legal advisory,Legal drafting,LLB,Full-time,No,High,,Court/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_012,Pharmacist,Healthcare,Science,Medicine dispensing,Drug knowledge,B.Pharm/D.Pharm,Full-time,No,High,,Hospital/Pharmacy,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_013,Nurse,Healthcare,Medical,Patient care services,Clinical care,B.Sc Nursing/GNM,Full-time,No,High,,Hospital,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_014,Hotel Manager,Hospitality,Management,Hotel operations management,Hospitality operations,BHM/MHM,Full-time,No,High,,Hotel,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_015,Teacher/Lecturer,Education,Any,Classroom teaching,Instructional skills,B.Ed/NET,Full-time,Yes,Stable,,School/College,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_016,Graphic Designer,Creative Media,Arts,Visual design creation,Design tools,BFA/Diploma,Full-time,No,High,,Studio,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_017,Web Developer,IT & Software,IT,Website development,HTML;CSS;JavaScript,B.Tech/B.Sc CS,Full-time,No,High,,Office/Remote,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_018,Digital Marketer,Digital Marketing,Commerce/IT,Online campaign management,SEO;ads,BBA/Any degree + course,Full-time,No,High,,Office/Remote,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_019,Bank Probationary Officer,Banking,Commerce,Branch and banking operations,Leadership,Graduate + exam,Full-time,Yes,Stable,,Bank branch,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_020,Company Secretary,Corporate Law,Commerce,Compliance and governance,Corporate law,CS qualification,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_021,Sales Manager,Sales & Marketing,Commerce,Sales team leadership,Team leadership,BBA/MBA,Full-time,No,High,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_022,Quality Assurance Engineer,Quality & Testing,Engineering,Product quality testing,Testing tools,B.Tech,Full-time,No,High,,Office/Plant,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_023,Network Administrator,IT Infrastructure,IT,Network management,Networking protocols,B.Tech/B.Sc IT,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_024,Lab Technician (Advanced),Research & Lab,Science,Advanced lab analysis,Laboratory methods,M.Sc/B.Sc,Full-time,No,High,,Laboratory,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_025,Architect,Architecture,Architecture,Building design,Architectural planning,B.Arch,Full-time,No,High,,Design office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_026,Interior Designer,Design,Arts,Interior space planning,Design planning,Diploma/Degree,Full-time,No,High,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_027,Event Manager,Event Management,Management,Event execution,Coordination,BBA/MBA,Contract,No,High,,Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_028,Content Writer,Media & Digital,Arts,Content creation,Writing skills,Any degree,Freelance,No,High,,Remote,Low,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_029,Business Analyst,Consulting,Commerce/IT,Process analysis,Requirement analysis,B.Tech/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_030,Operations Manager,Operations,Management,Operations optimization,Process management,MBA,Full-time,No,High,,Plant/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_031,Research Analyst,Finance/Research,Commerce,Market research,Analytical skills,B.Com/MBA,Full-time,No,High,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_032,Social Media Manager,Digital Marketing,Any,Brand social media management,Content strategy,Any degree,Full-time,No,High,,Office/Remote,Low,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_033,Fitness Trainer (Certified),Health & Fitness,Any,Personal training sessions,Exercise science,Degree + certification,Freelance,No,High,,Gym,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_034,Tourism Manager,Travel & Tourism,Management,Travel operations,Travel planning,BBA Tourism,Full-time,No,Moderate,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_035,Journalist,Media & Journalism,Arts,News reporting,Investigative reporting,BJMC,Full-time,No,Moderate,,Field/Studio,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_036,Animator,Animation & Gaming,Arts,2D/3D animation,Animation software,Degree/Diploma,Full-time,No,High,,Studio,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_037,Fashion Designer,Fashion & Apparel,Arts,Garment design,Fashion design,B.Des/Fashion degree,Full-time,No,High,,Studio,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_038,Chef (Professional),Culinary Arts,Hospitality,Kitchen leadership,Culinary expertise,Culinary degree,Full-time,No,High,,Kitchen,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_039,Airline Operations Executive,Aviation Management,Management,Flight operations coordination,Operational planning,BBA Aviation,Full-time,No,High,,Airport office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_040,Stock Broker,Capital Markets,Commerce,Trade execution,Market analysis,B.Com/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_041,Investment Banker,Finance,Commerce,Deal structuring,Financial strategy,MBA Finance,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_042,Management Consultant,Consulting,Management,Strategy advisory,Problem solving,MBA,Full-time,No,High,,Office/Client site,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_043,Product Manager,Product Management,Engineering/IT,Product lifecycle management,Product strategy,B.Tech/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_044,Risk Analyst,Compliance & Risk,Commerce,Risk assessment,Risk modeling,MBA Finance,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_045,Supply Chain Manager,Supply Chain,Management,Logistics optimization,Supply chain planning,MBA Operations,Full-time,No,High,,Office/Plant,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_046,Brand Manager,Marketing,Management,Brand strategy,Brand positioning,MBA Marketing,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_047,Actuary,Insurance & Risk,Commerce/Maths,Risk modeling,Actuarial analysis,Actuarial exams,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_048,Tax Consultant,Taxation,Commerce,Tax compliance,Tax laws,CA/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_049,Audit Manager,Accounting,Commerce,Audit oversight,Audit leadership,CA qualification,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_050,Corporate Lawyer,Corporate Legal,Law,Contract negotiation,Corporate law,LLB/LLM,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_051,Investment Analyst,Asset Management,Commerce,Portfolio analysis,Equity research,MBA Finance,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_052,Credit Analyst,Banking & Finance,Commerce,Loan assessment,Credit analysis,MBA Finance,Full-time,No,High,,Bank office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_053,Treasury Manager,Corporate Finance,Commerce,Cash flow management,Liquidity management,MBA Finance,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_054,Internal Auditor,Audit & Compliance,Commerce,Internal audits,Control systems,CA/CIA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_055,Forensic Accountant,Forensic Finance,Commerce,Fraud investigation,Forensic accounting,CA/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_056,Radiologist,Healthcare Specialist,Medical,Medical imaging,Diagnostic imaging,MD Radiology,Full-time,No,High,,Hospital,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_057,Surgeon (Specialist),Healthcare Specialist,Medical,Surgical procedures,Surgical expertise,MS degree,Full-time,No,High,,Hospital,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_058,Dentist,Healthcare,Medical,Dental care,Oral surgery,BDS,Full-time,No,High,,Clinic,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_059,Veterinarian,Animal Healthcare,Veterinary,Animal treatment,Veterinary medicine,B.VSc,Full-time,No,High,,Clinic/Farm,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_060,Physiotherapist,Healthcare,Medical,Rehabilitation therapy,Physical therapy,BPT/MPT,Full-time,No,High,,Clinic,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_061,Dietitian,Healthcare,Science,Nutrition planning,Diet planning,M.Sc Nutrition,Full-time,No,High,,Hospital,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_062,Research Scientist,R&D,Science,Scientific research,Experimental design,PhD,Full-time,No,High,,Laboratory,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_063,Lecturer/Assistant Professor,Academia,Any,University teaching,Academic instruction,NET/PhD,Full-time,Yes,Stable,,University,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_064,School Principal,Education Management,Any,School administration,Institution leadership,M.Ed,Full-time,Yes,Stable,,School,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_065,Educational Counselor,Education Services,Arts,Career guidance,Counseling,Psychology degree,Full-time,No,Moderate,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_066,Software Architect,IT Leadership,IT,System design,System architecture,B.Tech + experience,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_067,Cybersecurity Specialist,IT Security,IT,Threat protection,Security engineering,B.Tech/Certs,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_068,Data Scientist,Advanced Analytics,Science/IT,Predictive modeling,Machine learning,M.Sc/B.Tech,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_069,Blockchain Developer,FinTech,IT,Blockchain apps,Distributed systems,B.Tech,Full-time,No,High,,Office/Remote,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_070,DevOps Engineer,Cloud & DevOps,IT,Deployment automation,CI/CD,B.Tech,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_071,UI/UX Designer,Product Design,Arts,User experience design,UX research,Degree/Diploma,Full-time,No,High,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_072,Game Developer,Gaming,IT,Game development,Game engines,B.Tech,Full-time,No,High,,Studio,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_073,AR/VR Developer,Emerging Tech,IT,Virtual environment creation,3D development,B.Tech,Full-time,No,High,,Studio,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_074,Sustainability Consultant,ESG & Environment,Science,Green practices advisory,Sustainability strategy,M.Sc/MBA,Full-time,No,High,,Office/Field,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_075,Digital Forensics Expert,Cyber Law,IT,Cybercrime analysis,Digital investigation,B.Tech,Full-time,Yes,High,,Lab,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_076,E-commerce Manager,E-commerce,Commerce,Online operations,Platform management,MBA,Full-time,No,High,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_077,Logistics Manager,Logistics,Management,Shipping operations,Logistics planning,MBA Logistics,Full-time,No,High,,Office/Port,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_078,Procurement Manager,Supply Chain,Management,Vendor sourcing,Negotiation,MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_079,Facilities Manager,Real Estate Services,Management,Building maintenance,Facility operations,BBA/MBA,Full-time,No,Moderate,,Commercial buildings,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_080,Public Relations Officer,PR & Media,Arts,Media relations,Public communication,Mass Comm degree,Full-time,No,Moderate,,Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_081,Market Research Manager,Research,Commerce,Consumer insights,Market analytics,MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_082,Project Manager,Project Management,Engineering/Management,Project coordination,Project planning,PMP/MBA,Full-time,No,High,,Office/Site,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_083,Business Development Manager,Sales & Growth,Management,Client acquisition,Strategic sales,MBA,Full-time,No,High,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_084,HR Manager,Human Resources,Management,Talent management,HR strategy,MBA HR,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_085,Operations Director,Operations Leadership,Management,Process optimization,Operational strategy,MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_086,Chief Financial Officer,Executive Leadership,Commerce,Financial strategy,Financial leadership,CA/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_087,Chief Technology Officer,Executive Leadership,IT,Technology roadmap,Tech strategy,B.Tech + experience,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_088,Compliance Officer,Regulatory,Commerce,Regulatory adherence,Compliance law,Law/MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_089,Policy Analyst,Public Policy,Arts,Policy research,Policy analysis,Public policy degree,Full-time,Yes,Moderate,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_090,Environmental Engineer,Environmental Engineering,Engineering,Pollution control,Environmental systems,B.Tech Environmental,Full-time,No,High,,Field/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_091,Biomedical Engineer,Healthcare Engineering,Engineering,Medical device design,Biomedical systems,B.Tech Biomedical,Full-time,No,High,,Lab/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_092,Aerospace Engineer,Aerospace,Engineering,Aircraft systems,Aerospace design,B.Tech Aerospace,Full-time,No,High,,Lab/Plant,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_093,Petroleum Engineer,Energy Engineering,Engineering,Oil extraction,Reservoir engineering,B.Tech Petroleum,Full-time,No,High,,Field/Plant,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_094,Nuclear Engineer,Nuclear Engineering,Engineering,Reactor operations,Nuclear systems,B.Tech Nuclear,Full-time,Yes,High,,Plant,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_095,Patent Attorney,IP Law,Law,Patent filing,IP law,LLB + patent exam,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_096,Forensic Scientist,Forensic Science,Science,Crime analysis,Forensic analysis,M.Sc Forensics,Full-time,Yes,High,,Lab,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_097,Epidemiologist,Public Health,Medical,Disease analysis,Epidemiology,MPH,Full-time,Yes,High,,Research office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_098,Clinical Research Coordinator,Clinical Research,Science,Clinical trials,Trial coordination,B.Sc/M.Sc,Full-time,No,High,,Hospital/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_099,Hospital Administrator,Healthcare Management,Management,Hospital operations,Healthcare administration,MHA,Full-time,No,High,,Hospital,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_100,Pharmaceutical Sales Manager,Pharma Sales,Science,Medical sales leadership,Sales leadership,MBA,Full-time,No,High,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_101,Medical Device Sales,Healthcare Sales,Science,Equipment sales,Technical sales,B.Sc/MBA,Full-time,No,High,,Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_102,Real Estate Developer,Real Estate,Management,Property projects,Project development,MBA/Engineering,Full-time,No,High,,Site/Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_103,Urban Planner,Urban Development,Planning,City planning,Urban design,M.Plan,Full-time,Yes,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_104,Quantity Surveyor,Construction Finance,Civil,Cost estimation,Cost control,B.Tech Civil,Full-time,No,High,,Office/Site,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_105,Structural Engineer,Civil Engineering,Civil,Structural design,Structural analysis,M.Tech Structural,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_106,Transportation Engineer,Infrastructure,Civil,Traffic planning,Transport systems,M.Tech Transport,Full-time,Yes,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_107,Water Resources Engineer,Civil Engineering,Civil,Water project design,Hydrology,M.Tech Water Resources,Full-time,Yes,High,,Office/Site,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_108,Geotechnical Engineer,Civil Engineering,Civil,Soil analysis,Geotechnical testing,M.Tech Geotech,Full-time,No,High,,Lab/Site,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_109,Film Director,Entertainment,Arts,Film production,Direction,Film degree,Freelance,No,High,,Film sets,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_110,Television Producer,Media Production,Arts,TV content production,Media production,Media degree,Full-time,No,Moderate,,Studio,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_111,Music Composer,Music & Media,Arts,Music composition,Composition,Music degree,Freelance,No,Moderate,,Studio,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_112,Fashion Brand Manager,Fashion Business,Management,Brand strategy,Brand management,MBA,Full-time,No,High,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_113,Textile Export Manager,Export Trade,Commerce,International textile sales,Export management,MBA/Export mgmt,Full-time,No,High,,Office/Port,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_114,Luxury Retail Manager,Retail Management,Management,High-end store operations,Retail leadership,MBA,Full-time,No,High,,Retail outlet,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_115,Casino Operations Manager,Hospitality Gaming,Management,Casino management,Operations management,MBA,Full-time,No,Moderate,,Resort,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_116,Cruise Ship Entertainment,Hospitality & Tourism,Arts,Onboard entertainment,Performance skills,Arts degree,Contract,No,Moderate,,Cruise ship,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_117,Wildlife Biologist,Biology & Conservation,Science,Wildlife research,Field biology,M.Sc Biology,Full-time,Yes,High,,Field,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_118,Marine Biologist,Marine Science,Science,Ocean research,Marine biology,M.Sc Marine Bio,Full-time,Yes,High,,Lab/Field,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_119,Agricultural Officer,Agriculture Services,Agriculture,Farm extension,Agronomy,B.Sc Agri,Full-time,Yes,Stable,,Field/Office,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_120,Food Safety Inspector,Food Regulation,Science,Food quality checks,Food safety,B.Sc Food Tech,Full-time,Yes,High,,Field/Lab,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_121,Export Import Manager,International Trade,Commerce,Global trade ops,Trade compliance,MBA/EXIM,Full-time,No,High,,Office/Port,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_122,Franchise Operations Manager,Retail Expansion,Management,Franchise growth,Expansion strategy,MBA,Full-time,No,High,,Office/Field,Medium,career_catalog_UG_FINAL(1)_CLEAN.csv
+UG_123,Call Center Operations Head,BPO Leadership,Management,BPO delivery management,Operations leadership,MBA,Full-time,No,Moderate,,Office,High,career_catalog_UG_FINAL(1)_CLEAN.csv
+C12_001,Import/Export Coordinator,Logistics & Trade,Commerce,Manage cargo documents and shipping compliance,Documentation;coordination;trade basics,B.Com/BBA or Diploma in Logistics,Full-time,No,High,,Office/Port,Medium,catlog_career_12(1)_CLEAN.csv
+C12_002,Supply Chain Assistant,Operations & Supply Chain,Commerce,Vendor coordination and inventory flow,Planning;communication;ERP basics,B.Com/BBA/Diploma,Full-time,No,High,,Office/Warehouse,Medium,catlog_career_12(1)_CLEAN.csv
+C12_003,Customer Success Executive,Client Management,Any,Client onboarding and retention,Communication;CRM tools,Any degree,Full-time,No,High,,Office/Remote,Low,catlog_career_12(1)_CLEAN.csv
+C12_004,Technical Support Engineer,Technical Support,Science,Product troubleshooting and support,Problem-solving;technical knowledge,B.Sc/Diploma Engineering,Full-time,No,High,,Office/Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_005,Field Sales Representative,Sales & Marketing,Any,Direct sales and client visits,Persuasion;travel readiness,Any degree,Full-time,No,Moderate,,Field,Low,catlog_career_12(1)_CLEAN.csv
+C12_006,Telemarketing Executive,BPO & Sales,Any,Phone-based lead generation,Communication;call handling,Any degree,Full-time,No,Moderate,,Call center,Low,catlog_career_12(1)_CLEAN.csv
+C12_007,Relationship Manager (Banking),Banking & Finance,Commerce,Manage customer accounts and services,Banking knowledge;communication,B.Com/BBA/MBA,Full-time,No,High,,Bank office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_008,Wealth Management Associate,Finance Services,Commerce,Assist investment advisory,Financial products knowledge,B.Com/BBA/MBA,Full-time,No,High,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_009,Corporate Trainer,Human Resources,Any,Conduct employee skill workshops,Presentation;subject expertise,Any degree + experience,Contract/Full-time,No,Moderate,,Office/Training halls,Medium,catlog_career_12(1)_CLEAN.csv
+C12_010,Business Development Executive,Business Growth,Any,Lead generation and partnerships,Negotiation;market analysis,Any degree,Full-time,No,High,,Office/Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_011,Market Research Analyst,Research & Analytics,Commerce/Arts,Conduct consumer surveys and analysis,Data analysis;reporting,B.Com/BA/BBA,Full-time,No,High,,Office/Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_012,Inventory Controller,Warehouse Management,Commerce,Stock monitoring and optimization,Inventory systems;accuracy,B.Com/Diploma,Full-time,No,Moderate,,Warehouse,Medium,catlog_career_12(1)_CLEAN.csv
+C12_013,Export Documentation Clerk,Trade Operations,Commerce,Prepare export shipping documents,Trade paperwork;compliance,B.Com/Diploma,Full-time,No,High,,Office,Low,catlog_career_12(1)_CLEAN.csv
+C12_014,Freight Forwarder,Logistics Operations,Commerce,Arrange cargo transport and bookings,Coordination;logistics knowledge,Diploma/B.Com,Full-time,No,High,,Office/Port,Medium,catlog_career_12(1)_CLEAN.csv
+C12_015,Customs House Agent,Trade Facilitation,Commerce,Handle customs clearance and duties,Customs law knowledge,B.Com + CHA exam,Full-time,No,High,,Port/Office,High,catlog_career_12(1)_CLEAN.csv
+C12_016,Occupational Therapist,Healthcare,Science,Patient rehabilitation therapy,Therapy techniques;empathy,BOT degree,Full-time,No,High,,Hospital,High,catlog_career_12(1)_CLEAN.csv
+C12_017,Physiotherapy Assistant,Healthcare Support,Science,Assist physiotherapy treatments,Exercise handling;care,BPT/Diploma,Full-time,No,High,,Clinic,Medium,catlog_career_12(1)_CLEAN.csv
+C12_018,Dental Assistant,Healthcare Support,Science,Assist dental procedures,Instrument handling;hygiene,Diploma Dental Assistant,Full-time,No,Moderate,,Clinic,Medium,catlog_career_12(1)_CLEAN.csv
+C12_019,Optometry Technician,Eye Care,Science,Conduct eye tests and lens fitting,Detailed testing skills,Diploma/B.Sc Optometry,Full-time,No,High,,Optical clinic,Medium,catlog_career_12(1)_CLEAN.csv
+C12_020,Ayurveda Therapist,Alternative Medicine,Science,Provide traditional therapies,Ayurvedic techniques,Diploma Ayurveda Therapy,Full-time,No,Moderate,,Wellness center,Medium,catlog_career_12(1)_CLEAN.csv
+C12_021,Naturopathy Assistant,Wellness,Science,Assist natural healing programs,Holistic health basics,Diploma,Full-time,No,Moderate,,Health camps,Low,catlog_career_12(1)_CLEAN.csv
+C12_022,Railway Commercial Apprentice,Railway Services,Commerce,Station operations and ticketing,Basic operations knowledge,Graduate + exam,Full-time,Yes,Stable,,Station,Medium,catlog_career_12(1)_CLEAN.csv
+C12_023,Postal Assistant,Government Clerical,Commerce,Counter service and mail sorting,Typing;public handling,12th + exam,Full-time,Yes,Stable,,Post office,Low,catlog_career_12(1)_CLEAN.csv
+C12_024,Forest Range Guard,Government Security,Science,Wildlife patrol and protection,Physical fitness;ecology,12th + exam,Full-time,Yes,Stable,,Forest,High,catlog_career_12(1)_CLEAN.csv
+C12_025,Wildlife Safari Guide,Tourism & Wildlife,Science,Guide tourists in parks,Animal knowledge;communication,Diploma/Tourism course,Seasonal,No,Moderate,,Outdoor,Medium,catlog_career_12(1)_CLEAN.csv
+C12_026,Railway Pointsman,Railway Operations,Science,Track switching operations,Alertness;coordination,12th + training,Full-time,Yes,Stable,,Railway station,High,catlog_career_12(1)_CLEAN.csv
+C12_027,Signal Maintainer,Railway Technical,Science,Maintain signaling systems,Electrical skills,ITI/Diploma,Full-time,Yes,Stable,,Field,High,catlog_career_12(1)_CLEAN.csv
+C12_028,Ticket Examiner,Transport Services,Any,Check travel documents,Observation;public handling,12th + exam,Full-time,Yes,Stable,,Trains/Stations,Low,catlog_career_12(1)_CLEAN.csv
+C12_029,Flight Dispatcher,Aviation Operations,Science,Flight planning and coordination,Aviation regulations knowledge,Diploma/Aviation course,Full-time,No,High,,Airport,High,catlog_career_12(1)_CLEAN.csv
+C12_030,Cabin Crew Trainer,Aviation Training,Any,Train air hostess candidates,Communication;aviation knowledge,Any degree + experience,Full-time,No,Moderate,,Training institute,Medium,catlog_career_12(1)_CLEAN.csv
+C12_031,Ground Handling Staff,Aviation Services,Any,Baggage and ground operations,Coordination;stamina,Diploma/Aviation course,Full-time,No,High,,Airport,Medium,catlog_career_12(1)_CLEAN.csv
+C12_032,Air Traffic Assistant,Aviation Support,Science,Assist runway coordination,Focus;radio communication,Diploma/Aviation course,Full-time,No,High,,Control room,High,catlog_career_12(1)_CLEAN.csv
+C12_033,Marine Engineer Cadet,Merchant Navy,Science,Ship machinery maintenance,Basic marine engineering,B.Tech Marine Engg,Full-time,No,High,,Ship,High,catlog_career_12(1)_CLEAN.csv
+C12_034,Fitness Center Manager,Fitness Management,Any,Gym operations and staff handling,Management;fitness basics,Any degree,Full-time,No,Moderate,,Gym,Medium,catlog_career_12(1)_CLEAN.csv
+C12_035,Swimming Coach,Sports Training,Any,Swimming instruction,Swimming techniques,Certification course,Contract,No,Moderate,,Pool,Medium,catlog_career_12(1)_CLEAN.csv
+C12_036,Yoga Instructor,Wellness,Any,Conduct yoga sessions,Yoga practice,Diploma/Certification,Freelance,No,High,,Studio,Low,catlog_career_12(1)_CLEAN.csv
+C12_037,Zumba/Dance Trainer,Fitness & Dance,Any,Group fitness choreography,Choreography;stamina,Certification,Freelance,No,Moderate,,Studio,Low,catlog_career_12(1)_CLEAN.csv
+C12_038,Sports Equipment Sales,Retail Sales,Any,Sell sports gear,Product knowledge,Any degree,Full-time,No,Moderate,,Retail store,Low,catlog_career_12(1)_CLEAN.csv
+C12_039,Quality Control Inspector,Manufacturing Quality,Science,Product testing and inspection,Measurement accuracy,Diploma/B.Sc,Full-time,No,High,,Factory,Medium,catlog_career_12(1)_CLEAN.csv
+C12_040,Logistics Coordinator,E-commerce & Logistics,Commerce,Dispatch and delivery coordination,Planning;software usage,B.Com/Diploma,Full-time,No,High,,Office/Warehouse,Medium,catlog_career_12(1)_CLEAN.csv
+C12_041,HR Assistant,Human Resources,Any,Recruitment and HR support,Documentation;communication,BBA/BA,Full-time,No,High,,Office,Low,catlog_career_12(1)_CLEAN.csv
+C12_042,Legal Clerk,Legal Services,Arts,Prepare legal documents,Legal drafting basics,BA/LLB (ongoing),Full-time,No,Moderate,,Law office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_043,Medical Representative,Pharma Sales,Science,Drug promotion to doctors,Communication;product knowledge,B.Sc,Full-time,No,High,,Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_044,Architectural Draftsman,Design & Construction,Science,Prepare building drawings,AutoCAD;technical drawing,Diploma Architecture,Full-time,No,High,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_045,Interior Designer,Design Services,Arts,Design interior spaces,Budgeting;design software,Diploma/Degree,Full-time,No,High,,Office/Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_046,Jewellery Designer,Creative Design,Arts,Design ornaments,Creativity;CAD,Diploma Design,Freelance,No,Moderate,,Workshop,Medium,catlog_career_12(1)_CLEAN.csv
+C12_047,Fashion Merchandiser,Fashion Retail,Arts,Garment sales planning,Trend analysis,Degree/Diploma,Full-time,No,High,,Office/Store,Medium,catlog_career_12(1)_CLEAN.csv
+C12_048,Textile Quality Checker,Textile Manufacturing,Science,Fabric inspection,Material knowledge,Diploma Textile,Full-time,No,Moderate,,Mill,Medium,catlog_career_12(1)_CLEAN.csv
+C12_049,Aircraft Maintenance Tech,Aviation Maintenance,Science,Aircraft servicing and checks,Detailed mechanics,Diploma AME,Full-time,No,High,,Hangar,High,catlog_career_12(1)_CLEAN.csv
+C12_050,Merchant Navy Deck Cadet,Seafaring,Science,Ship navigation operations,Duty discipline,B.Sc Nautical Science,Full-time,No,High,,Ship,High,catlog_career_12(1)_CLEAN.csv
+C12_051,Casino Dealer,Hospitality & Gaming,Any,Manage gaming tables,Quick math;customer service,Diploma/Training,Full-time,No,Low,,Casino,Medium,catlog_career_12(1)_CLEAN.csv
+C12_052,Voice-over Artist,Media & Entertainment,Arts,Record audio content,Voice modulation,Training course,Freelance,No,Moderate,,Studio,Low,catlog_career_12(1)_CLEAN.csv
+C12_053,Animator Assistant,Animation & Media,Arts,Assist 2D/3D animation,Design software,Diploma Animation,Full-time,No,High,,Studio,Medium,catlog_career_12(1)_CLEAN.csv
+C12_054,Video Editor,Media Production,Arts,Edit video content,Editing tools,Diploma/Certification,Full-time,No,High,,Studio,Medium,catlog_career_12(1)_CLEAN.csv
+C12_055,SEO Executive,Digital Marketing,Commerce/IT,Website ranking optimization,SEO tools,Any degree + course,Full-time,No,High,,Office/Remote,Low,catlog_career_12(1)_CLEAN.csv
+C12_056,Social Media Manager,Digital Marketing,Any,Manage brand social platforms,Content strategy,Any degree + course,Full-time,No,High,,Office/Remote,Low,catlog_career_12(1)_CLEAN.csv
+C12_057,E-commerce Operations,E-commerce,Commerce,Online store management,Order processing,B.Com/Any degree,Full-time,No,High,,Office,Low,catlog_career_12(1)_CLEAN.csv
+C12_058,Call Center Supervisor,BPO Management,Any,Team supervision and targets,Leadership;KPIs,Any degree,Full-time,No,Moderate,,Call center,Medium,catlog_career_12(1)_CLEAN.csv
+C12_059,Credit Card Sales,Banking Sales,Commerce,Financial product selling,Sales skills,Any degree,Full-time,No,Moderate,,Field,Low,catlog_career_12(1)_CLEAN.csv
+C12_060,Mutual Fund Distributor,Finance Advisory,Commerce,Investment distribution,Market knowledge,Any degree,NISM certification,No,High,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_061,Loan Against Property Agent,Finance Sales,Commerce,Mortgage sales processing,Documentation;sales,Any degree,Full-time,No,Moderate,,Office/Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_062,Used Car Salesman,Automobile Sales,Any,Vehicle resale operations,Negotiation,Any degree,Full-time,No,Moderate,,Showroom,Low,catlog_career_12(1)_CLEAN.csv
+C12_063,Furniture Carpenter,Skilled Trades,Vocational,Custom furniture making,Woodworking skills,Diploma/Training,Full-time,No,High,,Workshop,High,catlog_career_12(1)_CLEAN.csv
+C12_064,AC/Refrigeration Mechanic,Technical Trades,Science,Install and repair cooling systems,Electrical knowledge,ITI,Full-time,No,High,,Field,High,catlog_career_12(1)_CLEAN.csv
+C12_065,Solar Technician,Renewable Energy,Science,Install solar systems,Electrical basics,Diploma/ITI,Full-time,No,High,,Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_066,Drone Operator,Emerging Tech,Science,Aerial surveys and filming,Drone control,Certification,Contract,No,High,,Outdoor,Medium,catlog_career_12(1)_CLEAN.csv
+C12_067,Ethical Hacker Trainee,Cybersecurity,Science/IT,Security testing assistance,Networking basics,B.Sc/B.Tech (ongoing),Full-time,No,High,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_068,AR/VR Content Creator,Emerging Tech,IT,Create virtual experiences,3D tools,Any degree + course,Full-time,No,High,,Studio,High,catlog_career_12(1)_CLEAN.csv
+C12_069,Bank Clerk,Banking Services,Commerce,Customer transactions,Banking exams prep,Graduate + exam,Full-time,Yes,Stable,,Bank,Medium,catlog_career_12(1)_CLEAN.csv
+C12_070,Railway Ticket Collector,Railway Services,Any,Passenger verification,Observation,12th + exam,Full-time,Yes,Stable,,Train/Station,Low,catlog_career_12(1)_CLEAN.csv
+C12_071,SSC CHSL Clerk,Central Government,Commerce,Office documentation,Typing skills,12th + SSC exam,Full-time,Yes,Stable,,Office,Low,catlog_career_12(1)_CLEAN.csv
+C12_072,Police Sub-Inspector,Law Enforcement,Any,Crime investigation,Leadership;law knowledge,Graduate + exam,Full-time,Yes,Stable,,Field,High,catlog_career_12(1)_CLEAN.csv
+C12_073,Indian Army Tradesman,Defense Support,Any,Technical army duties,Trade skills,12th + selection,Full-time,Yes,Stable,,Field,High,catlog_career_12(1)_CLEAN.csv
+C12_074,Air Force Group X/Y,Defense Aviation,Science,Technical/ground operations,Discipline;aptitude,12th + selection,Full-time,Yes,Stable,,Air base,High,catlog_career_12(1)_CLEAN.csv
+C12_075,Navy Sailor (AA/Matric),Defense Naval,Science,Ship operations,Physical fitness,12th + selection,Full-time,Yes,Stable,,Ship,High,catlog_career_12(1)_CLEAN.csv
+C12_076,Post Office PA/SA,Postal Services,Commerce,Counter services,Typing;customer handling,12th + exam,Full-time,Yes,Stable,,Post office,Low,catlog_career_12(1)_CLEAN.csv
+C12_077,Court Clerk,Judiciary Support,Arts,Case file management,Legal documentation,Graduate,Full-time,Yes,Stable,,Court,Medium,catlog_career_12(1)_CLEAN.csv
+C12_078,Municipal Junior Engineer,Civic Engineering,Science,District infrastructure oversight,Diploma/B.Tech,Graduate,Full-time,Yes,Stable,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_079,Fresher Accountant,Accounting,Commerce,Bookkeeping tasks,Basic accounting,B.Com,Full-time,No,High,,Office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_080,Sales Executive,Sales & Marketing,Any,Product marketing,Communication,Any degree,Full-time,No,Moderate,,Field,Low,catlog_career_12(1)_CLEAN.csv
+C12_081,BPO Voice Process,BPO Services,Any,Customer voice support,Communication,Any degree,Full-time,No,Moderate,,Call center,Low,catlog_career_12(1)_CLEAN.csv
+C12_082,Digital Marketer,Digital Services,Commerce/IT,Online campaigns,Ad tools,Any degree + course,Full-time,No,High,,Office/Remote,Medium,catlog_career_12(1)_CLEAN.csv
+C12_083,Content Writer,Media & Digital,Arts,Write blogs and articles,Writing skills,Any degree,Freelance,No,High,,Remote,Low,catlog_career_12(1)_CLEAN.csv
+C12_084,Graphic Designer,Creative Media,Arts,Visual content design,Design software,Diploma/Degree,Full-time,No,High,,Studio,Medium,catlog_career_12(1)_CLEAN.csv
+C12_085,Junior Pharmacist,Healthcare,Science,Medicine dispensing,Diploma Pharmacy,Diploma,Full-time,No,High,,Pharmacy,High,catlog_career_12(1)_CLEAN.csv
+C12_086,Lab Technician,Medical Diagnostics,Science,lab related,Sample analysis,Diploma/B.Sc,Full-time,No,High,,Lab,High,catlog_career_12(1)_CLEAN.csv
+C12_087,Nursing Staff,Healthcare,Science,Patient care,Nursing license,B.Sc/GNM,Full-time,No,High,,Hospital,High,catlog_career_12(1)_CLEAN.csv
+C12_088,Electrician (Licensed),Industrial Trades,Science,Industrial wiring,Electrical expertise,ITI + license,Full-time,No,High,,Factory,High,catlog_career_12(1)_CLEAN.csv
+C12_089,Automobile Mechanic,Automobile Services,Science,Vehicle servicing,Mechanical skills,ITI/Diploma,Full-time,No,High,,Garage,Medium,catlog_career_12(1)_CLEAN.csv
+C12_090,Civil Site Supervisor,Construction,Science,Construction oversight,Construction overview,Diploma Civil,Full-time,No,High,,Site,High,catlog_career_12(1)_CLEAN.csv
+C12_091,Hotel Front Desk,Hospitality,Any,Guest check-in/out,Customer service,Hotel management course,Full-time,No,Moderate,,Hotel,Low,catlog_career_12(1)_CLEAN.csv
+C12_092,Chef Assistant,Hospitality,Any,Kitchen operations,Cooking basics,Diploma,Full-time,No,Moderate,,Kitchen,Medium,catlog_career_12(1)_CLEAN.csv
+C12_093,Flight Attendant (Cabin Crew),Aviation Services,Any,In-flight service,Communication;grooming,Diploma/Aviation training,Full-time,No,High,,Aircraft,Medium,catlog_career_12(1)_CLEAN.csv
+C12_094,Retail Store Manager,Retail Management,Commerce,Store operations,Leadership,BBA/MBA,Full-time,No,High,,Retail store,Medium,catlog_career_12(1)_CLEAN.csv
+C12_095,Farm Supervisor,Agriculture,Science,Crop/livestock management,Agronomy basics,Diploma/B.Sc Agri,Full-time,No,Moderate,,Farm,Medium,catlog_career_12(1)_CLEAN.csv
+C12_096,Event Coordinator,Event Management,Any,Plan and execute events,Coordination,Diploma/Degree,Contract,No,High,,Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_097,Fitness Trainer,Health & Fitness,Any,Gym coaching,Exercise science,Certification,Freelance,No,High,,Gym,Medium,catlog_career_12(1)_CLEAN.csv
+C12_098,Beauty Therapist,Beauty & Wellness,Any,Salon treatments,Cosmetology,Diploma,Full-time,No,Moderate,,Salon,Low,catlog_career_12(1)_CLEAN.csv
+C12_099,Freelance Photographer,Media & Creative,Arts,Event photography,Camera skills,Training course,Freelance,No,Moderate,,Outdoor,Medium,catlog_career_12(1)_CLEAN.csv
+C12_100,Radio Jockey,Media & Broadcasting,Arts,FM broadcasting,Voice skills,Media training,Contract,No,Low,,Studio,Low,catlog_career_12(1)_CLEAN.csv
+C12_101,Tourism Executive,Travel & Tourism,Arts,Package sales,Customer handling,Degree/Diploma,Full-time,No,Moderate,,Office,Low,catlog_career_12(1)_CLEAN.csv
+C12_102,Insurance Agent,Financial Services,Commerce,Policy sales,Sales skills,Any degree,Commission,No,High,,Field,Low,catlog_career_12(1)_CLEAN.csv
+C12_103,Real Estate Agent,Property Services,Any,Property sales,Negotiation,Any degree,Commission,No,High,,Field,Low,catlog_career_12(1)_CLEAN.csv
+C12_104,Stock Broker Assistant,Finance Markets,Commerce,Trading support,Market basics,B.Com,Full-time,No,High,,Office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_105,App Developer (Freelance),IT & Software,IT,Mobile app development,Programming skills,B.Sc/B.Tech,Freelance,No,High,,Remote,High,catlog_career_12(1)_CLEAN.csv
+C12_106,Web Developer,IT & Software,IT,Website development,HTML/CSS/JS,B.Sc/B.Tech,Full-time,No,High,,Office/Remote,Medium,catlog_career_12(1)_CLEAN.csv
+C12_107,Data Analyst Trainee,Analytics,Commerce/IT,Data reporting,Excel/SQL,B.Sc/B.Com,Full-time,No,High,,Office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_108,Cybersecurity Junior,IT Security,IT,Network security support,Security fundamentals,B.Sc/B.Tech,Full-time,No,High,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_109,Film Director Assistant,Filmmaking,Arts,Assist in directing scenes and managing crew,Storytelling leadership technical knowledge,Diploma in Filmmaking BFA,Freelance,No,High,,Studio Set,High,catlog_career_12(1)_CLEAN.csv
+C12_110,Cameraman Assistant,Cinematography,Science,Operate cameras and lighting for shots,Technical camera skills visual composition,Diploma in Cinematography,Full-time,No,High,,Film set,High,catlog_career_12(1)_CLEAN.csv
+C12_111,Junior Actor,Acting,Arts,Perform roles in films and ads,Acting skills expression,Acting course training,Freelance,No,Moderate,,Studio Location,Medium,catlog_career_12(1)_CLEAN.csv
+C12_112,Script Writer Assistant,Screenwriting,Arts,Help write dialogues and scenes,Writing creativity,BA Literature Diploma Screenwriting,Freelance,No,High,,Office Studio,Medium,catlog_career_12(1)_CLEAN.csv
+C12_113,Video Editor Assistant,Film Editing,IT,Edit footage and add effects,Editing software proficiency,Diploma Editing,Full-time,No,High,,Studio,Medium,catlog_career_12(1)_CLEAN.csv
+C12_114,Casting Assistant,Casting,Arts,Help select actors for roles,People skills observation,Any degree experience,Contract,No,Moderate,,Office,Low,catlog_career_12(1)_CLEAN.csv
+C12_115,Political Campaign Volunteer,Politics,Arts,Assist in local campaigns and voter outreach,Communication organization,BA Political Science,Part-time,No,Moderate,,Field Office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_116,Junior Policy Analyst,Policy Research,Commerce,Research policies and draft reports,Analytical writing research,BA Political Science MA,Full-time,No,High,,Office,High,catlog_career_12(1)_CLEAN.csv
+C12_117,Political Social Media Coordinator,Digital Politics,IT,Manage party social media and campaigns,Content creation digital tools,Any degree course,Full-time,No,High,,Office Remote,Medium,catlog_career_12(1)_CLEAN.csv
+C12_118,Youth Wing Organizer,Political Organizing,Any,Organize youth events for party,Leadership event planning,Graduate,Part-time,No,Moderate,,Field,Medium,catlog_career_12(1)_CLEAN.csv
+C12_119,Graphic Designer Assistant,Visual Design,Arts,Create visuals and layouts,Adobe tools creativity,BFA Diploma Design,Full-time,No,High,,Studio Office,Medium,catlog_career_12(1)_CLEAN.csv
+C12_120,Art Gallery Assistant,Gallery Mgmt,Arts,Assist exhibitions and sales,Art knowledge customer service,BFA,Full-time,No,Moderate,,Gallery,Low,catlog_career_12(1)_CLEAN.csv
+C12_121,Junior Illustrator,Illustration,Arts,Draw concepts for books/media,Sketching digital tools,Diploma Fine Arts,Freelance,No,High,,Studio Remote,Medium,catlog_career_12(1)_CLEAN.csv
+C12_122,Sculpture Assistant,Sculpture,Arts,Help craft and install sculptures,Material handling creativity,BFA Sculpture,Contract,No,Moderate,,Workshop Site,High,catlog_career_12(1)_CLEAN.csv
+C12_123,Fine Art Restorer Trainee,Art Conservation,Arts,Clean/repair artworks,Detail-oriented chemistry basics,MFA Conservation,Full-time,No,High,,Museum Studio,High,catlog_career_12(1)_CLEAN.csv
+C12_124,Concept Artist Assistant,Concept Art,Arts/IT,Sketch ideas for games/films,Drawing software proficiency,BFA Animation,Freelance,No,High,,Studio,Medium,catlog_career_12(1)_CLEAN.csv
+C12_125,Dance Instructor Assistant,Dance Teaching,Arts,Assist in teaching dance classes,Dance techniques patience,Diploma Dance BFA,Part-time,No,High,,Studio School,Medium,catlog_career_12(1)_CLEAN.csv
+C12_126,Backup Dancer,Performance Dance,Arts,Perform in group dances for events/films,Stamina choreography sync,Certification Dance,Freelance,No,Moderate,,Stage Set,Medium,catlog_career_12(1)_CLEAN.csv
+C12_127,Music Teacher Assistant,Music Education,Arts,Help conduct vocal/instrument classes,Basic music theory teaching,Diploma Music,Full-time,No,High,,School Academy,Low,catlog_career_12(1)_CLEAN.csv
+C12_128,Junior Singer,Vocal Performance,Arts,Sing backup vocals for shows/ads,Voice control pitch accuracy,Vocal training course,Freelance,No,Moderate,,Studio Stage,Medium,catlog_career_12(1)_CLEAN.csv
+C12_129,Event Choreographer Assistant,Choreography,Arts,Plan simple dance routines for events,Creativity rhythm sense,BA Dance,Contract,No,High,,Rehearsal Venue,Medium,catlog_career_12(1)_CLEAN.csv
+C12_130,Instrument Technician,Music Tech,Arts/Science,Tune/setup instruments for performances,Technical repair music knowledge,ITI Music Tech,Full-time,No,Moderate,,Stage Studio,High,catlog_career_12(1)_CLEAN.csv

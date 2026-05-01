@@ -1,0 +1,40 @@
+stream_id,stream_name,stage_id,stream_category,stream_group,core_subjects,typical_outcomes,progression_type,is_terminal
+MBA_GEN,MBA (General),S4,professional,Management,Business Strategy; Leadership,Corporate Management; Leadership Roles,job,yes
+MBA_FIN,MBA Finance,S4,professional,Management,Finance; Investments,Investment Banking; Financial Analysis,job,yes
+MBA_MKT,MBA Marketing,S4,professional,Management,Marketing; Branding,Brand Management; Sales Strategy,job,yes
+MBA_HR,MBA HR,S4,professional,Management,Human Resources,Talent Acquisition; Employee Relations,job,yes
+MBA_OPS,MBA Operations,S4,professional,Management,Operations; Supply Chain,Logistics; Operations Management,job,yes
+MTECH_CSE,M.Tech Computer Science,S4,academic,Engineering,Advanced Algorithms; Software Systems,Advanced Software Engineering; R&D,both,no
+MTECH_MECH,M.Tech Mechanical Engineering,S4,academic,Engineering,Robotics; Thermal Systems,Advanced Mechanical Systems,both,no
+MTECH_CIVIL,M.Tech Civil Engineering,S4,academic,Engineering,Structural Design; Urban Infra,Infrastructure Design,both,no
+MTECH_EEE,M.Tech Electrical Engineering,S4,academic,Engineering,Power Electronics; Renewables,Energy Systems Engineering,both,no
+MTECH_DS,M.Tech Data Science,S4,academic,IT,Big Data; AI Models,Advanced Analytics; AI Engineering,both,no
+MCA,MCA (Computer Applications),S4,professional,IT,Software Engineering; Applications,App Development; Software Roles,job,yes
+MSC_PHY,M.Sc Physics,S4,academic,Science,Quantum Physics; Research,Academia; Research Labs,both,no
+MSC_CHEM,M.Sc Chemistry,S4,academic,Science,Organic Chemistry; Materials,Chemical R&D; Industry,both,no
+MSC_MATH,M.Sc Mathematics,S4,academic,Science,Mathematical Modeling; Statistics,Analytics; Research,both,no
+MSC_BIOTECH,M.Sc Biotechnology,S4,academic,Science,Genetics; Biotechnology,Biopharma Research,both,no
+MSC_ENV,M.Sc Environmental Science,S4,academic,Science,Sustainability; Pollution Control,Environmental Consulting,both,no
+MD,MD (Medicine),S4,professional,Medical,Clinical Medicine,Specialist Doctor; Hospitals,job,yes
+MS_SURG,MS (General Surgery),S4,professional,Medical,Surgery,Surgical Practice,job,yes
+MDS,MDS (Dentistry),S4,professional,Medical,Dental Specialization,Oral Surgery; Orthodontics,job,yes
+LLM,LLM (Law),S4,academic,Law,Advanced Law,Corporate Litigation; Legal Research,both,no
+MCOM_FIN,M.Com Finance,S4,academic,Commerce,Finance; Accounting,Taxation; Financial Analysis,job,yes
+MCOM_ACC,M.Com Accounting,S4,academic,Commerce,Accounting; Audit,Forensic Accounting; Audit,job,yes
+MA_ECO,MA Economics,S4,academic,Arts,Economics; Econometrics,Policy Research; Analysis,both,no
+MA_ENG,MA English,S4,academic,Arts,Literature; Writing,Academia; Creative Writing,both,no
+MA_PSY,MA Psychology,S4,academic,Arts,Clinical Psychology,Counseling; Therapy,both,no
+MA_POL,MA Political Science,S4,academic,Arts,International Relations,Governance; Policy Roles,both,no
+MARCH,M.Arch,S4,professional,Design,Urban Design; Heritage,Architectural Practice,both,no
+MFA,MFA Fine Arts,S4,academic,Design,Fine Arts,Advanced Art Practice,both,no
+MDES,M.Des (Design),S4,professional,Design,Product; Industrial Design,Design Innovation,both,no
+MHM,MHM (Hotel Management),S4,professional,Hospitality,Hospitality Leadership,Hotel Management,job,yes
+MPHARM,M.Pharm,S4,academic,Medical,Pharmacology,Drug Formulation; R&D,both,no
+MPT,MPT (Physiotherapy),S4,professional,Medical,Advanced Physiotherapy,Sports Rehab; Neurology,job,yes
+MSC_NURS,M.Sc Nursing,S4,academic,Medical,Nursing Education,Administration; Teaching,job,yes
+MED,M.Ed (Education),S4,academic,Education,Teaching Methodology,Curriculum Development,job,yes
+MSW,MSW (Social Work),S4,academic,Arts,Social Work,NGOs; Community Development,job,yes
+MSTAT,M.Stat (Statistics),S4,academic,Science,Advanced Statistics,Biostatistics; Risk Analysis,both,no
+PGD_DS,PG Diploma Data Science,S4,professional,IT,Machine Learning; Analytics,Data Analyst; ML Engineer,job,yes
+PGDM,PGDM (Management),S4,professional,Management,Business Management,Executive Roles,job,yes
+PGDCA,PGDCA (Computer Applications),S4,professional,IT,Programming; Databases,Software Support; IT Roles,job,yes

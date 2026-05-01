@@ -1,0 +1,131 @@
+career_id,career_name,career_category,related_streams,typical_duties,required_skills,recommended_education_path,job_type,is_government_role,future_growth_outlook,work_environment,difficulty_level
+C12_001,Import/Export Coordinator,Logistics & Trade,Commerce,Manage cargo documents and shipping compliance,Documentation;coordination;trade basics,B.Com/BBA or Diploma in Logistics,Full-time,No,High,Office/Port,Medium
+C12_002,Supply Chain Assistant,Operations & Supply Chain,Commerce,Vendor coordination and inventory flow,Planning;communication;ERP basics,B.Com/BBA/Diploma,Full-time,No,High,Office/Warehouse,Medium
+C12_003,Customer Success Executive,Client Management,Any,Client onboarding and retention,Communication;CRM tools,Any degree,Full-time,No,High,Office/Remote,Low
+C12_004,Technical Support Engineer,Technical Support,Science,Product troubleshooting and support,Problem-solving;technical knowledge,B.Sc/Diploma Engineering,Full-time,No,High,Office/Field,Medium
+C12_005,Field Sales Representative,Sales & Marketing,Any,Direct sales and client visits,Persuasion;travel readiness,Any degree,Full-time,No,Moderate,Field,Low
+C12_006,Telemarketing Executive,BPO & Sales,Any,Phone-based lead generation,Communication;call handling,Any degree,Full-time,No,Moderate,Call center,Low
+C12_007,Relationship Manager (Banking),Banking & Finance,Commerce,Manage customer accounts and services,Banking knowledge;communication,B.Com/BBA/MBA,Full-time,No,High,Bank office,Medium
+C12_008,Wealth Management Associate,Finance Services,Commerce,Assist investment advisory,Financial products knowledge,B.Com/BBA/MBA,Full-time,No,High,Office,High
+C12_009,Corporate Trainer,Human Resources,Any,Conduct employee skill workshops,Presentation;subject expertise,Any degree + experience,Contract/Full-time,No,Moderate,Office/Training halls,Medium
+C12_010,Business Development Executive,Business Growth,Any,Lead generation and partnerships,Negotiation;market analysis,Any degree,Full-time,No,High,Office/Field,Medium
+C12_011,Market Research Analyst,Research & Analytics,Commerce/Arts,Conduct consumer surveys and analysis,Data analysis;reporting,B.Com/BA/BBA,Full-time,No,High,Office/Field,Medium
+C12_012,Inventory Controller,Warehouse Management,Commerce,Stock monitoring and optimization,Inventory systems;accuracy,B.Com/Diploma,Full-time,No,Moderate,Warehouse,Medium
+C12_013,Export Documentation Clerk,Trade Operations,Commerce,Prepare export shipping documents,Trade paperwork;compliance,B.Com/Diploma,Full-time,No,High,Office,Low
+C12_014,Freight Forwarder,Logistics Operations,Commerce,Arrange cargo transport and bookings,Coordination;logistics knowledge,Diploma/B.Com,Full-time,No,High,Office/Port,Medium
+C12_015,Customs House Agent,Trade Facilitation,Commerce,Handle customs clearance and duties,Customs law knowledge,B.Com + CHA exam,Full-time,No,High,Port/Office,High
+C12_016,Occupational Therapist,Healthcare,Science,Patient rehabilitation therapy,Therapy techniques;empathy,BOT degree,Full-time,No,High,Hospital,High
+C12_017,Physiotherapy Assistant,Healthcare Support,Science,Assist physiotherapy treatments,Exercise handling;care,BPT/Diploma,Full-time,No,High,Clinic,Medium
+C12_018,Dental Assistant,Healthcare Support,Science,Assist dental procedures,Instrument handling;hygiene,Diploma Dental Assistant,Full-time,No,Moderate,Clinic,Medium
+C12_019,Optometry Technician,Eye Care,Science,Conduct eye tests and lens fitting,Detailed testing skills,Diploma/B.Sc Optometry,Full-time,No,High,Optical clinic,Medium
+C12_020,Ayurveda Therapist,Alternative Medicine,Science,Provide traditional therapies,Ayurvedic techniques,Diploma Ayurveda Therapy,Full-time,No,Moderate,Wellness center,Medium
+C12_021,Naturopathy Assistant,Wellness,Science,Assist natural healing programs,Holistic health basics,Diploma,Full-time,No,Moderate,Health camps,Low
+C12_022,Railway Commercial Apprentice,Railway Services,Commerce,Station operations and ticketing,Basic operations knowledge,Graduate + exam,Full-time,Yes,Stable,Station,Medium
+C12_023,Postal Assistant,Government Clerical,Commerce,Counter service and mail sorting,Typing;public handling,12th + exam,Full-time,Yes,Stable,Post office,Low
+C12_024,Forest Range Guard,Government Security,Science,Wildlife patrol and protection,Physical fitness;ecology,12th + exam,Full-time,Yes,Stable,Forest,High
+C12_025,Wildlife Safari Guide,Tourism & Wildlife,Science,Guide tourists in parks,Animal knowledge;communication,Diploma/Tourism course,Seasonal,No,Moderate,Outdoor,Medium
+C12_026,Railway Pointsman,Railway Operations,Science,Track switching operations,Alertness;coordination,12th + training,Full-time,Yes,Stable,Railway station,High
+C12_027,Signal Maintainer,Railway Technical,Science,Maintain signaling systems,Electrical skills,ITI/Diploma,Full-time,Yes,Stable,Field,High
+C12_028,Ticket Examiner,Transport Services,Any,Check travel documents,Observation;public handling,12th + exam,Full-time,Yes,Stable,Trains/Stations,Low
+C12_029,Flight Dispatcher,Aviation Operations,Science,Flight planning and coordination,Aviation regulations knowledge,Diploma/Aviation course,Full-time,No,High,Airport,High
+C12_030,Cabin Crew Trainer,Aviation Training,Any,Train air hostess candidates,Communication;aviation knowledge,Any degree + experience,Full-time,No,Moderate,Training institute,Medium
+C12_031,Ground Handling Staff,Aviation Services,Any,Baggage and ground operations,Coordination;stamina,Diploma/Aviation course,Full-time,No,High,Airport,Medium
+C12_032,Air Traffic Assistant,Aviation Support,Science,Assist runway coordination,Focus;radio communication,Diploma/Aviation course,Full-time,No,High,Control room,High
+C12_033,Marine Engineer Cadet,Merchant Navy,Science,Ship machinery maintenance,Basic marine engineering,B.Tech Marine Engg,Full-time,No,High,Ship,High
+C12_034,Fitness Center Manager,Fitness Management,Any,Gym operations and staff handling,Management;fitness basics,Any degree,Full-time,No,Moderate,Gym,Medium
+C12_035,Swimming Coach,Sports Training,Any,Swimming instruction,Swimming techniques,Certification course,Contract,No,Moderate,Pool,Medium
+C12_036,Yoga Instructor,Wellness,Any,Conduct yoga sessions,Yoga practice,Diploma/Certification,Freelance,No,High,Studio,Low
+C12_037,Zumba/Dance Trainer,Fitness & Dance,Any,Group fitness choreography,Choreography;stamina,Certification,Freelance,No,Moderate,Studio,Low
+C12_038,Sports Equipment Sales,Retail Sales,Any,Sell sports gear,Product knowledge,Any degree,Full-time,No,Moderate,Retail store,Low
+C12_039,Quality Control Inspector,Manufacturing Quality,Science,Product testing and inspection,Measurement accuracy,Diploma/B.Sc,Full-time,No,High,Factory,Medium
+C12_040,Logistics Coordinator,E-commerce & Logistics,Commerce,Dispatch and delivery coordination,Planning;software usage,B.Com/Diploma,Full-time,No,High,Office/Warehouse,Medium
+C12_041,HR Assistant,Human Resources,Any,Recruitment and HR support,Documentation;communication,BBA/BA,Full-time,No,High,Office,Low
+C12_042,Legal Clerk,Legal Services,Arts,Prepare legal documents,Legal drafting basics,BA/LLB (ongoing),Full-time,No,Moderate,Law office,Medium
+C12_043,Medical Representative,Pharma Sales,Science,Drug promotion to doctors,Communication;product knowledge,B.Sc,Full-time,No,High,Field,Medium
+C12_044,Architectural Draftsman,Design & Construction,Science,Prepare building drawings,AutoCAD;technical drawing,Diploma Architecture,Full-time,No,High,Office,High
+C12_045,Interior Designer,Design Services,Arts,Design interior spaces,Budgeting;design software,Diploma/Degree,Full-time,No,High,Office/Field,Medium
+C12_046,Jewellery Designer,Creative Design,Arts,Design ornaments,Creativity;CAD,Diploma Design,Freelance,No,Moderate,Workshop,Medium
+C12_047,Fashion Merchandiser,Fashion Retail,Arts,Garment sales planning,Trend analysis,Degree/Diploma,Full-time,No,High,Office/Store,Medium
+C12_048,Textile Quality Checker,Textile Manufacturing,Science,Fabric inspection,Material knowledge,Diploma Textile,Full-time,No,Moderate,Mill,Medium
+C12_049,Aircraft Maintenance Tech,Aviation Maintenance,Science,Aircraft servicing and checks,Detailed mechanics,Diploma AME,Full-time,No,High,Hangar,High
+C12_050,Merchant Navy Deck Cadet,Seafaring,Science,Ship navigation operations,Duty discipline,B.Sc Nautical Science,Full-time,No,High,Ship,High
+C12_051,Casino Dealer,Hospitality & Gaming,Any,Manage gaming tables,Quick math;customer service,Diploma/Training,Full-time,No,Low,Casino,Medium
+C12_052,Voice-over Artist,Media & Entertainment,Arts,Record audio content,Voice modulation,Training course,Freelance,No,Moderate,Studio,Low
+C12_053,Animator Assistant,Animation & Media,Arts,Assist 2D/3D animation,Design software,Diploma Animation,Full-time,No,High,Studio,Medium
+C12_054,Video Editor,Media Production,Arts,Edit video content,Editing tools,Diploma/Certification,Full-time,No,High,Studio,Medium
+C12_055,SEO Executive,Digital Marketing,Commerce/IT,Website ranking optimization,SEO tools,Any degree + course,Full-time,No,High,Office/Remote,Low
+C12_056,Social Media Manager,Digital Marketing,Any,Manage brand social platforms,Content strategy,Any degree + course,Full-time,No,High,Office/Remote,Low
+C12_057,E-commerce Operations,E-commerce,Commerce,Online store management,Order processing,B.Com/Any degree,Full-time,No,High,Office,Low
+C12_058,Call Center Supervisor,BPO Management,Any,Team supervision and targets,Leadership;KPIs,Any degree,Full-time,No,Moderate,Call center,Medium
+C12_059,Credit Card Sales,Banking Sales,Commerce,Financial product selling,Sales skills,Any degree,Full-time,No,Moderate,Field,Low
+C12_060,Mutual Fund Distributor,Finance Advisory,Commerce,Investment distribution,Market knowledge,Any degree,NISM certification,No,High,Office,High
+C12_061,Loan Against Property Agent,Finance Sales,Commerce,Mortgage sales processing,Documentation;sales,Any degree,Full-time,No,Moderate,Office/Field,Medium
+C12_062,Used Car Salesman,Automobile Sales,Any,Vehicle resale operations,Negotiation,Any degree,Full-time,No,Moderate,Showroom,Low
+C12_063,Furniture Carpenter,Skilled Trades,Vocational,Custom furniture making,Woodworking skills,Diploma/Training,Full-time,No,High,Workshop,High
+C12_064,AC/Refrigeration Mechanic,Technical Trades,Science,Install and repair cooling systems,Electrical knowledge,ITI,Full-time,No,High,Field,High
+C12_065,Solar Technician,Renewable Energy,Science,Install solar systems,Electrical basics,Diploma/ITI,Full-time,No,High,Field,Medium
+C12_066,Drone Operator,Emerging Tech,Science,Aerial surveys and filming,Drone control,Certification,Contract,No,High,Outdoor,Medium
+C12_067,Ethical Hacker Trainee,Cybersecurity,Science/IT,Security testing assistance,Networking basics,B.Sc/B.Tech (ongoing),Full-time,No,High,Office,High
+C12_068,AR/VR Content Creator,Emerging Tech,IT,Create virtual experiences,3D tools,Any degree + course,Full-time,No,High,Studio,High
+C12_069,Bank Clerk,Banking Services,Commerce,Customer transactions,Banking exams prep,Graduate + exam,Full-time,Yes,Stable,Bank,Medium
+C12_070,Railway Ticket Collector,Railway Services,Any,Passenger verification,Observation,12th + exam,Full-time,Yes,Stable,Train/Station,Low
+C12_071,SSC CHSL Clerk,Central Government,Commerce,Office documentation,Typing skills,12th + SSC exam,Full-time,Yes,Stable,Office,Low
+C12_072,Police Sub-Inspector,Law Enforcement,Any,Crime investigation,Leadership;law knowledge,Graduate + exam,Full-time,Yes,Stable,Field,High
+C12_073,Indian Army Tradesman,Defense Support,Any,Technical army duties,Trade skills,12th + selection,Full-time,Yes,Stable,Field,High
+C12_074,Air Force Group X/Y,Defense Aviation,Science,Technical/ground operations,Discipline;aptitude,12th + selection,Full-time,Yes,Stable,Air base,High
+C12_075,Navy Sailor (AA/Matric),Defense Naval,Science,Ship operations,Physical fitness,12th + selection,Full-time,Yes,Stable,Ship,High
+C12_076,Post Office PA/SA,Postal Services,Commerce,Counter services,Typing;customer handling,12th + exam,Full-time,Yes,Stable,Post office,Low
+C12_077,Court Clerk,Judiciary Support,Arts,Case file management,Legal documentation,Graduate,Full-time,Yes,Stable,Court,Medium
+C12_078,Municipal Junior Engineer,Civic Engineering,Science,District infrastructure oversight,Diploma/B.Tech,Graduate,Full-time,Yes,Stable,Office,High
+C12_079,Fresher Accountant,Accounting,Commerce,Bookkeeping tasks,Basic accounting,B.Com,Full-time,No,High,Office,Medium
+C12_080,Sales Executive,Sales & Marketing,Any,Product marketing,Communication,Any degree,Full-time,No,Moderate,Field,Low
+C12_081,BPO Voice Process,BPO Services,Any,Customer voice support,Communication,Any degree,Full-time,No,Moderate,Call center,Low
+C12_082,Digital Marketer,Digital Services,Commerce/IT,Online campaigns,Ad tools,Any degree + course,Full-time,No,High,Office/Remote,Medium
+C12_083,Content Writer,Media & Digital,Arts,Write blogs and articles,Writing skills,Any degree,Freelance,No,High,Remote,Low
+C12_084,Graphic Designer,Creative Media,Arts,Visual content design,Design software,Diploma/Degree,Full-time,No,High,Studio,Medium
+C12_085,Junior Pharmacist,Healthcare,Science,Medicine dispensing,Diploma Pharmacy,Diploma,Full-time,No,High,Pharmacy,High
+C12_086,Lab Technician,Medical Diagnostics,Science,lab related,Sample analysis,Diploma/B.Sc,Full-time,No,High,Lab,High
+C12_087,Nursing Staff,Healthcare,Science,Patient care,Nursing license,B.Sc/GNM,Full-time,No,High,Hospital,High
+C12_088,Electrician (Licensed),Industrial Trades,Science,Industrial wiring,Electrical expertise,ITI + license,Full-time,No,High,Factory,High
+C12_089,Automobile Mechanic,Automobile Services,Science,Vehicle servicing,Mechanical skills,ITI/Diploma,Full-time,No,High,Garage,Medium
+C12_090,Civil Site Supervisor,Construction,Science,Construction oversight,Construction overview,Diploma Civil,Full-time,No,High,Site,High
+C12_091,Hotel Front Desk,Hospitality,Any,Guest check-in/out,Customer service,Hotel management course,Full-time,No,Moderate,Hotel,Low
+C12_092,Chef Assistant,Hospitality,Any,Kitchen operations,Cooking basics,Diploma,Full-time,No,Moderate,Kitchen,Medium
+C12_093,Flight Attendant (Cabin Crew),Aviation Services,Any,In-flight service,Communication;grooming,Diploma/Aviation training,Full-time,No,High,Aircraft,Medium
+C12_094,Retail Store Manager,Retail Management,Commerce,Store operations,Leadership,BBA/MBA,Full-time,No,High,Retail store,Medium
+C12_095,Farm Supervisor,Agriculture,Science,Crop/livestock management,Agronomy basics,Diploma/B.Sc Agri,Full-time,No,Moderate,Farm,Medium
+C12_096,Event Coordinator,Event Management,Any,Plan and execute events,Coordination,Diploma/Degree,Contract,No,High,Field,Medium
+C12_097,Fitness Trainer,Health & Fitness,Any,Gym coaching,Exercise science,Certification,Freelance,No,High,Gym,Medium
+C12_098,Beauty Therapist,Beauty & Wellness,Any,Salon treatments,Cosmetology,Diploma,Full-time,No,Moderate,Salon,Low
+C12_099,Freelance Photographer,Media & Creative,Arts,Event photography,Camera skills,Training course,Freelance,No,Moderate,Outdoor,Medium
+C12_100,Radio Jockey,Media & Broadcasting,Arts,FM broadcasting,Voice skills,Media training,Contract,No,Low,Studio,Low
+C12_101,Tourism Executive,Travel & Tourism,Arts,Package sales,Customer handling,Degree/Diploma,Full-time,No,Moderate,Office,Low
+C12_102,Insurance Agent,Financial Services,Commerce,Policy sales,Sales skills,Any degree,Commission,No,High,Field,Low
+C12_103,Real Estate Agent,Property Services,Any,Property sales,Negotiation,Any degree,Commission,No,High,Field,Low
+C12_104,Stock Broker Assistant,Finance Markets,Commerce,Trading support,Market basics,B.Com,Full-time,No,High,Office,Medium
+C12_105,App Developer (Freelance),IT & Software,IT,Mobile app development,Programming skills,B.Sc/B.Tech,Freelance,No,High,Remote,High
+C12_106,Web Developer,IT & Software,IT,Website development,HTML/CSS/JS,B.Sc/B.Tech,Full-time,No,High,Office/Remote,Medium
+C12_107,Data Analyst Trainee,Analytics,Commerce/IT,Data reporting,Excel/SQL,B.Sc/B.Com,Full-time,No,High,Office,Medium
+C12_108,Cybersecurity Junior,IT Security,IT,Network security support,Security fundamentals,B.Sc/B.Tech,Full-time,No,High,Office,High
+C12_109,Film Director Assistant,Filmmaking,Arts,Assist in directing scenes and managing crew,Storytelling leadership technical knowledge,Diploma in Filmmaking BFA,Freelance,No,High,Studio Set,High
+C12_110,Cameraman Assistant,Cinematography,Science,Operate cameras and lighting for shots,Technical camera skills visual composition,Diploma in Cinematography,Full-time,No,High,Film set,High
+C12_111,Junior Actor,Acting,Arts,Perform roles in films and ads,Acting skills expression,Acting course training,Freelance,No,Moderate,Studio Location,Medium
+C12_112,Script Writer Assistant,Screenwriting,Arts,Help write dialogues and scenes,Writing creativity,BA Literature Diploma Screenwriting,Freelance,No,High,Office Studio,Medium
+C12_113,Video Editor Assistant,Film Editing,IT,Edit footage and add effects,Editing software proficiency,Diploma Editing,Full-time,No,High,Studio,Medium
+C12_114,Casting Assistant,Casting,Arts,Help select actors for roles,People skills observation,Any degree experience,Contract,No,Moderate,Office,Low
+C12_115,Political Campaign Volunteer,Politics,Arts,Assist in local campaigns and voter outreach,Communication organization,BA Political Science,Part-time,No,Moderate,Field Office,Medium
+C12_116,Junior Policy Analyst,Policy Research,Commerce,Research policies and draft reports,Analytical writing research,BA Political Science MA,Full-time,No,High,Office,High
+C12_117,Political Social Media Coordinator,Digital Politics,IT,Manage party social media and campaigns,Content creation digital tools,Any degree course,Full-time,No,High,Office Remote,Medium
+C12_118,Youth Wing Organizer,Political Organizing,Any,Organize youth events for party,Leadership event planning,Graduate,Part-time,No,Moderate,Field,Medium
+C12_119,Graphic Designer Assistant,Visual Design,Arts,Create visuals and layouts,Adobe tools creativity,BFA Diploma Design,Full-time,No,High,Studio Office,Medium
+C12_120,Art Gallery Assistant,Gallery Mgmt,Arts,Assist exhibitions and sales,Art knowledge customer service,BFA,Full-time,No,Moderate,Gallery,Low
+C12_121,Junior Illustrator,Illustration,Arts,Draw concepts for books/media,Sketching digital tools,Diploma Fine Arts,Freelance,No,High,Studio Remote,Medium
+C12_122,Sculpture Assistant,Sculpture,Arts,Help craft and install sculptures,Material handling creativity,BFA Sculpture,Contract,No,Moderate,Workshop Site,High
+C12_123,Fine Art Restorer Trainee,Art Conservation,Arts,Clean/repair artworks,Detail-oriented chemistry basics,MFA Conservation,Full-time,No,High,Museum Studio,High
+C12_124,Concept Artist Assistant,Concept Art,Arts/IT,Sketch ideas for games/films,Drawing software proficiency,BFA Animation,Freelance,No,High,Studio,Medium
+C12_125,Dance Instructor Assistant,Dance Teaching,Arts,Assist in teaching dance classes,Dance techniques patience,Diploma Dance BFA,Part-time,No,High,Studio School,Medium
+C12_126,Backup Dancer,Performance Dance,Arts,Perform in group dances for events/films,Stamina choreography sync,Certification Dance,Freelance,No,Moderate,Stage Set,Medium
+C12_127,Music Teacher Assistant,Music Education,Arts,Help conduct vocal/instrument classes,Basic music theory teaching,Diploma Music,Full-time,No,High,School Academy,Low
+C12_128,Junior Singer,Vocal Performance,Arts,Sing backup vocals for shows/ads,Voice control pitch accuracy,Vocal training course,Freelance,No,Moderate,Studio Stage,Medium
+C12_129,Event Choreographer Assistant,Choreography,Arts,Plan simple dance routines for events,Creativity rhythm sense,BA Dance,Contract,No,High,Rehearsal Venue,Medium
+C12_130,Instrument Technician,Music Tech,Arts/Science,Tune/setup instruments for performances,Technical repair music knowledge,ITI Music Tech,Full-time,No,Moderate,Stage Studio,High

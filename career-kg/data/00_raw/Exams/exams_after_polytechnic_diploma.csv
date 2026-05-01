@@ -1,0 +1,63 @@
+exam_id,exam_name,exam_level,state_name,category,eligibility,purpose,conducting_body,stage
+EX_PD_001,SSC JE,national,national,JE/Technician,Diploma/B.E./B.Tech in Engg (as per post),Recruitment (Junior Engineer),SSC,PD
+EX_PD_002,RRB JE,national,national,Railways/JE,Diploma/B.E./B.Tech in Engg (as per post),Recruitment (Junior Engineer – Railways),Railway Recruitment Boards,PD
+EX_PD_003,RRB ALP,national,national,Railways/Technician,Diploma/ITI + other conditions,Recruitment (Assistant Loco Pilot),Railway Recruitment Boards,PD
+EX_PD_004,RRB Technician,national,national,Railways/Technician,Diploma/ITI in relevant trade,Recruitment (Technician),Railway Recruitment Boards,PD
+EX_PD_005,DRDO Technician A,national,national,Defence/Technician,ITI/Diploma (as per trade & notification),Recruitment (Technician A),DRDO,PD
+EX_PD_006,DRDO STA B,national,national,Defence/JE,Diploma/B.Sc (as per discipline),Recruitment (Senior Technical Assistant),DRDO,PD
+EX_PD_007,ISRO Technician B,national,national,Space/Technician,ITI/Diploma (as per trade),Recruitment (Technician B),ISRO,PD
+EX_PD_008,ISRO Technical Assistant,national,national,Space/JE,Diploma in Engg,Recruitment (Technical Assistant),ISRO,PD
+EX_PD_009,BARC Technician,national,national,Atomic/Technician,ITI/Diploma in relevant trade,Recruitment (Technician),BARC,PD
+EX_PD_010,BEL Technician / Engineering Assistant Trainee,national,national,PSU/Technician,Diploma in Engg,Recruitment (Technician/JE level),BEL,PD
+EX_PD_011,SAIL Operator-cum-Technician,national,national,PSU/Technician,Diploma in Engg,Recruitment,SAIL,PD
+EX_PD_012,NTPC Diploma Trainee,national,national,PSU/JE,Diploma in Engg,Recruitment,NTPC,PD
+EX_PD_013,BHEL Technician/Artisan/Diploma Trainee,national,national,PSU/Technician,Diploma/ITI,Recruitment,BHEL,PD
+EX_PD_014,IOCL Technician Apprentice,national,national,PSU/Apprentice,Diploma in Engg,Recruitment (Apprenticeship),IOCL,PD
+EX_PD_015,ONGC Technician,national,national,PSU/Technician,Diploma/ITI,Recruitment,ONGC,PD
+EX_PD_016,AICTE Lateral Entry,national,national,Lateral Entry,Diploma in Engg,Admission to B.Tech 2nd year,AICTE,PD
+EX_PD_017,LPU LEET,national,national,Lateral Entry,Diploma in Engg,Admission to B.Tech,LPU,PD
+EX_PD_018,HITSEEE Lateral Entry,national,national,Lateral Entry,Diploma in Engg,Admission to B.Tech,Hindustan Institute of Technology,PD
+EX_PD_019,SRM Lateral Entry,national,national,Lateral Entry,Diploma in Engg,Admission to B.Tech,SRM,PD
+EX_PD_020,AMU Lateral Entry,national,national,Lateral Entry,Diploma in Engg,Admission to B.E./B.Tech,AMU,PD
+EX_PD_101,TNPSC JDO,state,Tamil Nadu,JE/Technician,Diploma in Engg,Recruitment,TNPSC,PD
+EX_PD_102,TNPSC JE,state,Tamil Nadu,JE/Technician,Diploma/B.E.,Recruitment,TNPSC,PD
+EX_PD_103,TNEB/TANGEDCO AE/JE,state,Tamil Nadu,State PSU,Diploma/B.E.,Recruitment,TNEB/TANGEDCO,PD
+EX_PD_104,TN TRB Polytechnic Lecturer,state,Tamil Nadu,Teaching,B.E./B.Tech,Recruitment,TN TRB,PD
+EX_PD_105,TN Lateral Entry,state,Tamil Nadu,Lateral Entry,Diploma,Admission TN Engineering,DOTE,PD
+EX_PD_106,APPSC Polytechnic Lecturer,state,Andhra Pradesh,Teaching,B.E./B.Tech,Recruitment,APPSC,PD
+EX_PD_107,APPSC JE,state,Andhra Pradesh,JE/Technician,Diploma,Recruitment,APPSC,PD
+EX_PD_108,AP TRANSCO Technician,state,Andhra Pradesh,State PSU,Diploma/B.E.,Recruitment,AP TRANSCO,PD
+EX_PD_109,AP GENCO Technician,state,Andhra Pradesh,State PSU,Diploma/ITI,Recruitment,AP GENCO,PD
+EX_PD_110,AP ECET,state,Andhra Pradesh,Lateral Entry,Diploma,Admission APSCHE,APSCHE,PD
+EX_PD_111,TSPSC JE,state,Telangana,JE/Technician,Diploma/B.E.,Recruitment,TSPSC,PD
+EX_PD_112,TSPSC AE,state,Telangana,JE/Technician,Diploma/B.E.,Recruitment,TSPSC,PD
+EX_PD_113,TSNPDCL/TSSPDCL Technical,state,Telangana,State PSU,Diploma/ITI,Recruitment,TSNPDCL/TSSPDCL,PD
+EX_PD_114,TS Polytechnic Lecturer,state,Telangana,Teaching,B.E./B.Tech,Recruitment,TSPSC,PD
+EX_PD_115,TS ECET,state,Telangana,Lateral Entry,Diploma,Admission TSCHE,TSCHE,PD
+EX_PD_116,KPSC JE,state,Karnataka,JE/Technician,Diploma,Recruitment,KPSC,PD
+EX_PD_117,Karnataka PWD AE/JE,state,Karnataka,JE/Technician,Diploma/B.E.,Recruitment,PWD Karnataka,PD
+EX_PD_118,KEA Polytechnic Lecturer,state,Karnataka,Teaching,B.E./B.Tech,Recruitment,KEA,PD
+EX_PD_119,KPCL JE/AE,state,Karnataka,State PSU,Diploma/B.E.,Recruitment,KPCL,PD
+EX_PD_120,Karnataka DCET,state,Karnataka,Lateral Entry,Diploma,Admission KEA,KEA,PD
+EX_PD_121,MPSC JE,state,Maharashtra,JE/Technician,Diploma,Recruitment,MPSC,PD
+EX_PD_122,Maharashtra PWD JE,state,Maharashtra,JE/Technician,Diploma,Recruitment,State Govt,PD
+EX_PD_123,MAHADISCOM DET,state,Maharashtra,State PSU,Diploma,Recruitment,MAHADISCOM,PD
+EX_PD_124,MSETCL/MSEDCL Tech,state,Maharashtra,State PSU,Diploma/ITI,Recruitment,MSETCL/MSEDCL,PD
+EX_PD_125,Maharashtra LE CAP,state,Maharashtra,Lateral Entry,Diploma,Admission DTE,DTE Maharashtra,PD
+EX_PD_126,UPPSC Polytechnic Lecturer,state,Uttar Pradesh,Teaching,B.E./B.Tech,Recruitment,UPPSC,PD
+EX_PD_127,UPSSSC JE,state,Uttar Pradesh,JE/Technician,Diploma,Recruitment,UPSSSC,PD
+EX_PD_128,UPPCL JE,state,Uttar Pradesh,State PSU,Diploma,Recruitment,UPPCL,PD
+EX_PD_129,JEECUP LE,state,Uttar Pradesh,Lateral Entry,Diploma,Admission JEECUP,JEECUP,PD
+EX_PD_130,GPSSB JE,state,Gujarat,JE/Technician,Diploma,Recruitment,GPSSB,PD
+EX_PD_131,GETCO JE,state,Gujarat,State PSU,Diploma/B.E.,Recruitment,GETCO,PD
+EX_PD_132,Gujarat ACPC LE,state,Gujarat,Lateral Entry,Diploma,Admission ACPC,ACPC Gujarat,PD
+EX_PD_133,WBPSC JE,state,West Bengal,JE/Technician,Diploma,Recruitment,WBPSC,PD
+EX_PD_134,WBSETCL Tech,state,West Bengal,State PSU,Diploma/ITI,Recruitment,WBSETCL/WBSEDCL,PD
+EX_PD_135,West Bengal LE,state,West Bengal,Lateral Entry,Diploma,Admission State Govt,State Higher Ed,PD
+EX_PD_136,Rajasthan JE,state,Rajasthan,JE/Technician,Diploma,Recruitment,RSMSSB,PD
+EX_PD_137,MP JE,state,Madhya Pradesh,JE/Technician,Diploma,Recruitment,MPESB,PD
+EX_PD_138,Haryana JE,state,Haryana,JE/Technician,Diploma,Recruitment,HSSC,PD
+EX_PD_139,Punjab JE,state,Punjab,JE/Technician,Diploma,Recruitment,PPSC,PD
+EX_PD_140,Odisha JE,state,Odisha,JE/Technician,Diploma,Recruitment,OPSC,PD
+EX_PD_141,Chhattisgarh JE,state,Chhattisgarh,JE/Technician,Diploma,Recruitment,CGPSC,PD
+EX_PD_142,Assam JE,state,Assam,JE/Technician,Diploma,Recruitment,APWD,PD

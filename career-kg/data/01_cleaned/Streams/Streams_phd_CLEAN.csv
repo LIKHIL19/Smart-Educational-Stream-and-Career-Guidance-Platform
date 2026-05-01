@@ -1,0 +1,42 @@
+stream_id,stream_name,stage_id,stream_category,stream_group,core_subjects,typical_outcomes,progression_type,is_terminal,stage_id_canonical
+PHD_CS,PhD Computer Science,S5,academic,Engineering,Algorithms; AI Research,Tech Innovation; Academia; R&D,job,yes,PHD
+PHD_MECH,PhD Mechanical Engineering,S5,academic,Engineering,Robotics; Advanced Manufacturing,Research Scientist; Industry R&D,job,yes,PHD
+PHD_CIVIL,PhD Civil Engineering,S5,academic,Engineering,Earthquake Engineering; Smart Cities,Urban Research; Academia,job,yes,PHD
+PHD_EEE,PhD Electrical Engineering,S5,academic,Engineering,Renewable Energy; Power Systems,Energy Research; R&D,job,yes,PHD
+PHD_BIOTECH,PhD Biotechnology,S5,academic,Science,Genetic Editing; Biopharma,Biotech R&D; Research Labs,job,yes,PHD
+PHD_PHY,PhD Physics,S5,academic,Science,Quantum Computing; Particle Physics,Research Scientist; Academia,job,yes,PHD
+PHD_CHEM,PhD Chemistry,S5,academic,Science,Nanomaterials; Drug Discovery,Chemical R&D; Pharma,job,yes,PHD
+PHD_MATH,PhD Mathematics,S5,academic,Science,Pure Math; Cryptography,Academia; Research Labs,job,yes,PHD
+PHD_ENV,PhD Environmental Science,S5,academic,Science,Climate Modeling; Sustainability,Environmental Policy; Research,job,yes,PHD
+PHD_MGMT,PhD Management,S5,academic,Management,Business Strategy; Org Behavior,Consulting; Academia,job,yes,PHD
+PHD_ECO,PhD Economics,S5,academic,Arts,Econometrics; Development Policy,Policy Research; Think Tanks,job,yes,PHD
+PHD_PSY,PhD Psychology,S5,academic,Arts,Cognitive Neuroscience; Mental Health,Clinical Research; Academia,job,yes,PHD
+PHD_ENG_LIT,PhD English Literature,S5,academic,Arts,Comparative Literature,Academia; Research,job,yes,PHD
+PHD_HIS,PhD History,S5,academic,Arts,Indian History; Archaeology,Research; Academia,job,yes,PHD
+PHD_POL,PhD Political Science,S5,academic,Arts,International Relations; Policy,Policy Research; Academia,job,yes,PHD
+PHD_SOC,PhD Sociology,S5,academic,Arts,Urban Studies; Inequality,Social Research; NGOs,job,yes,PHD
+PHD_PHILO,PhD Philosophy,S5,academic,Arts,Ethics; Metaphysics,Academia; Research,job,yes,PHD
+PHD_LAW,PhD Law,S5,academic,Law,Constitutional Law; Human Rights,Legal Research; Academia,job,yes,PHD
+PHD_EDU,PhD Education,S5,academic,Education,Pedagogy; EdTech,Educational Research; Policy,job,yes,PHD
+PHD_SW,PhD Social Work,S5,academic,Arts,Community Development,Welfare Policy; Research,job,yes,PHD
+PHD_FINEART,PhD Fine Arts,S5,academic,Design,Art History; Contemporary Art,Art Research; Curation,job,yes,PHD
+PHD_DESIGN,PhD Design,S5,academic,Design,UX; Sustainable Design,Design Research; Innovation,job,yes,PHD
+PHD_HM,PhD Hotel Management,S5,academic,Hospitality,Tourism Economics,Hospitality Research; Policy,job,yes,PHD
+PHD_PHARM,PhD Pharmacy,S5,academic,Medical,Pharmacology; Clinical Trials,Drug Research; R&D,job,yes,PHD
+PHD_NURS,PhD Nursing,S5,academic,Medical,Healthcare Policy; Education,Nursing Education; Policy,job,yes,PHD
+PHD_AGRI,PhD Agriculture,S5,academic,Agriculture,Crop Genetics; Agri Business,Agri Research; Policy,job,yes,PHD
+PHD_VET,PhD Veterinary Science,S5,academic,Medical,Animal Pathology,Veterinary Research,job,yes,PHD
+PHD_SANS,PhD Sanskrit / Indian Knowledge Systems,S5,academic,Arts,Vedanta; Linguistics,Cultural Research; Academia,job,yes,PHD
+PHD_PE,PhD Physical Education,S5,academic,Sports,Sports Science,Athlete Performance Research,job,yes,PHD
+PHD_HOSP,PhD Hospitality Management,S5,academic,Hospitality,Tourism Policy,Service Innovation Research,job,yes,PHD
+PHD_JOUR,PhD Journalism & Mass Communication,S5,academic,Media,Media Ethics; Digital Journalism,Media Research; Academia,job,yes,PHD
+PHD_MUSIC,PhD Music / Gurmat Sangeet,S5,academic,Arts,Ethnomusicology,Cultural Preservation; Research,job,yes,PHD
+PHD_LANG,PhD Punjabi / Hindi,S5,academic,Arts,Linguistics; Literary Criticism,Language Research; Academia,job,yes,PHD
+PHD_DENTAL,PhD Dental Sciences,S5,academic,Medical,Oral Pathology,Dental Research,job,yes,PHD
+PHD_ANAT,PhD Medical Anatomy,S5,academic,Medical,Human Anatomy,Medical Education; Research,job,yes,PHD
+PHD_PHYSIO,PhD Medical Physiology,S5,academic,Medical,Organ Systems,Clinical Research,job,yes,PHD
+PHD_BOT,PhD Botany,S5,academic,Science,Plant Genetics,Biodiversity Research,job,yes,PHD
+PHD_ZOO,PhD Zoology,S5,academic,Science,Wildlife Ecology,Conservation Research,job,yes,PHD
+PHD_NEURO,PhD Neuroscience,S5,academic,Medical,Brain Mapping,Neuro Research; Clinical Trials,job,yes,PHD
+PHD_BIOINFO,PhD Bioinformatics,S5,academic,IT,Computational Biology,Genomics Research,job,yes,PHD
+PHD_IT,PhD Information Technology,S5,academic,IT,Cyber-Physical Systems,Advanced IT Research,job,yes,PHD

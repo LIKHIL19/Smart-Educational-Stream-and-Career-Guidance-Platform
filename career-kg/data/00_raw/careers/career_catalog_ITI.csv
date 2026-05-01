@@ -1,0 +1,64 @@
+career_id,career_name,career_category,related_streams,typical_duties,required_skills,recommended_education_path,job_type,is_government_role,future_growth_outlook,required_certifications,work_environment,difficulty_level
+ITI_001,Health Sanitary Inspector,Public Health & Safety,Science,Inspect hygiene standards in public areas,Inspection;reporting,ITI Health Sanitary Inspector,Full-time,Yes,Stable,None,Field/Institution,Medium
+ITI_002,Baker & Confectioner,Food Production,Hospitality,Bread and pastry preparation,Baking techniques,ITI Baker & Confectioner,Full-time,No,Moderate,None,Bakery,Medium
+ITI_003,Foundryman,Metal Manufacturing,Mechanical,Metal melting and casting,Heat handling;casting,ITI Foundryman,Full-time,No,Moderate,None,Foundry,High
+ITI_004,Mechanic (Radio & TV),Electronics Repair,Electronics,Repair consumer electronic devices,Circuit diagnostics,ITI Electronics Mechanic,Full-time,No,Moderate,None,Service shop,Medium
+ITI_005,Insurance Agent,Financial Services,Commerce,Policy sales and customer acquisition,Sales;communication,12th + IRDA training,Commission,No,High,IRDA License,Field/Office,Low
+ITI_006,Retail Sales Executive,Retail Services,Commerce,Customer service and billing,Communication;POS handling,ITI Retail or 12th,Full-time,No,Moderate,None,Retail store,Low
+ITI_007,Beauty Therapist,Beauty & Wellness,General,Provide salon treatments,Grooming skills,ITI Beauty & Wellness,Full-time,No,Moderate,None,Salon,Low
+ITI_008,Domestic Tailor,Garment Services,Vocational,Custom garment stitching,Pattern cutting,ITI Tailor,Self-employed,No,Moderate,None,Workshop/Home,Low
+ITI_009,Catering Assistant,Hospitality Services,Hospitality,Food service at events,Hygiene;coordination,ITI Catering/Hotel Trade,Contract,No,Moderate,None,Event sites,Low
+ITI_010,Agricultural Technician,Agriculture Services,Agriculture,Operate farm tools and machinery,Agri equipment handling,ITI Agriculture,Full-time,No,Moderate,None,Farm/Field,Medium
+ITI_011,Fishery Assistant,Aquaculture,Agriculture,Fish farming support,Fish handling,ITI Fishery,Full-time,No,Moderate,None,Fish farm,Low
+ITI_012,Horticulture Worker,Horticulture,Agriculture,Nursery and garden maintenance,Plant care,ITI Horticulture,Full-time,No,Moderate,None,Gardens/Nursery,Low
+ITI_013,Poultry Farm Supervisor,Animal Husbandry,Agriculture,Poultry operations oversight,Farm supervision,ITI Poultry Farming,Full-time,No,Moderate,None,Poultry farm,Medium
+ITI_014,Dairy Farm Operator,Dairy Production,Agriculture,Milk processing and handling,Dairy operations,ITI Dairy Technology,Full-time,No,Moderate,None,Dairy farm,Medium
+ITI_015,Sericulture Assistant,Silk Production,Agriculture,Silkworm rearing,Silk farming,ITI Sericulture,Full-time,No,Low,None,Farm unit,Low
+ITI_016,Apiculture Worker,Beekeeping,Agriculture,Honey extraction and hive care,Bee handling,ITI Apiculture,Full-time,No,Moderate,None,Apiary,Low
+ITI_017,Landscaping Technician,Outdoor Services,Agriculture,Garden layout and maintenance,Landscape tools,ITI Horticulture,Full-time,No,Moderate,None,Parks/Resorts,Medium
+ITI_018,Event Decorator,Event Services,General,Venue decoration setup,Creative arrangement,ITI Decoration/Vocational,Contract,No,Moderate,None,Event sites,Medium
+ITI_019,Security Supervisor,Security Services,General,Supervise security teams,Leadership;alertness,ITI Security + experience,Full-time,No,Moderate,None,Commercial buildings,Medium
+ITI_020,Fitness Trainer Assistant,Health & Fitness,General,Assist gym training sessions,Exercise basics,ITI Fitness Trainer,Full-time,No,High,None,Gym,Medium
+ITI_021,Yoga Instructor,Wellness,General,Yoga instruction,Yoga practice,ITI Yoga Instructor,Freelance,No,High,Yoga Certification,Studio,Low
+ITI_022,Sports Coach,Sports Training,General,Train local teams,Coaching skills,ITI Sports Training,Contract,No,Moderate,None,Playground,Medium
+ITI_023,Music Teacher,Arts & Education,Arts,Teach music instruments/vocals,Musical proficiency,ITI Music/Vocational,Freelance,No,Moderate,None,Studio/Classroom,Medium
+ITI_024,Dance Instructor,Performing Arts,Arts,Dance training,Choreography,ITI Dance/Vocational,Freelance,No,Moderate,None,Studio,Low
+ITI_025,Driver (Heavy Vehicle),Transport & Logistics,General,Operate trucks and trailers,Heavy vehicle driving,10th + ITI Driving,Full-time,No,High,HVD License,Road/Field,Medium
+ITI_026,Forklift Operator,Warehouse Operations,Mechanical,Material handling,Forklift control,ITI Operator Trade,Full-time,No,Moderate,None,Warehouse,Medium
+ITI_027,Crane Operator,Construction Equipment,Mechanical,Lifting operations,Load handling,ITI Crane Operator,Full-time,No,High,Operator license,Construction site,High
+ITI_028,Delivery Supervisor,Logistics,General,Manage delivery routes,Coordination skills,ITI Logistics/Experience,Full-time,No,Moderate,None,Office/Field,Medium
+ITI_029,Traffic Marshal,Site Safety,General,Traffic control at sites,Safety awareness,ITI Safety/Training,Contract,No,Moderate,None,Outdoor sites,Medium
+ITI_030,Waste Management Technician,Environmental Services,General,Recycling and waste processing,Waste handling,ITI Environmental Trade,Full-time,Yes,High,None,Plant/Field,Medium
+ITI_031,Fitter,Mechanical Trades,Mechanical,Machine fitting and assembly,Precision fitting,ITI Fitter,Full-time,No,High,None,Factory,High
+ITI_032,Electrician,Electrical Trades,Electrical,Wiring installations,Electrical safety,ITI Electrician,Full-time,No,High,None,Site/Building,High
+ITI_033,Welder (Arc/Gas),Fabrication,Mechanical,Metal welding,Welding techniques,ITI Welder,Full-time,No,High,None,Workshop,High
+ITI_034,Turner,Machine Shop,Mechanical,Lathe machining,Machine handling,ITI Turner,Full-time,No,High,None,Workshop,High
+ITI_035,Mechanic (Motor Vehicle),Automobile Services,Automobile,Vehicle repairs,Diagnostics,ITI Motor Mechanic,Full-time,No,High,None,Garage,Medium
+ITI_036,Mechanic (Diesel),Heavy Vehicles,Automobile,Diesel engine repairs,Engine systems,ITI Diesel Mechanic,Full-time,No,High,None,Transport depot,High
+ITI_037,Plumber,Building Services,Mechanical,Pipe installations,Plumbing skills,ITI Plumber,Full-time,No,Moderate,None,Buildings,Medium
+ITI_038,Carpenter,Construction Trades,Mechanical,Woodwork and fittings,Carpentry tools,ITI Carpenter,Full-time,No,Moderate,None,Construction site,Medium
+ITI_039,Refrigeration/AC Technician,HVAC Services,Mechanical,Cooling system maintenance,Refrigeration systems,ITI RAC,Full-time,No,High,None,Buildings/Plants,High
+ITI_040,Draughtsman (Mechanical),Technical Design,Mechanical,Prepare mechanical drawings,CAD drafting,ITI Draughtsman Mechanical,Full-time,No,High,None,Office,Medium
+ITI_041,Draughtsman (Civil),Technical Design,Civil,Prepare building drawings,CAD drafting,ITI Draughtsman Civil,Full-time,No,High,None,Office,Medium
+ITI_042,Wireman,Electrical Assembly,Electrical,Panel and wiring works,Wiring accuracy,ITI Wireman,Full-time,No,High,None,Industrial unit,High
+ITI_043,Mason (Bricklayer),Construction,Civil,Masonry work,Brickwork skills,ITI Mason,Full-time,No,Moderate,None,Construction site,High
+ITI_044,Painter (Industrial),Surface Engineering,Mechanical,Industrial painting,Coating skills,ITI Painter,Full-time,No,Moderate,None,Factory,Medium
+ITI_045,Tool & Die Maker,Precision Manufacturing,Mechanical,Mould and die making,Precision machining,ITI Tool & Die Maker,Full-time,No,High,None,Tool room,High
+ITI_046,Instrumentation Mechanic,Process Control,Instrumentation,Maintain instruments,Calibration basics,ITI Instrument Mechanic,Full-time,No,High,None,Process plant,High
+ITI_047,Electroplater,Surface Treatment,Mechanical,Metal plating,Chemical handling,ITI Electroplater,Full-time,No,Moderate,None,Plating unit,Medium
+ITI_048,Moulder,Foundry Operations,Mechanical,Mould preparation,Casting methods,ITI Moulder,Full-time,No,Moderate,None,Foundry,High
+ITI_049,Sheet Metal Worker,Fabrication,Mechanical,Duct and panel fabrication,Sheet forming,ITI Sheet Metal Worker,Full-time,No,High,None,Workshop,High
+ITI_050,Motor Mechanic (2-Wheeler),Automobile Repair,Automobile,Bike servicing,Engine tuning,ITI Two-Wheeler Mechanic,Full-time,No,High,None,Service center,Medium
+ITI_051,Tractor Mechanic,Agricultural Machinery,Automobile,Farm equipment repair,Hydraulics basics,ITI Tractor Mechanic,Full-time,No,High,None,Workshop/Farm,Medium
+ITI_052,Electronics Mechanic,Electronics Services,Electronics,Circuit repairs,Component testing,ITI Electronics Mechanic,Full-time,No,High,None,Service center,Medium
+ITI_053,MMV (Mechanic Motor Vehicle),Advanced Auto Repair,Automobile,Complex vehicle diagnostics,Advanced diagnostics,ITI MMV,Full-time,No,High,None,Garage,High
+ITI_054,Fitter (Construction),Structural Works,Mechanical,Steel structure fitting,Structural assembly,ITI Fitter,Full-time,No,High,None,Construction site,High
+ITI_055,Pipe Fitter,Industrial Piping,Mechanical,Pipeline installation,Piping layout,ITI Pipe Fitter,Full-time,No,High,None,Plant/Refinery,High
+ITI_056,Boiler Attendant,Power & Utilities,Mechanical,Boiler operations,Steam safety,ITI Boiler Attendant,Full-time,No,High,Boiler Certificate,Power plant,High
+ITI_057,Lift Operator/Maintainer,Building Services,Electrical,Elevator operation and upkeep,Lift systems,ITI Electrician/Fitter,Full-time,No,High,None,High-rise buildings,Medium
+ITI_058,Textile Mill Worker,Textile Manufacturing,Textile,Loom and weaving operations,Textile handling,ITI Textile Trade,Full-time,No,Moderate,None,Mill,Medium
+ITI_059,Leather Technician,Leather Industry,General,Footwear production,Leather processing,ITI Leather Trade,Full-time,No,Moderate,None,Factory,Medium
+ITI_060,Domestic Wireman,Residential Electrical,Electrical,Home wiring services,Electrical safety,ITI Wireman,Self-employed,No,High,None,Homes,Medium
+ITI_061,Hand Compositor,Printing Services,General,Manual print composition,Print layout skills,ITI Printing Trade,Full-time,No,Low,None,Printing press,Low
+ITI_062,Upholsterer,Furniture Services,General,Furniture padding and covering,Material handling,ITI Upholstery,Full-time,No,Moderate,None,Workshop,Medium
+ITI_063,Pattern Maker,Foundry Preparation,Mechanical,Mould pattern creation,Pattern design,ITI Pattern Maker,Full-time,No,High,None,Foundry unit,High

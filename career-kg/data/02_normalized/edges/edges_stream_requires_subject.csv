@@ -1,0 +1,348 @@
+from_stream_id,to_subject_name,req_id,requirement_level,min_level,notes,source_file
+MPC,Mathematics,SR1,mandatory,10,Engineering foundation,Subjects_10_CLEAN.csv
+MPC,Physics,SR2,mandatory,10,Core science,Subjects_10_CLEAN.csv
+MPC,Chemistry,SR3,preferred,10,Science base,Subjects_10_CLEAN.csv
+BIPC,Biology,SR4,mandatory,10,Medical foundation,Subjects_10_CLEAN.csv
+BIPC,Physics,SR5,mandatory,10,Medical diagnostics base,Subjects_10_CLEAN.csv
+BIPC,Chemistry,SR6,mandatory,10,Required for medicine,Subjects_10_CLEAN.csv
+PCMB,Mathematics,SR7,mandatory,10,Engineering eligibility,Subjects_10_CLEAN.csv
+PCMB,Biology,SR8,mandatory,10,Medical eligibility,Subjects_10_CLEAN.csv
+PCMB,Physics,SR9,mandatory,10,Core science,Subjects_10_CLEAN.csv
+PCMB,Chemistry,SR10,preferred,10,Science base,Subjects_10_CLEAN.csv
+PCMC,Mathematics,SR11,mandatory,10,Software eligibility,Subjects_10_CLEAN.csv
+PCMC,Computer Science,SR12,mandatory,10,IT pathway,Subjects_10_CLEAN.csv
+PCMC,Physics,SR13,preferred,10,Engineering support,Subjects_10_CLEAN.csv
+PCME,Mathematics,SR14,mandatory,10,Engineering eligibility,Subjects_10_CLEAN.csv
+PCME,Physics,SR15,mandatory,10,Core science,Subjects_10_CLEAN.csv
+PCME,Electronics,SR16,preferred,10,Domain relevance,Subjects_10_CLEAN.csv
+BIO_MATH_TN,Biology,SR17,mandatory,10,Medical pathway,Subjects_10_CLEAN.csv
+BIO_MATH_TN,Mathematics,SR18,mandatory,10,TN board rule,Subjects_10_CLEAN.csv
+BIO_MATH_TN,Chemistry,SR19,preferred,10,Medical base,Subjects_10_CLEAN.csv
+CS_GROUP_TN,Computer Science,SR20,mandatory,10,IT pathway,Subjects_10_CLEAN.csv
+CS_GROUP_TN,Mathematics,SR21,mandatory,10,Engineering logic,Subjects_10_CLEAN.csv
+CEC,Commerce,SR22,mandatory,10,Business foundation,Subjects_10_CLEAN.csv
+CEC,Economics,SR23,mandatory,10,Policy & law relevance,Subjects_10_CLEAN.csv
+MEC,Mathematics,SR24,mandatory,10,Finance eligibility,Subjects_10_CLEAN.csv
+MEC,Economics,SR25,mandatory,10,Core subject,Subjects_10_CLEAN.csv
+MEA,Mathematics,SR26,mandatory,10,Quant base,Subjects_10_CLEAN.csv
+MEA,Accountancy,SR27,mandatory,10,Commerce foundation,Subjects_10_CLEAN.csv
+HEC,History,SR28,mandatory,10,Arts stream,Subjects_10_CLEAN.csv
+HEC,Civics,SR29,mandatory,10,Governance base,Subjects_10_CLEAN.csv
+CED,Civics,SR30,mandatory,10,Policy foundation,Subjects_10_CLEAN.csv
+CED,History,SR31,mandatory,10,Governance context,Subjects_10_CLEAN.csv
+COM_TN,Commerce,SR32,mandatory,10,Commerce base,Subjects_10_CLEAN.csv
+COM_TN,Accountancy,SR33,mandatory,10,CA/B.Com readiness,Subjects_10_CLEAN.csv
+COM_CS,Accountancy,SR34,mandatory,10,Commerce eligibility,Subjects_10_CLEAN.csv
+COM_CS,Computer Science,SR35,preferred,10,IT-commerce link,Subjects_10_CLEAN.csv
+COM_STATS,Statistics,SR36,mandatory,10,Analytics focus,Subjects_10_CLEAN.csv
+COM_STATS,Mathematics,SR37,mandatory,10,Quant skills,Subjects_10_CLEAN.csv
+ARTS_TN,Any,SR38,mandatory,10,Open arts stream,Subjects_10_CLEAN.csv
+LANG_HUM,Any,SR39,mandatory,10,Language-based stream,Subjects_10_CLEAN.csv
+CAHC,Computer Science,SR40,preferred,10,Hybrid tech,Subjects_10_CLEAN.csv
+CAHC,Accountancy,SR41,preferred,10,Hybrid commerce,Subjects_10_CLEAN.csv
+VOC_ITES,Any,SR42,mandatory,10,Vocational open entry,Subjects_10_CLEAN.csv
+VOC_OFFICE,Any,SR43,mandatory,10,Vocational open entry,Subjects_10_CLEAN.csv
+VOC_MACH,Any,SR44,mandatory,10,Vocational open entry,Subjects_10_CLEAN.csv
+VOC_ELEC,Any,SR45,mandatory,10,Vocational open entry,Subjects_10_CLEAN.csv
+VOC_HOME,Any,SR46,mandatory,10,Vocational open entry,Subjects_10_CLEAN.csv
+DESIGN,Any,SR47,mandatory,10,Aptitude-based entry,Subjects_10_CLEAN.csv
+DIP_MECH,Any,SR48,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_CIVIL,Any,SR49,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_EE,Any,SR50,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_CS,Any,SR51,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_ECE,Any,SR52,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_AUTO,Any,SR53,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_HM,Any,SR54,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_FASHION,Any,SR55,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_PARAMED,Any,SR56,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_ANIM,Any,SR57,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_DM,Any,SR58,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_GRAPHIC,Any,SR59,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_PHOTO,Any,SR60,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DIP_WEB,Any,SR61,mandatory,10,Diploma entry,Subjects_10_CLEAN.csv
+DLED,Any,SR62,mandatory,10,Teacher training,Subjects_10_CLEAN.csv
+ITI_FITTER,Any,SR63,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_ELEC,Any,SR64,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_WELDER,Any,SR65,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_PLUMB,Any,SR66,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_DIESEL,Any,SR67,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_MOTOR,Any,SR68,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_TURNER,Any,SR69,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_CARP,Any,SR70,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_RAC,Any,SR71,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_DRA_CIV,Any,SR72,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+ITI_DRA_MECH,Any,SR73,mandatory,10,ITI entry,Subjects_10_CLEAN.csv
+MERCHANT,Mathematics,SR74,mandatory,10,Navigation basics,Subjects_10_CLEAN.csv
+NDA,Mathematics,SR75,mandatory,10,Defence eligibility,Subjects_10_CLEAN.csv
+NDA,Physics,SR76,preferred,10,Technical training,Subjects_10_CLEAN.csv
+NSQF_RETAIL,Any,SR77,mandatory,10,Skill-based entry,Subjects_10_CLEAN.csv
+NSQF_BANK,Any,SR78,mandatory,10,Skill-based entry,Subjects_10_CLEAN.csv
+NSQF_AGRI,Any,SR79,mandatory,10,Skill-based entry,Subjects_10_CLEAN.csv
+NSQF_HEALTH,Any,SR80,mandatory,10,Skill-based entry,Subjects_10_CLEAN.csv
+PMKVY_TAILOR,Any,SR81,mandatory,10,Skill training,Subjects_10_CLEAN.csv
+PMKVY_BEAUTY,Any,SR82,mandatory,10,Skill training,Subjects_10_CLEAN.csv
+PMKVY_DRIVE,Any,SR83,mandatory,10,Skill training,Subjects_10_CLEAN.csv
+BTECH_CSE,Mathematics,SR201,mandatory,12,Engineering eligibility,Subjects_12_CLEAN.csv
+BTECH_CSE,Physics,SR202,mandatory,12,Core engineering,Subjects_12_CLEAN.csv
+BTECH_MECH,Mathematics,SR203,mandatory,12,Engineering eligibility,Subjects_12_CLEAN.csv
+BTECH_MECH,Physics,SR204,mandatory,12,Mechanics base,Subjects_12_CLEAN.csv
+BTECH_CIVIL,Mathematics,SR205,mandatory,12,Structural math,Subjects_12_CLEAN.csv
+BTECH_CIVIL,Physics,SR206,mandatory,12,Engineering base,Subjects_12_CLEAN.csv
+BTECH_EEE,Mathematics,SR207,mandatory,12,Electrical math,Subjects_12_CLEAN.csv
+BTECH_EEE,Physics,SR208,mandatory,12,Electromagnetics,Subjects_12_CLEAN.csv
+BTECH_ECE,Mathematics,SR209,mandatory,12,Circuit math,Subjects_12_CLEAN.csv
+BTECH_ECE,Physics,SR210,mandatory,12,Electronics base,Subjects_12_CLEAN.csv
+BTECH_IT,Mathematics,SR211,mandatory,12,IT eligibility,Subjects_12_CLEAN.csv
+BTECH_IT,Physics,SR212,mandatory,12,Engineering base,Subjects_12_CLEAN.csv
+MBBS,Biology,SR213,mandatory,12,Medical eligibility,Subjects_12_CLEAN.csv
+MBBS,Chemistry,SR214,mandatory,12,Medical eligibility,Subjects_12_CLEAN.csv
+MBBS,Physics,SR215,mandatory,12,Medical eligibility,Subjects_12_CLEAN.csv
+BDS,Biology,SR216,mandatory,12,Dental eligibility,Subjects_12_CLEAN.csv
+BDS,Chemistry,SR217,mandatory,12,Medical base,Subjects_12_CLEAN.csv
+BAMS,Biology,SR218,mandatory,12,Ayurveda base,Subjects_12_CLEAN.csv
+BHMS,Biology,SR219,mandatory,12,Homeopathy base,Subjects_12_CLEAN.csv
+BSC_NURSING,Biology,SR220,mandatory,12,Nursing eligibility,Subjects_12_CLEAN.csv
+BPHARM,Chemistry,SR221,mandatory,12,Pharma base,Subjects_12_CLEAN.csv
+BPT,Biology,SR222,mandatory,12,Physiotherapy base,Subjects_12_CLEAN.csv
+BVSC,Biology,SR223,mandatory,12,Veterinary base,Subjects_12_CLEAN.csv
+BSC_BIOTECH,Biology,SR224,mandatory,12,Life sciences,Subjects_12_CLEAN.csv
+BSC_MICRO,Biology,SR225,mandatory,12,Microbiology base,Subjects_12_CLEAN.csv
+BSC_FORENSIC,Chemistry,SR226,mandatory,12,Forensic analysis,Subjects_12_CLEAN.csv
+BSC_PHY,Physics,SR227,mandatory,12,Core physics,Subjects_12_CLEAN.csv
+BSC_CHEM,Chemistry,SR228,mandatory,12,Chemical science,Subjects_12_CLEAN.csv
+BSC_MATH,Mathematics,SR229,mandatory,12,Math specialization,Subjects_12_CLEAN.csv
+BSTAT,Mathematics,SR230,mandatory,12,Statistics base,Subjects_12_CLEAN.csv
+BARCH,Mathematics,SR231,mandatory,12,Architecture eligibility,Subjects_12_CLEAN.csv
+BARCH,Physics,SR232,mandatory,12,Design physics,Subjects_12_CLEAN.csv
+BCA,Mathematics,SR233,preferred,12,Programming logic,Subjects_12_CLEAN.csv
+BCA,Computer Science,SR234,preferred,12,Software base,Subjects_12_CLEAN.csv
+BCOM_H,Accountancy,SR235,mandatory,12,Commerce base,Subjects_12_CLEAN.csv
+BCOM_AF,Accountancy,SR236,mandatory,12,Finance base,Subjects_12_CLEAN.csv
+BCOM_BI,Accountancy,SR237,mandatory,12,Banking base,Subjects_12_CLEAN.csv
+BBA,Any,SR238,mandatory,12,Open to all streams,Subjects_12_CLEAN.csv
+BMS,Any,SR239,mandatory,12,Open to all streams,Subjects_12_CLEAN.csv
+BCOM_LLB,Any,SR240,mandatory,12,Integrated law,Subjects_12_CLEAN.csv
+BA_LLB,Any,SR241,mandatory,12,Integrated law,Subjects_12_CLEAN.csv
+BBA_LLB,Any,SR242,mandatory,12,Integrated law,Subjects_12_CLEAN.csv
+BA_ECO,Economics,SR243,mandatory,12,Economics base,Subjects_12_CLEAN.csv
+BA_PSY,Any,SR244,mandatory,12,Arts stream,Subjects_12_CLEAN.csv
+BA_ENG,Any,SR245,mandatory,12,Arts stream,Subjects_12_CLEAN.csv
+BA_HIS,Any,SR246,mandatory,12,Arts stream,Subjects_12_CLEAN.csv
+BA_POL,Any,SR247,mandatory,12,Arts stream,Subjects_12_CLEAN.csv
+BA_SOC,Any,SR248,mandatory,12,Arts stream,Subjects_12_CLEAN.csv
+BJMC,Any,SR249,mandatory,12,Media studies,Subjects_12_CLEAN.csv
+BFA,Any,SR250,mandatory,12,Creative arts,Subjects_12_CLEAN.csv
+BDES,Any,SR251,mandatory,12,Design aptitude,Subjects_12_CLEAN.csv
+BHM,Any,SR252,mandatory,12,Hospitality,Subjects_12_CLEAN.csv
+BTTM,Any,SR253,mandatory,12,Tourism,Subjects_12_CLEAN.csv
+BLIB,Any,SR254,mandatory,12,Library studies,Subjects_12_CLEAN.csv
+BSW,Any,SR255,mandatory,12,Social work,Subjects_12_CLEAN.csv
+INT_MBA,Any,SR256,mandatory,12,Direct MBA entry,Subjects_12_CLEAN.csv
+CA,Accountancy,SR257,mandatory,12,CA eligibility,Subjects_12_CLEAN.csv
+CS,Any,SR258,mandatory,12,Company law,Subjects_12_CLEAN.csv
+CFA,Mathematics,SR259,mandatory,12,Finance analytics,Subjects_12_CLEAN.csv
+BHMCT,Any,SR260,mandatory,12,Hotel & catering,Subjects_12_CLEAN.csv
+BSC_AGRI,Biology,SR261,mandatory,12,Agriculture base,Subjects_12_CLEAN.csv
+BSC_AVI,Mathematics,SR262,mandatory,12,Aviation eligibility,Subjects_12_CLEAN.csv
+DIP_AVI,Any,SR263,mandatory,12,Aviation training,Subjects_12_CLEAN.csv
+BSC_NAUT,Mathematics,SR264,mandatory,12,Navigation eligibility,Subjects_12_CLEAN.csv
+DIP_MECH,Any,SR301,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_CIVIL,Any,SR302,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_ELECT,Any,SR303,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_COMP,Any,SR304,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_ELEC,Any,SR305,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_ECE,Any,SR306,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_AUTO,Any,SR307,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_IT,Any,SR308,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_CHEM,Any,SR309,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_AERO,Any,SR310,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_ARCH,Any,SR311,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_INTERIOR,Any,SR312,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_FASHION,Any,SR313,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_HM,Any,SR314,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_EVENT,Any,SR315,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_NURSING,Any,SR316,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_MLT,Any,SR317,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_RAD,Any,SR318,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_PHARM,Any,SR319,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_ANIM,Any,SR320,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_GRAPHIC,Any,SR321,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_PHOTO,Any,SR322,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_WEB,Any,SR323,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_DM,Any,SR324,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DLED,Any,SR325,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_AGRI,Any,SR326,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_FOOD,Any,SR327,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_TEXTILE,Any,SR328,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_PRINT,Any,SR329,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+DIP_LEATHER,Any,SR330,mandatory,10,Diploma open entry after 10th,Subjects_diploma_CLEAN.csv
+MBA_GEN,Any,SR601,mandatory,UG,Open to all UG backgrounds,Subjects_pg_CLEAN.csv
+MBA_FIN,Any,SR602,mandatory,UG,Finance specialization at PG,Subjects_pg_CLEAN.csv
+MBA_MKT,Any,SR603,mandatory,UG,Marketing specialization,Subjects_pg_CLEAN.csv
+MBA_HR,Any,SR604,mandatory,UG,Human resource management,Subjects_pg_CLEAN.csv
+MBA_OPS,Any,SR605,mandatory,UG,Operations & supply chain,Subjects_pg_CLEAN.csv
+MTECH_CSE,Engineering,SR606,mandatory,UG,Computer science engineering,Subjects_pg_CLEAN.csv
+MTECH_MECH,Engineering,SR607,mandatory,UG,Mechanical engineering,Subjects_pg_CLEAN.csv
+MTECH_CIVIL,Engineering,SR608,mandatory,UG,Civil engineering,Subjects_pg_CLEAN.csv
+MTECH_EEE,Engineering,SR609,mandatory,UG,Electrical engineering,Subjects_pg_CLEAN.csv
+MTECH_DS,IT,SR610,mandatory,UG,Data science & computing,Subjects_pg_CLEAN.csv
+MCA,IT,SR611,mandatory,UG,Computer applications,Subjects_pg_CLEAN.csv
+MSC_PHY,Science,SR612,mandatory,UG,Physics specialization,Subjects_pg_CLEAN.csv
+MSC_CHEM,Science,SR613,mandatory,UG,Chemistry specialization,Subjects_pg_CLEAN.csv
+MSC_MATH,Science,SR614,mandatory,UG,Mathematics & statistics,Subjects_pg_CLEAN.csv
+MSC_BIOTECH,Science,SR615,mandatory,UG,Biotechnology,Subjects_pg_CLEAN.csv
+MSC_ENV,Science,SR616,mandatory,UG,Environmental science,Subjects_pg_CLEAN.csv
+MD,Medical,SR617,mandatory,UG,Requires MBBS,Subjects_pg_CLEAN.csv
+MS_SURG,Medical,SR618,mandatory,UG,Post-MBBS surgery,Subjects_pg_CLEAN.csv
+MDS,Medical,SR619,mandatory,UG,Post-BDS dentistry,Subjects_pg_CLEAN.csv
+LLM,Law,SR620,mandatory,UG,Requires LLB,Subjects_pg_CLEAN.csv
+MCOM_FIN,Commerce,SR621,mandatory,UG,Finance & accounting,Subjects_pg_CLEAN.csv
+MCOM_ACC,Commerce,SR622,mandatory,UG,Accounting specialization,Subjects_pg_CLEAN.csv
+MA_ECO,Arts,SR623,mandatory,UG,Economics background,Subjects_pg_CLEAN.csv
+MA_ENG,Arts,SR624,mandatory,UG,English literature,Subjects_pg_CLEAN.csv
+MA_PSY,Arts,SR625,mandatory,UG,Psychology,Subjects_pg_CLEAN.csv
+MA_POL,Arts,SR626,mandatory,UG,Political science,Subjects_pg_CLEAN.csv
+MARCH,Design,SR627,mandatory,UG,Architecture background,Subjects_pg_CLEAN.csv
+MFA,Design,SR628,mandatory,UG,Fine arts,Subjects_pg_CLEAN.csv
+MDES,Design,SR629,mandatory,UG,Design specialization,Subjects_pg_CLEAN.csv
+MHM,Any,SR630,mandatory,UG,Hospitality management,Subjects_pg_CLEAN.csv
+MPHARM,Medical,SR631,mandatory,UG,Pharmacy background,Subjects_pg_CLEAN.csv
+MPT,Medical,SR632,mandatory,UG,Physiotherapy,Subjects_pg_CLEAN.csv
+MSC_NURS,Medical,SR633,mandatory,UG,Nursing background,Subjects_pg_CLEAN.csv
+MED,Any,SR634,mandatory,UG,Teacher education,Subjects_pg_CLEAN.csv
+MSW,Any,SR635,mandatory,UG,Social work,Subjects_pg_CLEAN.csv
+MSTAT,Science,SR636,mandatory,UG,Statistics & mathematics,Subjects_pg_CLEAN.csv
+PGD_DS,Any,SR637,mandatory,UG,PG diploma in data science,Subjects_pg_CLEAN.csv
+PGDM,Any,SR638,mandatory,UG,Management diploma,Subjects_pg_CLEAN.csv
+PGDCA,Any,SR639,mandatory,UG,Computer applications,Subjects_pg_CLEAN.csv
+PHD_CS,M.Tech / M.Sc / MCA (CS/IT),SR701,mandatory,PG,Computer science research,Subjects_phd_CLEAN.csv
+PHD_MECH,M.Tech / ME Mechanical,SR702,mandatory,PG,Mechanical engineering research,Subjects_phd_CLEAN.csv
+PHD_CIVIL,M.Tech / ME Civil,SR703,mandatory,PG,Civil engineering research,Subjects_phd_CLEAN.csv
+PHD_EEE,M.Tech / ME Electrical,SR704,mandatory,PG,Electrical engineering research,Subjects_phd_CLEAN.csv
+PHD_BIOTECH,M.Sc / M.Tech Biotechnology,SR705,mandatory,PG,Biotech research,Subjects_phd_CLEAN.csv
+PHD_PHY,M.Sc Physics,SR706,mandatory,PG,Physics research,Subjects_phd_CLEAN.csv
+PHD_CHEM,M.Sc Chemistry,SR707,mandatory,PG,Chemistry research,Subjects_phd_CLEAN.csv
+PHD_MATH,M.Sc Mathematics / Statistics,SR708,mandatory,PG,Mathematics research,Subjects_phd_CLEAN.csv
+PHD_ENV,M.Sc Environmental Science,SR709,mandatory,PG,Environmental research,Subjects_phd_CLEAN.csv
+PHD_MGMT,MBA / PGDM,SR710,mandatory,PG,Management research,Subjects_phd_CLEAN.csv
+PHD_ECO,MA Economics,SR711,mandatory,PG,Economic research,Subjects_phd_CLEAN.csv
+PHD_PSY,MA / M.Sc Psychology,SR712,mandatory,PG,Psychology research,Subjects_phd_CLEAN.csv
+PHD_ENG_LIT,MA English Literature,SR713,mandatory,PG,Literary research,Subjects_phd_CLEAN.csv
+PHD_HIS,MA History,SR714,mandatory,PG,Historical research,Subjects_phd_CLEAN.csv
+PHD_POL,MA Political Science,SR715,mandatory,PG,Political research,Subjects_phd_CLEAN.csv
+PHD_SOC,MA Sociology,SR716,mandatory,PG,Sociology research,Subjects_phd_CLEAN.csv
+PHD_PHILO,MA Philosophy,SR717,mandatory,PG,Philosophy research,Subjects_phd_CLEAN.csv
+PHD_LAW,LLM,SR718,mandatory,PG,Legal research,Subjects_phd_CLEAN.csv
+PHD_EDU,M.Ed,SR719,mandatory,PG,Education research,Subjects_phd_CLEAN.csv
+PHD_SW,MSW,SR720,mandatory,PG,Social work research,Subjects_phd_CLEAN.csv
+PHD_FINEART,MFA / M.Des,SR721,mandatory,PG,Fine arts research,Subjects_phd_CLEAN.csv
+PHD_DESIGN,M.Des,SR722,mandatory,PG,Design research,Subjects_phd_CLEAN.csv
+PHD_HM,MHM / MBA Hospitality,SR723,mandatory,PG,Hospitality research,Subjects_phd_CLEAN.csv
+PHD_PHARM,M.Pharm,SR724,mandatory,PG,Pharmaceutical research,Subjects_phd_CLEAN.csv
+PHD_NURS,M.Sc Nursing,SR725,mandatory,PG,Nursing research,Subjects_phd_CLEAN.csv
+PHD_AGRI,M.Sc Agriculture,SR726,mandatory,PG,Agricultural research,Subjects_phd_CLEAN.csv
+PHD_VET,M.V.Sc,SR727,mandatory,PG,Veterinary research,Subjects_phd_CLEAN.csv
+PHD_SANS,MA Sanskrit / IKS,SR728,mandatory,PG,Indic knowledge research,Subjects_phd_CLEAN.csv
+PHD_PE,M.P.Ed / M.Sc Sports Science,SR729,mandatory,PG,Sports science research,Subjects_phd_CLEAN.csv
+PHD_HOSP,MHM / MBA Hospitality,SR730,mandatory,PG,Hospitality policy research,Subjects_phd_CLEAN.csv
+PHD_JOUR,MA Journalism / Mass Comm,SR731,mandatory,PG,Media research,Subjects_phd_CLEAN.csv
+PHD_MUSIC,MA Music,SR732,mandatory,PG,Music research,Subjects_phd_CLEAN.csv
+PHD_LANG,MA Punjabi / Hindi,SR733,mandatory,PG,Language research,Subjects_phd_CLEAN.csv
+PHD_DENTAL,MDS,SR734,mandatory,PG,Dental research,Subjects_phd_CLEAN.csv
+PHD_ANAT,MD / MS Medical,SR735,mandatory,PG,Medical anatomy research,Subjects_phd_CLEAN.csv
+PHD_PHYSIO,MD / MS Medical,SR736,mandatory,PG,Physiology research,Subjects_phd_CLEAN.csv
+PHD_BOT,M.Sc Botany,SR737,mandatory,PG,Botanical research,Subjects_phd_CLEAN.csv
+PHD_ZOO,M.Sc Zoology,SR738,mandatory,PG,Zoology research,Subjects_phd_CLEAN.csv
+PHD_NEURO,M.Sc / MD Neuroscience,SR739,mandatory,PG,Neuro research,Subjects_phd_CLEAN.csv
+PHD_BIOINFO,M.Sc / M.Tech Bioinformatics,SR740,mandatory,PG,Bioinformatics research,Subjects_phd_CLEAN.csv
+PHD_IT,M.Tech / MCA / M.Sc IT,SR741,mandatory,PG,Advanced IT research,Subjects_phd_CLEAN.csv
+BSC_ANIM,Any UG,SR501,mandatory,UG,Design aptitude preferred,Subjects_ug_CLEAN.csv
+BDES_INTERIOR,Any UG,SR502,mandatory,UG,Design background preferred,Subjects_ug_CLEAN.csv
+BDES_PRODUCT,Any UG,SR503,mandatory,UG,Product design focus,Subjects_ug_CLEAN.csv
+BDES_COMM,Any UG,SR504,mandatory,UG,Visual communication,Subjects_ug_CLEAN.csv
+BSC_GEO,B.Sc Geology or related UG,SR505,mandatory,UG,Earth science background,Subjects_ug_CLEAN.csv
+BSC_HM,Any UG,SR506,mandatory,UG,Hospitality specialization,Subjects_ug_CLEAN.csv
+BSC_NAUT,B.Sc Nautical / Science UG,SR507,mandatory,UG,Navigation fundamentals,Subjects_ug_CLEAN.csv
+BSC_FISH,B.Sc Fisheries / Life Science UG,SR508,mandatory,UG,Aquaculture background,Subjects_ug_CLEAN.csv
+BSC_HOME,B.Sc Home Science or Life Science UG,SR509,mandatory,UG,Nutrition foundation,Subjects_ug_CLEAN.csv
+BSC_FASHION,Design / Textile UG,SR510,mandatory,UG,Fashion technology,Subjects_ug_CLEAN.csv
+BCOM_TAX,B.Com or Commerce UG,SR511,mandatory,UG,Taxation specialization,Subjects_ug_CLEAN.csv
+BCOM_ECOM,B.Com or Commerce UG,SR512,mandatory,UG,E-commerce,Subjects_ug_CLEAN.csv
+BBA_DIGI,Any UG,SR513,mandatory,UG,Digital business,Subjects_ug_CLEAN.csv
+BBA_IB,Any UG,SR514,mandatory,UG,International trade,Subjects_ug_CLEAN.csv
+BA_JOUR,Any UG,SR515,mandatory,UG,Media studies,Subjects_ug_CLEAN.csv
+BA_PERF,Any UG,SR516,mandatory,UG,Performing arts,Subjects_ug_CLEAN.csv
+BA_GEO,BA Geography or Arts UG,SR517,mandatory,UG,Geography base,Subjects_ug_CLEAN.csv
+BA_PHILO,BA Philosophy or Arts UG,SR518,mandatory,UG,Philosophy,Subjects_ug_CLEAN.csv
+BA_ANTH,BA Anthropology or Arts UG,SR519,mandatory,UG,Anthropology,Subjects_ug_CLEAN.csv
+BFA_APPLIED,Design / Fine Arts UG,SR520,mandatory,UG,Applied arts,Subjects_ug_CLEAN.csv
+BEL_ED,Any UG,SR521,mandatory,UG,Teacher education,Subjects_ug_CLEAN.csv
+BPED,Any UG,SR522,mandatory,UG,Sports training,Subjects_ug_CLEAN.csv
+BFA_SCULP,Design / Fine Arts UG,SR523,mandatory,UG,Sculpture specialization,Subjects_ug_CLEAN.csv
+BSC_DS,B.Sc / BCA / IT UG,SR524,mandatory,UG,Data analytics,Subjects_ug_CLEAN.csv
+BSC_CYBER,B.Sc / BCA / IT UG,SR525,mandatory,UG,Cyber security,Subjects_ug_CLEAN.csv
+BVOC_RE,Any UG,SR526,mandatory,UG,Skill-based renewable energy,Subjects_ug_CLEAN.csv
+BVOC_FOOD,Any UG,SR527,mandatory,UG,Food processing skills,Subjects_ug_CLEAN.csv
+BFA_VISCOM,Design UG,SR528,mandatory,UG,Visual communication,Subjects_ug_CLEAN.csv
+INT_LAW,Any UG,SR529,mandatory,UG,Integrated law,Subjects_ug_CLEAN.csv
+BSC_ACT,B.Sc Mathematics / Statistics UG,SR530,mandatory,UG,Risk analysis,Subjects_ug_CLEAN.csv
+BCOM_MM,B.Com / Commerce UG,SR531,mandatory,UG,Multimedia commerce,Subjects_ug_CLEAN.csv
+BBA_AVI,Any UG,SR532,mandatory,UG,Aviation management,Subjects_ug_CLEAN.csv
+BTECH_CHEM,B.Tech/B.E. Engineering UG,SR533,mandatory,UG,Chemical engineering,Subjects_ug_CLEAN.csv
+BTECH_BIOMED,B.Tech/B.E. Engineering UG,SR534,mandatory,UG,Biomedical engineering,Subjects_ug_CLEAN.csv
+BTECH_ENV,B.Tech/B.E. Engineering UG,SR535,mandatory,UG,Environmental engineering,Subjects_ug_CLEAN.csv
+BTECH_PETRO,B.Tech/B.E. Engineering UG,SR536,mandatory,UG,Petroleum engineering,Subjects_ug_CLEAN.csv
+BTECH_MARINE,B.Tech/B.E. Engineering UG,SR537,mandatory,UG,Marine engineering,Subjects_ug_CLEAN.csv
+BTECH_MINING,B.Tech/B.E. Engineering UG,SR538,mandatory,UG,Mining engineering,Subjects_ug_CLEAN.csv
+BTECH_TEXTILE,B.Tech/B.E. Engineering UG,SR539,mandatory,UG,Textile engineering,Subjects_ug_CLEAN.csv
+BTECH_FOOD,B.Tech/B.E. Engineering UG,SR540,mandatory,UG,Food technology,Subjects_ug_CLEAN.csv
+BTECH_NANO,B.Tech/B.E. Engineering UG,SR541,mandatory,UG,Nanotechnology,Subjects_ug_CLEAN.csv
+BTECH_ROBOT,B.Tech/B.E. Engineering UG,SR542,mandatory,UG,Robotics,Subjects_ug_CLEAN.csv
+BTECH_CYBER,B.Tech/B.E. Engineering UG,SR543,mandatory,UG,Cybersecurity,Subjects_ug_CLEAN.csv
+BTECH_CLOUD,B.Tech/B.E. Engineering UG,SR544,mandatory,UG,Cloud computing,Subjects_ug_CLEAN.csv
+BTECH_BLOCK,B.Tech/B.E. Engineering UG,SR545,mandatory,UG,Blockchain technology,Subjects_ug_CLEAN.csv
+BTECH_IOT,B.Tech/B.E. Engineering UG,SR546,mandatory,UG,IoT systems,Subjects_ug_CLEAN.csv
+BTECH_QUANT,B.Tech/B.E. Engineering UG,SR547,mandatory,UG,Quantum computing,Subjects_ug_CLEAN.csv
+BTECH_BIOINFO,B.Tech/B.E. Engineering UG,SR548,mandatory,UG,Bioinformatics,Subjects_ug_CLEAN.csv
+BTECH_MECHTR,B.Tech/B.E. Engineering UG,SR549,mandatory,UG,Mechatronics,Subjects_ug_CLEAN.csv
+BTECH_RE,B.Tech/B.E. Engineering UG,SR550,mandatory,UG,Renewable energy,Subjects_ug_CLEAN.csv
+BSC_AI,B.Sc / BCA / IT UG,SR551,mandatory,UG,Artificial intelligence,Subjects_ug_CLEAN.csv
+BSC_GAME,Design / IT UG,SR552,mandatory,UG,Game design,Subjects_ug_CLEAN.csv
+BBA_FINTECH,Any UG,SR553,mandatory,UG,FinTech business,Subjects_ug_CLEAN.csv
+BSC_ENV,B.Sc Environmental / Science UG,SR554,mandatory,UG,Environmental science,Subjects_ug_CLEAN.csv
+VOC_ITES,Any,SR401,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_OFFICE,Any,SR402,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_MACH,Any,SR403,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_ELEC_TECH,Any,SR404,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_HOME_SCI,Any,SR405,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_HOME_MGMT,Any,SR406,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_CHILD,Any,SR407,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_APPAREL,Any,SR408,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+VOC_AGRI,Any,SR409,mandatory,10,Vocational entry after 10th,Subjects_vocationals_CLEAN.csv
+NSQF_RETAIL,Any,SR410,mandatory,10,NSQF skill-based entry,Subjects_vocationals_CLEAN.csv
+NSQF_BANK,Any,SR411,mandatory,10,NSQF skill-based entry,Subjects_vocationals_CLEAN.csv
+NSQF_TOUR,Any,SR412,mandatory,10,NSQF skill-based entry,Subjects_vocationals_CLEAN.csv
+NSQF_HEALTH,Any,SR413,mandatory,10,NSQF skill-based entry,Subjects_vocationals_CLEAN.csv
+ITI_FITTER,Any,SR414,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_ELEC,Any,SR415,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_WELDER,Any,SR416,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_PLUMB,Any,SR417,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_DIESEL,Any,SR418,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_MOTOR,Any,SR419,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_TURNER,Any,SR420,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_CARP,Any,SR421,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_RAC,Any,SR422,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_DRA_CIV,Any,SR423,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_DRA_MECH,Any,SR424,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_WIRE,Any,SR425,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_SHEET,Any,SR426,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_MOULDER,Any,SR427,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_FOUNDRY,Any,SR428,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_MASON,Any,SR429,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_PAINTER,Any,SR430,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_TRACTOR,Any,SR431,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_2WHEEL,Any,SR432,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_TOOL,Any,SR433,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_INSTRU,Any,SR434,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_ELECTRO,Any,SR435,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv
+ITI_ELECTRO_ART,Any,SR436,mandatory,10,ITI trade entry,Subjects_vocationals_CLEAN.csv

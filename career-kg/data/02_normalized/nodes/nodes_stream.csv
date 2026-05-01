@@ -1,0 +1,283 @@
+stream_id,stream_name,stage_id,stream_category,stream_group,core_subjects,typical_outcomes,progression_type,is_terminal,stage_id_canonical,source_file
+MPC,MPC (Maths-Physics-Chemistry),S10,academic,Science,Maths; Physics; Chemistry,Engineering; IT,higher_education,no,S10,Streams_10_CLEAN.csv
+BIPC,BiPC (Biology-Physics-Chemistry),S10,academic,Science,Biology; Physics; Chemistry,Medicine; Biotech,higher_education,no,S10,Streams_10_CLEAN.csv
+PCMB,PCMB,S10,academic,Science,Physics; Chemistry; Maths; Biology,Engineering; Medical,higher_education,no,S10,Streams_10_CLEAN.csv
+PCMC,PCMC,S10,academic,Science,Physics; Chemistry; Maths; Computer Science,Software; IT,higher_education,no,S10,Streams_10_CLEAN.csv
+PCME,PCME,S10,academic,Science,Physics; Chemistry; Maths; Electronics,Electronics Engineering,higher_education,no,S10,Streams_10_CLEAN.csv
+BIO_MATH_TN,Biology-Maths Group (TN),S10,academic,Science,Biology; Maths; Physics; Chemistry,Medicine; Biotech,higher_education,no,S10,Streams_10_CLEAN.csv
+CS_GROUP_TN,Computer Science Group (TN),S10,academic,Science,Computer Science; Maths; Physics; Chemistry,IT; Engineering,higher_education,no,S10,Streams_10_CLEAN.csv
+CEC,CEC,S10,academic,Commerce,Civics; Economics; Commerce,Business; Law,higher_education,no,S10,Streams_10_CLEAN.csv
+MEC,MEC,S10,academic,Commerce,Maths; Economics; Commerce,Finance; Economics,higher_education,no,S10,Streams_10_CLEAN.csv
+MEA,MEA,S10,academic,Commerce,Maths; Economics; Accountancy,Banking; Statistics,higher_education,no,S10,Streams_10_CLEAN.csv
+HEC,HEC,S10,academic,Arts,History; Economics; Civics,Civil Services,higher_education,no,S10,Streams_10_CLEAN.csv
+CED,CED,S10,academic,Arts,Civics; Economics; History,Governance; Policy,higher_education,no,S10,Streams_10_CLEAN.csv
+COM_TN,Commerce Group (TN),S10,academic,Commerce,Commerce; Accountancy; Economics; Business Maths,CA; B.Com,higher_education,no,S10,Streams_10_CLEAN.csv
+COM_CS,Commerce with Computer Science,S10,academic,Commerce,Accountancy; Economics; Business Studies; Computer Science,IT-Commerce,higher_education,no,S10,Streams_10_CLEAN.csv
+COM_STATS,Commerce with Statistics,S10,academic,Commerce,Accountancy; Business Studies; Statistics; Economics,Analytics,higher_education,no,S10,Streams_10_CLEAN.csv
+ARTS_TN,Arts/Humanities Group (TN),S10,academic,Arts,History; Economics; Political Science; Sociology,Law; Teaching,higher_education,no,S10,Streams_10_CLEAN.csv
+LANG_HUM,Languages + Humanities,S10,academic,Arts,Languages; History; Economics; Political Science,Civil Services,higher_education,no,S10,Streams_10_CLEAN.csv
+CAHC,CAHC,S10,academic,Arts,Computer Science; Accountancy; History; Civics,Hybrid Careers,higher_education,no,S10,Streams_10_CLEAN.csv
+VOC_ITES,Vocational ITES (TN-108),S10,vocational,Skill,IT Skills,Software Support; BPO,job,yes,S10,Streams_10_CLEAN.csv
+VOC_OFFICE,Vocational Office Secretary (TN-134),S10,vocational,Skill,Typing; Shorthand,Admin Jobs,job,yes,S10,Streams_10_CLEAN.csv
+VOC_MACH,Vocational General Machinist (TN-124),S10,vocational,Technical,Machine Tools,Manufacturing Jobs,job,yes,S10,Streams_10_CLEAN.csv
+VOC_ELEC,Vocational Electronics (TN-126),S10,vocational,Technical,Circuits; Repairs,Technician Roles,job,yes,S10,Streams_10_CLEAN.csv
+VOC_HOME,Vocational Home Science,S10,vocational,Skill,Nutrition; Child Care,Domestic Skills,job,yes,S10,Streams_10_CLEAN.csv
+DESIGN,Design / Fine Arts,S10,academic,Arts,Art; Graphics; Languages,Design; Animation,higher_education,no,S10,Streams_10_CLEAN.csv
+DIP_MECH,Diploma Mechanical Engineering,S10,vocational,Technical,Machines; Manufacturing,Factory Jobs; B.Tech Lateral,both,no,S10,Streams_10_CLEAN.csv
+DIP_CIVIL,Diploma Civil Engineering,S10,vocational,Technical,Construction; Surveying,Infrastructure Roles,both,no,S10,Streams_10_CLEAN.csv
+DIP_EE,Diploma Electrical Engineering,S10,vocational,Technical,Power Systems,Electrical Roles,both,no,S10,Streams_10_CLEAN.csv
+DIP_CS,Diploma Computer Science,S10,vocational,Technical,Programming; Networks,IT Jobs,both,no,S10,Streams_10_CLEAN.csv
+DIP_ECE,Diploma Electronics & Communication,S10,vocational,Technical,Circuits; Telecom,Hardware Tech,both,no,S10,Streams_10_CLEAN.csv
+DIP_AUTO,Diploma Automobile Engineering,S10,vocational,Technical,Vehicles; Repairs,Auto Service,both,no,S10,Streams_10_CLEAN.csv
+DIP_HM,Diploma Hotel Management,S10,vocational,Skill,Hospitality,Tourism Jobs,job,yes,S10,Streams_10_CLEAN.csv
+DIP_FASHION,Diploma Fashion Designing,S10,vocational,Skill,Garments; Styling,Apparel Industry,job,yes,S10,Streams_10_CLEAN.csv
+DIP_PARAMED,Diploma Nursing/Paramedical,S10,vocational,Medical,Medical Assistance,Healthcare,job,yes,S10,Streams_10_CLEAN.csv
+DIP_ANIM,Diploma Animation & VFX,S10,vocational,Skill,Graphics; 3D Modeling,Media,job,yes,S10,Streams_10_CLEAN.csv
+DIP_DM,Diploma Digital Marketing,S10,vocational,Skill,SEO; Social Media,Online Business,job,yes,S10,Streams_10_CLEAN.csv
+DIP_GRAPHIC,Diploma Graphic Designing,S10,vocational,Skill,Photoshop; Layouts,Advertising,job,yes,S10,Streams_10_CLEAN.csv
+DIP_PHOTO,Diploma Photography,S10,vocational,Skill,Camera; Editing,Freelance,job,yes,S10,Streams_10_CLEAN.csv
+DIP_WEB,Diploma Web Development,S10,vocational,Skill,Web Coding,Web Designer,job,yes,S10,Streams_10_CLEAN.csv
+DLED,Diploma Elementary Education (D.El.Ed),S10,vocational,Education,Teaching Basics,Primary Teacher,job,yes,S10,Streams_10_CLEAN.csv
+ITI_FITTER,ITI Fitter,S10,vocational,Technical,Assembly; Tools,Industrial Jobs,job,yes,S10,Streams_10_CLEAN.csv
+ITI_ELEC,ITI Electrician,S10,vocational,Technical,Wiring; Repairs,Electrical Work,job,yes,S10,Streams_10_CLEAN.csv
+ITI_WELDER,ITI Welder,S10,vocational,Technical,Welding,Fabrication,job,yes,S10,Streams_10_CLEAN.csv
+ITI_PLUMB,ITI Plumber,S10,vocational,Technical,Plumbing,Maintenance,job,yes,S10,Streams_10_CLEAN.csv
+ITI_DIESEL,ITI Mechanic Diesel,S10,vocational,Technical,Engine Repair,Transport,job,yes,S10,Streams_10_CLEAN.csv
+ITI_MOTOR,ITI Mechanic Motor Vehicle,S10,vocational,Technical,Auto Service,Garages,job,yes,S10,Streams_10_CLEAN.csv
+ITI_TURNER,ITI Turner,S10,vocational,Technical,Lathe Machining,Workshops,job,yes,S10,Streams_10_CLEAN.csv
+ITI_CARP,ITI Carpenter,S10,vocational,Technical,Woodwork,Construction,job,yes,S10,Streams_10_CLEAN.csv
+ITI_RAC,ITI Refrigeration & AC Technician,S10,vocational,Technical,Cooling Systems,Service Industry,job,yes,S10,Streams_10_CLEAN.csv
+ITI_DRA_CIV,ITI Draughtsman Civil,S10,vocational,Technical,Blueprints; Surveying,Architecture Support,job,yes,S10,Streams_10_CLEAN.csv
+ITI_DRA_MECH,ITI Draughtsman Mechanical,S10,vocational,Technical,CAD Designs,Engineering Support,job,yes,S10,Streams_10_CLEAN.csv
+MERCHANT,Merchant Navy GP Rating,S10,vocational,Defence,Ship Operations,Seafaring,job,yes,S10,Streams_10_CLEAN.csv
+NDA,NDA,S10,competitive,Defence,Defence Training,Armed Forces,job,yes,S10,Streams_10_CLEAN.csv
+NSQF_RETAIL,NSQF Retail,S10,vocational,Skill,Sales Skills,Retail Jobs,job,yes,S10,Streams_10_CLEAN.csv
+NSQF_BANK,NSQF Banking & Financial Services,S10,vocational,Finance,Accounts; Loans,Finance Assistant,job,yes,S10,Streams_10_CLEAN.csv
+NSQF_AGRI,NSQF Agriculture,S10,vocational,Agriculture,Farming Tech,Rural Jobs,job,yes,S10,Streams_10_CLEAN.csv
+NSQF_HEALTH,NSQF Health Care,S10,vocational,Medical,Basic Nursing,Hospitals,job,yes,S10,Streams_10_CLEAN.csv
+PMKVY_TAILOR,PMKVY/MSME Tailoring,S10,vocational,Skill,Stitching,Garment Making,job,yes,S10,Streams_10_CLEAN.csv
+PMKVY_BEAUTY,PMKVY/MSME Beauty & Wellness,S10,vocational,Skill,Salon Skills,Cosmetology,job,yes,S10,Streams_10_CLEAN.csv
+PMKVY_DRIVE,PMKVY/MSME Driving,S10,vocational,Skill,Vehicle Driving,Logistics,job,yes,S10,Streams_10_CLEAN.csv
+BTECH_CSE,B.Tech/BE Computer Science,S12,professional,Engineering,"Programming, AI, Systems","Software Engineering, AI/ML",both,no,S12,Streams_12_CLEAN.csv
+BTECH_MECH,B.Tech/BE Mechanical Engineering,S12,professional,Engineering,"Machines, Manufacturing","Manufacturing, Auto Industry",both,no,S12,Streams_12_CLEAN.csv
+BTECH_CIVIL,B.Tech/BE Civil Engineering,S12,professional,Engineering,"Construction, Structures",Infrastructure Projects,both,no,S12,Streams_12_CLEAN.csv
+BTECH_EEE,B.Tech/BE Electrical Engineering,S12,professional,Engineering,"Power Systems, Electrical Machines","Electrical, Electronics Roles",both,no,S12,Streams_12_CLEAN.csv
+BTECH_ECE,B.Tech/BE Electronics & Communication,S12,professional,Engineering,"Electronics, Communication, Circuits","Telecom, Hardware Design",both,no,S12,Streams_12_CLEAN.csv
+BTECH_IT,B.Tech/BE Information Technology,S12,professional,Engineering,"Networking, Security, Databases","Cybersecurity, IT Services",both,no,S12,Streams_12_CLEAN.csv
+MBBS,MBBS,S12,professional,Medical,"Anatomy, Physiology, Medicine","Doctor, Clinical Practice",both,no,S12,Streams_12_CLEAN.csv
+BDS,BDS,S12,professional,Medical,"Dental Science, Oral Surgery",Dentistry Practice,both,no,S12,Streams_12_CLEAN.csv
+BAMS,BAMS,S12,professional,Medical,"Ayurveda, Traditional Medicine",Traditional Medicine Practice,both,no,S12,Streams_12_CLEAN.csv
+BHMS,BHMS,S12,professional,Medical,Homeopathy,Homeopathy Doctor,both,no,S12,Streams_12_CLEAN.csv
+BSC_NURSING,B.Sc Nursing,S12,professional,Medical,"Patient Care, Nursing",Hospital Nursing,both,no,S12,Streams_12_CLEAN.csv
+BPHARM,B.Pharm,S12,professional,Medical,Pharmaceutical Sciences,"Drug Research, Pharma Sales",both,no,S12,Streams_12_CLEAN.csv
+BPT,BPT Physiotherapy,S12,professional,Medical,"Physical Therapy, Rehabilitation",Rehabilitation Centers,both,no,S12,Streams_12_CLEAN.csv
+BSC_BIOTECH,B.Sc Biotechnology,S12,academic,Science,"Biotechnology, Genetics","Biotech Research, Pharma Labs",both,no,S12,Streams_12_CLEAN.csv
+BSC_MICRO,B.Sc Microbiology,S12,academic,Science,Microbiology,"Lab Testing, Food Safety",both,no,S12,Streams_12_CLEAN.csv
+BSC_FORENSIC,B.Sc Forensic Science,S12,academic,Science,Forensic Science,Crime Investigation,both,no,S12,Streams_12_CLEAN.csv
+BARCH,B.Arch,S12,professional,Engineering,"Architecture Design, Planning",Building Design,both,no,S12,Streams_12_CLEAN.csv
+BCA,BCA,S12,professional,IT,"Programming, Databases",Software Development,both,no,S12,Streams_12_CLEAN.csv
+BSC_PHY,B.Sc Physics,S12,academic,Science,Physics,"Research, Teaching",both,no,S12,Streams_12_CLEAN.csv
+BSC_CHEM,B.Sc Chemistry,S12,academic,Science,Chemistry,Industry R&D,both,no,S12,Streams_12_CLEAN.csv
+BSC_MATH,B.Sc Mathematics,S12,academic,Science,Mathematics,"Data Analysis, Actuarial",both,no,S12,Streams_12_CLEAN.csv
+BCOM_H,B.Com (Hons),S12,academic,Commerce,"Accounting, Finance",Finance Careers,both,no,S12,Streams_12_CLEAN.csv
+BBA,BBA,S12,professional,Management,Business Administration,Management Roles,both,no,S12,Streams_12_CLEAN.csv
+BMS,BMS,S12,professional,Management,Management Studies,Corporate Strategy,both,no,S12,Streams_12_CLEAN.csv
+BCOM_LLB,B.Com LLB (Integrated),S12,professional,Law,"Commerce, Law",Corporate Law,both,no,S12,Streams_12_CLEAN.csv
+BA_LLB,BA LLB (Integrated),S12,professional,Law,"Arts, Law",Legal Profession,both,no,S12,Streams_12_CLEAN.csv
+BBA_LLB,BBA LLB (Integrated),S12,professional,Law,"Business, Law","Compliance, Legal Advisory",both,no,S12,Streams_12_CLEAN.csv
+BCOM_AF,B.Com Accounting & Finance,S12,academic,Commerce,"Accounting, Finance","CA Foundation, Banking",both,no,S12,Streams_12_CLEAN.csv
+BCOM_BI,B.Com Banking & Insurance,S12,academic,Commerce,"Banking, Insurance",Financial Services,both,no,S12,Streams_12_CLEAN.csv
+BA_ECO,BA Economics (Hons),S12,academic,Arts,Economics,Policy Analysis,both,no,S12,Streams_12_CLEAN.csv
+BSTAT,B.Stat,S12,academic,Science,Statistics,Data Science,both,no,S12,Streams_12_CLEAN.csv
+BA_PSY,BA Psychology (Hons),S12,academic,Arts,Psychology,"Counseling, HR",both,no,S12,Streams_12_CLEAN.csv
+BA_ENG,BA English (Hons),S12,academic,Arts,English Literature,"Journalism, Teaching",both,no,S12,Streams_12_CLEAN.csv
+BA_HIS,BA History (Hons),S12,academic,Arts,History,Civil Services,both,no,S12,Streams_12_CLEAN.csv
+BA_POL,BA Political Science (Hons),S12,academic,Arts,Political Science,"Governance, Diplomacy",both,no,S12,Streams_12_CLEAN.csv
+BA_SOC,BA Sociology (Hons),S12,academic,Arts,Sociology,Social Research,both,no,S12,Streams_12_CLEAN.csv
+BJMC,BJMC,S12,professional,Media,"Journalism, Communication","Media, PR",both,no,S12,Streams_12_CLEAN.csv
+BFA,BFA Fine Arts,S12,professional,Design,Fine Arts,Artistic Careers,both,no,S12,Streams_12_CLEAN.csv
+BDES,B.Des Fashion Design,S12,professional,Design,Fashion Design,Apparel Industry,both,no,S12,Streams_12_CLEAN.csv
+BHM,BHM Hotel Management,S12,professional,Hospitality,Hotel Management,Tourism Jobs,both,no,S12,Streams_12_CLEAN.csv
+BTTM,BTTM Travel & Tourism,S12,professional,Hospitality,Tourism Management,"Airlines, Tours",both,no,S12,Streams_12_CLEAN.csv
+BLIB,B.Lib.Sc,S12,academic,Arts,Library Science,Information Management,both,no,S12,Streams_12_CLEAN.csv
+BSW,BSW Social Work,S12,academic,Arts,Social Work,NGOs,both,no,S12,Streams_12_CLEAN.csv
+INT_MBA,Integrated MBA (5-Year),S12,professional,Management,Management,Direct Management Entry,both,no,S12,Streams_12_CLEAN.csv
+CA,Chartered Accountancy,S12,professional,Finance,"Accounting, Auditing","Auditing, Taxation",job,yes,S12,Streams_12_CLEAN.csv
+CS,Company Secretary,S12,professional,Finance,Corporate Law,Compliance,job,yes,S12,Streams_12_CLEAN.csv
+CFA,Chartered Financial Analyst,S12,professional,Finance,"Finance, Investments",Investment Analysis,job,yes,S12,Streams_12_CLEAN.csv
+BHMCT,BHMCT,S12,professional,Hospitality,Hotel & Catering,"Culinary, Events",both,no,S12,Streams_12_CLEAN.csv
+BSC_AGRI,B.Sc Agriculture,S12,academic,Agriculture,Agricultural Science,Agri-Business,both,no,S12,Streams_12_CLEAN.csv
+BVSC,BVSc Veterinary Science,S12,professional,Medical,Veterinary Science,Veterinary Practice,both,no,S12,Streams_12_CLEAN.csv
+BSC_AVI,B.Sc Aviation,S12,professional,Aviation,Aviation Operations,Airport Management,both,no,S12,Streams_12_CLEAN.csv
+DIP_AVI,Diploma Aviation (Cabin Crew),S12,professional,Aviation,Aviation Services,Air Hostess,job,yes,S12,Streams_12_CLEAN.csv
+BSC_NAUT,B.Sc Nautical Science,S12,professional,Defence,"Navigation, Nautical Science",Merchant Navy,both,no,S12,Streams_12_CLEAN.csv
+DIP_ELECT,Diploma in Electrical Engineering,DIP,vocational,Technical,Wiring; Power Systems,Electrician; Maintenance Supervisor,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_COMP,Diploma in Computer Engineering/Science,DIP,vocational,Technical,Programming; Hardware,IT Support; Developer,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_ELEC,Diploma in Electronics Engineering,DIP,vocational,Technical,Circuits; Repairs,Electronics Technician,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_IT,Diploma in Information Technology,DIP,vocational,Technical,Networking; Software,IT Admin; Web Support,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_CHEM,Diploma in Chemical Engineering,DIP,vocational,Technical,Chemical Processes,Plant Operator; Lab Technician,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_AERO,Diploma in Aeronautical Engineering,DIP,vocational,Aviation,Aircraft Basics; Maintenance,Aviation Ground Crew,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_ARCH,Diploma in Architecture Assistantship,DIP,vocational,Design,Building Plans; Drafting,Junior Architect Aide,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_INTERIOR,Diploma in Interior Design,DIP,vocational,Design,Space Planning; Decor,Interior Stylist,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_EVENT,Diploma in Event Management,DIP,vocational,Management,Planning; Coordination,Event Organizer,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_NURSING,Diploma in Nursing (GNM/ANM),DIP,vocational,Medical,Patient Care,Staff Nurse; Health Aide,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_MLT,Diploma in Medical Lab Technology,DIP,vocational,Medical,Lab Testing,Diagnostic Technician,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_RAD,Diploma in Radiology/X-Ray Technology,DIP,vocational,Medical,Medical Imaging,Radiology Assistant,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_PHARM,Diploma in Pharmacy,DIP,vocational,Medical,Drug Dispensing,Pharmacist Aide,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_AGRI,Diploma in Agriculture,DIP,vocational,Agriculture,Farming Technology,Agriculture Assistant,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_FOOD,Diploma in Food Technology,DIP,vocational,Technical,Food Processing,Food Industry Technician,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_TEXTILE,Diploma in Textile Technology,DIP,vocational,Technical,Fabrics; Weaving,Textile Mill Worker,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_PRINT,Diploma in Printing Technology,DIP,vocational,Technical,Offset Printing,Print Technician,job,no,DIP,Streams_diploma_CLEAN.csv
+DIP_LEATHER,Diploma in Leather Technology,DIP,vocational,Technical,Leather Processing,Leather Industry Roles,job,no,DIP,Streams_diploma_CLEAN.csv
+MBA_GEN,MBA (General),PG,professional,Management,Business Strategy; Leadership,Corporate Management; Leadership Roles,job,yes,PG,Streams_pg_CLEAN.csv
+MBA_FIN,MBA Finance,PG,professional,Management,Finance; Investments,Investment Banking; Financial Analysis,job,yes,PG,Streams_pg_CLEAN.csv
+MBA_MKT,MBA Marketing,PG,professional,Management,Marketing; Branding,Brand Management; Sales Strategy,job,yes,PG,Streams_pg_CLEAN.csv
+MBA_HR,MBA HR,PG,professional,Management,Human Resources,Talent Acquisition; Employee Relations,job,yes,PG,Streams_pg_CLEAN.csv
+MBA_OPS,MBA Operations,PG,professional,Management,Operations; Supply Chain,Logistics; Operations Management,job,yes,PG,Streams_pg_CLEAN.csv
+MTECH_CSE,M.Tech Computer Science,PG,academic,Engineering,Advanced Algorithms; Software Systems,Advanced Software Engineering; R&D,both,no,PG,Streams_pg_CLEAN.csv
+MTECH_MECH,M.Tech Mechanical Engineering,PG,academic,Engineering,Robotics; Thermal Systems,Advanced Mechanical Systems,both,no,PG,Streams_pg_CLEAN.csv
+MTECH_CIVIL,M.Tech Civil Engineering,PG,academic,Engineering,Structural Design; Urban Infra,Infrastructure Design,both,no,PG,Streams_pg_CLEAN.csv
+MTECH_EEE,M.Tech Electrical Engineering,PG,academic,Engineering,Power Electronics; Renewables,Energy Systems Engineering,both,no,PG,Streams_pg_CLEAN.csv
+MTECH_DS,M.Tech Data Science,PG,academic,IT,Big Data; AI Models,Advanced Analytics; AI Engineering,both,no,PG,Streams_pg_CLEAN.csv
+MCA,MCA (Computer Applications),PG,professional,IT,Software Engineering; Applications,App Development; Software Roles,job,yes,PG,Streams_pg_CLEAN.csv
+MSC_PHY,M.Sc Physics,PG,academic,Science,Quantum Physics; Research,Academia; Research Labs,both,no,PG,Streams_pg_CLEAN.csv
+MSC_CHEM,M.Sc Chemistry,PG,academic,Science,Organic Chemistry; Materials,Chemical R&D; Industry,both,no,PG,Streams_pg_CLEAN.csv
+MSC_MATH,M.Sc Mathematics,PG,academic,Science,Mathematical Modeling; Statistics,Analytics; Research,both,no,PG,Streams_pg_CLEAN.csv
+MSC_BIOTECH,M.Sc Biotechnology,PG,academic,Science,Genetics; Biotechnology,Biopharma Research,both,no,PG,Streams_pg_CLEAN.csv
+MSC_ENV,M.Sc Environmental Science,PG,academic,Science,Sustainability; Pollution Control,Environmental Consulting,both,no,PG,Streams_pg_CLEAN.csv
+MD,MD (Medicine),PG,professional,Medical,Clinical Medicine,Specialist Doctor; Hospitals,job,yes,PG,Streams_pg_CLEAN.csv
+MS_SURG,MS (General Surgery),PG,professional,Medical,Surgery,Surgical Practice,job,yes,PG,Streams_pg_CLEAN.csv
+MDS,MDS (Dentistry),PG,professional,Medical,Dental Specialization,Oral Surgery; Orthodontics,job,yes,PG,Streams_pg_CLEAN.csv
+LLM,LLM (Law),PG,academic,Law,Advanced Law,Corporate Litigation; Legal Research,both,no,PG,Streams_pg_CLEAN.csv
+MCOM_FIN,M.Com Finance,PG,academic,Commerce,Finance; Accounting,Taxation; Financial Analysis,job,yes,PG,Streams_pg_CLEAN.csv
+MCOM_ACC,M.Com Accounting,PG,academic,Commerce,Accounting; Audit,Forensic Accounting; Audit,job,yes,PG,Streams_pg_CLEAN.csv
+MA_ECO,MA Economics,PG,academic,Arts,Economics; Econometrics,Policy Research; Analysis,both,no,PG,Streams_pg_CLEAN.csv
+MA_ENG,MA English,PG,academic,Arts,Literature; Writing,Academia; Creative Writing,both,no,PG,Streams_pg_CLEAN.csv
+MA_PSY,MA Psychology,PG,academic,Arts,Clinical Psychology,Counseling; Therapy,both,no,PG,Streams_pg_CLEAN.csv
+MA_POL,MA Political Science,PG,academic,Arts,International Relations,Governance; Policy Roles,both,no,PG,Streams_pg_CLEAN.csv
+MARCH,M.Arch,PG,professional,Design,Urban Design; Heritage,Architectural Practice,both,no,PG,Streams_pg_CLEAN.csv
+MFA,MFA Fine Arts,PG,academic,Design,Fine Arts,Advanced Art Practice,both,no,PG,Streams_pg_CLEAN.csv
+MDES,M.Des (Design),PG,professional,Design,Product; Industrial Design,Design Innovation,both,no,PG,Streams_pg_CLEAN.csv
+MHM,MHM (Hotel Management),PG,professional,Hospitality,Hospitality Leadership,Hotel Management,job,yes,PG,Streams_pg_CLEAN.csv
+MPHARM,M.Pharm,PG,academic,Medical,Pharmacology,Drug Formulation; R&D,both,no,PG,Streams_pg_CLEAN.csv
+MPT,MPT (Physiotherapy),PG,professional,Medical,Advanced Physiotherapy,Sports Rehab; Neurology,job,yes,PG,Streams_pg_CLEAN.csv
+MSC_NURS,M.Sc Nursing,PG,academic,Medical,Nursing Education,Administration; Teaching,job,yes,PG,Streams_pg_CLEAN.csv
+MED,M.Ed (Education),PG,academic,Education,Teaching Methodology,Curriculum Development,job,yes,PG,Streams_pg_CLEAN.csv
+MSW,MSW (Social Work),PG,academic,Arts,Social Work,NGOs; Community Development,job,yes,PG,Streams_pg_CLEAN.csv
+MSTAT,M.Stat (Statistics),PG,academic,Science,Advanced Statistics,Biostatistics; Risk Analysis,both,no,PG,Streams_pg_CLEAN.csv
+PGD_DS,PG Diploma Data Science,PG,professional,IT,Machine Learning; Analytics,Data Analyst; ML Engineer,job,yes,PG,Streams_pg_CLEAN.csv
+PGDM,PGDM (Management),PG,professional,Management,Business Management,Executive Roles,job,yes,PG,Streams_pg_CLEAN.csv
+PGDCA,PGDCA (Computer Applications),PG,professional,IT,Programming; Databases,Software Support; IT Roles,job,yes,PG,Streams_pg_CLEAN.csv
+PHD_CS,PhD Computer Science,PHD,academic,Engineering,Algorithms; AI Research,Tech Innovation; Academia; R&D,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_MECH,PhD Mechanical Engineering,PHD,academic,Engineering,Robotics; Advanced Manufacturing,Research Scientist; Industry R&D,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_CIVIL,PhD Civil Engineering,PHD,academic,Engineering,Earthquake Engineering; Smart Cities,Urban Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_EEE,PhD Electrical Engineering,PHD,academic,Engineering,Renewable Energy; Power Systems,Energy Research; R&D,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_BIOTECH,PhD Biotechnology,PHD,academic,Science,Genetic Editing; Biopharma,Biotech R&D; Research Labs,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_PHY,PhD Physics,PHD,academic,Science,Quantum Computing; Particle Physics,Research Scientist; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_CHEM,PhD Chemistry,PHD,academic,Science,Nanomaterials; Drug Discovery,Chemical R&D; Pharma,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_MATH,PhD Mathematics,PHD,academic,Science,Pure Math; Cryptography,Academia; Research Labs,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_ENV,PhD Environmental Science,PHD,academic,Science,Climate Modeling; Sustainability,Environmental Policy; Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_MGMT,PhD Management,PHD,academic,Management,Business Strategy; Org Behavior,Consulting; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_ECO,PhD Economics,PHD,academic,Arts,Econometrics; Development Policy,Policy Research; Think Tanks,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_PSY,PhD Psychology,PHD,academic,Arts,Cognitive Neuroscience; Mental Health,Clinical Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_ENG_LIT,PhD English Literature,PHD,academic,Arts,Comparative Literature,Academia; Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_HIS,PhD History,PHD,academic,Arts,Indian History; Archaeology,Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_POL,PhD Political Science,PHD,academic,Arts,International Relations; Policy,Policy Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_SOC,PhD Sociology,PHD,academic,Arts,Urban Studies; Inequality,Social Research; NGOs,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_PHILO,PhD Philosophy,PHD,academic,Arts,Ethics; Metaphysics,Academia; Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_LAW,PhD Law,PHD,academic,Law,Constitutional Law; Human Rights,Legal Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_EDU,PhD Education,PHD,academic,Education,Pedagogy; EdTech,Educational Research; Policy,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_SW,PhD Social Work,PHD,academic,Arts,Community Development,Welfare Policy; Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_FINEART,PhD Fine Arts,PHD,academic,Design,Art History; Contemporary Art,Art Research; Curation,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_DESIGN,PhD Design,PHD,academic,Design,UX; Sustainable Design,Design Research; Innovation,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_HM,PhD Hotel Management,PHD,academic,Hospitality,Tourism Economics,Hospitality Research; Policy,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_PHARM,PhD Pharmacy,PHD,academic,Medical,Pharmacology; Clinical Trials,Drug Research; R&D,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_NURS,PhD Nursing,PHD,academic,Medical,Healthcare Policy; Education,Nursing Education; Policy,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_AGRI,PhD Agriculture,PHD,academic,Agriculture,Crop Genetics; Agri Business,Agri Research; Policy,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_VET,PhD Veterinary Science,PHD,academic,Medical,Animal Pathology,Veterinary Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_SANS,PhD Sanskrit / Indian Knowledge Systems,PHD,academic,Arts,Vedanta; Linguistics,Cultural Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_PE,PhD Physical Education,PHD,academic,Sports,Sports Science,Athlete Performance Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_HOSP,PhD Hospitality Management,PHD,academic,Hospitality,Tourism Policy,Service Innovation Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_JOUR,PhD Journalism & Mass Communication,PHD,academic,Media,Media Ethics; Digital Journalism,Media Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_MUSIC,PhD Music / Gurmat Sangeet,PHD,academic,Arts,Ethnomusicology,Cultural Preservation; Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_LANG,PhD Punjabi / Hindi,PHD,academic,Arts,Linguistics; Literary Criticism,Language Research; Academia,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_DENTAL,PhD Dental Sciences,PHD,academic,Medical,Oral Pathology,Dental Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_ANAT,PhD Medical Anatomy,PHD,academic,Medical,Human Anatomy,Medical Education; Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_PHYSIO,PhD Medical Physiology,PHD,academic,Medical,Organ Systems,Clinical Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_BOT,PhD Botany,PHD,academic,Science,Plant Genetics,Biodiversity Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_ZOO,PhD Zoology,PHD,academic,Science,Wildlife Ecology,Conservation Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_NEURO,PhD Neuroscience,PHD,academic,Medical,Brain Mapping,Neuro Research; Clinical Trials,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_BIOINFO,PhD Bioinformatics,PHD,academic,IT,Computational Biology,Genomics Research,job,yes,PHD,Streams_phd_CLEAN.csv
+PHD_IT,PhD Information Technology,PHD,academic,IT,Cyber-Physical Systems,Advanced IT Research,job,yes,PHD,Streams_phd_CLEAN.csv
+BSC_ANIM,B.Sc Animation,UG,academic,Design,3D Modeling; Animation,Gaming; Film Visuals,both,no,UG,Streams_ug_CLEAN.csv
+BDES_INTERIOR,B.Des Interior Design,UG,professional,Design,Space Planning; Decor,Interior Projects,both,no,UG,Streams_ug_CLEAN.csv
+BDES_PRODUCT,B.Des Product Design,UG,professional,Design,Product Design; Prototyping,Consumer Goods; Industrial Design,both,no,UG,Streams_ug_CLEAN.csv
+BDES_COMM,B.Des Communication Design,UG,professional,Design,Graphics; Branding,Visual Communication,both,no,UG,Streams_ug_CLEAN.csv
+BSC_GEO,B.Sc Geology,UG,academic,Science,Geology; Minerals,Oil; Gas; Mining Surveys,both,no,UG,Streams_ug_CLEAN.csv
+BSC_HM,B.Sc Hotel Management,UG,professional,Hospitality,Culinary Arts,Restaurant Operations,both,no,UG,Streams_ug_CLEAN.csv
+BSC_FISH,B.Sc Fisheries,UG,academic,Agriculture,Aquaculture,Marine Resource Management,both,no,UG,Streams_ug_CLEAN.csv
+BSC_HOME,B.Sc Home Science,UG,academic,Science,Nutrition,Family Resource Management,both,no,UG,Streams_ug_CLEAN.csv
+BSC_FASHION,B.Sc Fashion Technology,UG,academic,Design,Textile Technology,Garment Production,both,no,UG,Streams_ug_CLEAN.csv
+BCOM_TAX,B.Com Taxation,UG,academic,Commerce,Taxation,GST; Income Tax Consulting,job,yes,UG,Streams_ug_CLEAN.csv
+BCOM_ECOM,B.Com E-Commerce,UG,academic,Commerce,Digital Commerce,Online Business,job,yes,UG,Streams_ug_CLEAN.csv
+BBA_DIGI,BBA Digital Business,UG,professional,Management,Digital Business,E-Commerce; Fintech Startups,job,yes,UG,Streams_ug_CLEAN.csv
+BBA_IB,BBA International Business,UG,professional,Management,Global Trade,Export Management,job,yes,UG,Streams_ug_CLEAN.csv
+BA_JOUR,BA Journalism,UG,academic,Media,News Writing,Broadcast Media,both,no,UG,Streams_ug_CLEAN.csv
+BA_PERF,BA Performing Arts,UG,academic,Arts,Dance; Theatre; Music,Performance Careers,both,no,UG,Streams_ug_CLEAN.csv
+BA_GEO,BA Geography,UG,academic,Arts,GIS; Environment,Environmental Studies,both,no,UG,Streams_ug_CLEAN.csv
+BA_PHILO,BA Philosophy,UG,academic,Arts,Ethics; Logic,Critical Thinking Roles,both,no,UG,Streams_ug_CLEAN.csv
+BA_ANTH,BA Anthropology,UG,academic,Arts,Cultural Studies,Research; Academia,both,no,UG,Streams_ug_CLEAN.csv
+BFA_APPLIED,BFA Applied Arts,UG,professional,Design,Illustration,Commercial Design,both,no,UG,Streams_ug_CLEAN.csv
+BEL_ED,B.El.Ed,UG,professional,Education,Elementary Teaching,Primary School Teacher,job,yes,UG,Streams_ug_CLEAN.csv
+BPED,B.P.Ed Physical Education,UG,professional,Sports,Sports Training,Coaching; Fitness,job,yes,UG,Streams_ug_CLEAN.csv
+BFA_SCULP,BFA Sculpture,UG,professional,Design,Sculpture,3D Art Installations,both,no,UG,Streams_ug_CLEAN.csv
+BSC_DS,B.Sc Data Science,UG,academic,IT,Analytics,Predictive Modeling,both,no,UG,Streams_ug_CLEAN.csv
+BSC_CYBER,B.Sc Cyber Security,UG,academic,IT,Cyber Security,Ethical Hacking,both,no,UG,Streams_ug_CLEAN.csv
+BVOC_RE,B.Voc Renewable Energy,UG,vocational,Energy,Solar; Wind,Renewable Energy Tech,job,yes,UG,Streams_ug_CLEAN.csv
+BVOC_FOOD,B.Voc Food Processing,UG,vocational,Food,Food Processing,Packaging Industries,job,yes,UG,Streams_ug_CLEAN.csv
+BFA_VISCOM,BFA Visual Communication,UG,professional,Design,Visual Media,Advertising; Film Graphics,both,no,UG,Streams_ug_CLEAN.csv
+INT_LAW,Integrated Law (BA/BBA LLB),UG,professional,Law,Law,Legal Practice,job,yes,UG,Streams_ug_CLEAN.csv
+BSC_ACT,B.Sc Actuarial Science,UG,academic,Science,Risk Analysis,Insurance; Risk Assessment,both,no,UG,Streams_ug_CLEAN.csv
+BCOM_MM,B.Com Multimedia,UG,academic,Commerce,Digital Content,Web Design,job,yes,UG,Streams_ug_CLEAN.csv
+BBA_AVI,BBA Aviation Management,UG,professional,Aviation,Aviation Management,Airport Operations,job,yes,UG,Streams_ug_CLEAN.csv
+BTECH_CHEM,B.Tech Chemical Engineering,UG,professional,Engineering,Process Engineering,Refinery Operations,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_BIOMED,B.Tech Biomedical Engineering,UG,professional,Engineering,Medical Devices,Healthcare Technology,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_ENV,B.Tech Environmental Engineering,UG,professional,Engineering,Pollution Control,Sustainability Roles,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_PETRO,B.Tech Petroleum Engineering,UG,professional,Engineering,Oil & Gas,Energy Sector Jobs,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_MARINE,B.Tech Marine Engineering,UG,professional,Engineering,Ship Systems,Merchant Navy,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_MINING,B.Tech Mining Engineering,UG,professional,Engineering,Mineral Extraction,Underground Operations,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_TEXTILE,B.Tech Textile Engineering,UG,professional,Engineering,Textiles,Garment Industry,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_FOOD,B.Tech Food Technology,UG,professional,Engineering,Food Processing,FMCG Plants,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_NANO,B.Tech Nanotechnology,UG,professional,Engineering,Nano Materials,Semiconductor Industry,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_ROBOT,B.Tech Robotics Engineering,UG,professional,Engineering,Robotics,Industrial Automation,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_CYBER,B.Tech Cybersecurity,UG,professional,Engineering,Cyber Defense,Network Security,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_CLOUD,B.Tech Cloud Computing,UG,professional,Engineering,Cloud Platforms,Infrastructure Management,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_BLOCK,B.Tech Blockchain Technology,UG,professional,Engineering,Blockchain,FinTech; DeFi,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_IOT,B.Tech Internet of Things,UG,professional,Engineering,IoT Systems,Smart Devices,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_QUANT,B.Tech Quantum Computing,UG,professional,Engineering,Quantum Algorithms,Next-Gen Computing,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_BIOINFO,B.Tech Bioinformatics,UG,professional,Engineering,Genomics,Biotech Research,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_MECHTR,B.Tech Mechatronics,UG,professional,Engineering,Electro-Mechanical,Automation Engineering,both,no,UG,Streams_ug_CLEAN.csv
+BTECH_RE,B.Tech Renewable Energy,UG,professional,Engineering,Green Energy,Solar/Wind Projects,both,no,UG,Streams_ug_CLEAN.csv
+BSC_AI,B.Sc Artificial Intelligence,UG,academic,IT,Machine Learning,AI Engineer,both,no,UG,Streams_ug_CLEAN.csv
+BSC_GAME,B.Sc Game Design,UG,academic,Design,Game Engines,Game Development,both,no,UG,Streams_ug_CLEAN.csv
+BBA_FINTECH,BBA FinTech,UG,professional,Management,Financial Technology,FinTech Operations,job,yes,UG,Streams_ug_CLEAN.csv
+BSC_ENV,B.Sc Environmental Science,UG,academic,Science,Ecology,Environmental Analyst,both,no,UG,Streams_ug_CLEAN.csv
+VOC_ELEC_TECH,Vocational Electronics Technician (TN-126),ITI,vocational,Technical,Circuit Repairs,Electronics Service Technician,job,yes,ITI,Streams_vocational_CLEAN.csv
+VOC_HOME_SCI,Vocational Home Science (TN-110),ITI,vocational,Skill,Nutrition Basics,Domestic Skills Trainer,job,yes,ITI,Streams_vocational_CLEAN.csv
+VOC_HOME_MGMT,Vocational Home Management (TN-111),ITI,vocational,Skill,Household Management,Caregiving Aide,job,yes,ITI,Streams_vocational_CLEAN.csv
+VOC_CHILD,Vocational Child Care (TN-112),ITI,vocational,Skill,Child Care Basics,Daycare Assistant,job,yes,ITI,Streams_vocational_CLEAN.csv
+VOC_APPAREL,Vocational Apparel Design (TN-113),ITI,vocational,Design,Basic Stitching,Garment Helper,job,yes,ITI,Streams_vocational_CLEAN.csv
+VOC_AGRI,Vocational Agriculture (General),ITI,vocational,Agriculture,Farming Basics,Rural Agriculture Worker,job,yes,ITI,Streams_vocational_CLEAN.csv
+NSQF_TOUR,Vocational Tourism Guide (NSQF),ITI,vocational,Hospitality,Tour Assistance,Tour Helper,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_WIRE,ITI Wireman,ITI,vocational,Technical,Electrical Installation,Wiring Technician,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_SHEET,ITI Sheet Metal Worker,ITI,vocational,Technical,Duct Fabrication,HVAC Fabrication,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_MOULDER,ITI Moulder,ITI,vocational,Technical,Foundry Casting,Metal Moulding,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_FOUNDRY,ITI Foundryman,ITI,vocational,Technical,Smelting Processes,Iron Casting,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_MASON,ITI Bricklayer (Mason),ITI,vocational,Construction,Masonry Work,Construction Mason,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_PAINTER,ITI Painter (General),ITI,vocational,Construction,Surface Coating,Industrial Painting,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_TRACTOR,ITI Mechanic Tractor,ITI,vocational,Agriculture,Farm Equipment Repair,Agriculture Mechanic,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_2WHEEL,ITI Motor Mechanic (Two Wheeler),ITI,vocational,Technical,Two-Wheeler Repair,Bike Service Technician,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_TOOL,ITI Tool & Die Maker,ITI,vocational,Technical,Precision Tools,Mould Manufacturing,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_INSTRU,ITI Instrumentation Mechanic,ITI,vocational,Technical,Control Devices,Process Industry,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_ELECTRO,ITI Electroplater,ITI,vocational,Technical,Metal Finishing,Plating Technician,job,yes,ITI,Streams_vocational_CLEAN.csv
+ITI_ELECTRO_ART,ITI Electroplater (Alloy & Ornamental),ITI,vocational,Technical,Jewellery Plating,Artisan Roles,job,yes,ITI,Streams_vocational_CLEAN.csv

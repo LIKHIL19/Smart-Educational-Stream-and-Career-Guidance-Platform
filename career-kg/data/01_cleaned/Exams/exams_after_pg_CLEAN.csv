@@ -1,0 +1,64 @@
+exam_id,exam_name,exam_level,state_name,category,eligibility,purpose,conducting_body,stage,stage_id_canonical
+EX_S4_001,UGC NET,national,national,Teaching/Research,PG (or final year),Recruitment + JRF + PhD admission,NTA,S4,PG
+EX_S4_002,CSIR NET,national,national,Research/Teaching,PG in Science,JRF + Lectureship + PhD admission,NTA/CSIR,S4,PG
+EX_S4_003,GATE,national,national,Engineering/Science,UG/PG in Engg/Science,PG/PhD admission + PSU recruitment,GATE Committee (IITs),S4,PG
+EX_S4_004,CAT,national,national,MBA,UG/PG,PG admission (MBA/PGDM),IIMs,S4,PG
+EX_S4_005,XAT,national,national,MBA,UG/PG,PG admission,XLRI,S4,PG
+EX_S4_006,CUET PG,national,national,PG Admission,UG/PG,PG admission,NTA,S4,PG
+EX_S4_007,CUET PhD,national,national,PhD Entrance,PG,PhD admission,NTA/Universities,S4,PG
+EX_S4_008,IIT JAM,national,national,Science PG,UG in Science,PG admission,IITs,S4,PG
+EX_S4_009,JEST,national,national,Research,UG/PG Physics/Maths,PhD/Integrated PhD admission,JEST Committee,S4,PG
+EX_S4_010,GPAT,national,national,Pharmacy,BPharm,MPharm/PhD admission + scholarships,NTA,S4,PG
+EX_S4_011,ICMR JRF,national,national,Research,PG in Life/Social Sciences,JRF biomedical research,ICMR,S4,PG
+EX_S4_012,DBT JRF (BET),national,national,Research,PG in Biotech/Life Sciences,JRF,DBT,S4,PG
+EX_S4_013,INSPIRE Fellowship,national,national,Research,PG in Science,JRF/PhD funding,DST,S4,PG
+EX_S4_014,NBHM PhD Test,national,national,Research,PG/strong UG in Maths,PhD funding,NBHM,S4,PG
+EX_S4_015,TIFR GS,national,national,Research,UG/PG in Science,PhD/Integrated PhD admission,TIFR,S4,PG
+EX_S4_016,CLAT PG,national,national,Law,LLB,LLM admission,Consortium of NLUs,S4,PG
+EX_S4_017,AILET PG,national,national,Law,LLB,LLM admission,NLU Delhi,S4,PG
+EX_S4_018,CUET PG LLM,national,national,Law,LLB,LLM admission,NTA,S4,PG
+EX_S4_019,UPSC IES,national,national,UPSC,PG Economics,Recruitment,UPSC,S4,PG
+EX_S4_020,RBI Grade B DEPR,national,national,Banking/Research,PG Economics/Finance,Recruitment,RBI,S4,PG
+EX_S4_021,RBI Grade B DSIM,national,national,Banking/Statistics,PG Statistics/Maths,Recruitment,RBI,S4,PG
+EX_S4_022,NABARD Grade A,national,national,Regulatory,PG relevant,Recruitment,NABARD,S4,PG
+EX_S4_023,SEBI Grade A,national,national,Regulatory,PG relevant,Recruitment,SEBI,S4,PG
+EX_S4_024,NID PG,national,national,Design,UG,PG admission,NID,S4,PG
+EX_S4_025,NIFT PG,national,national,Design/Fashion,UG,PG admission,NIFT,S4,PG
+EX_S4_026,CEED,national,national,Design,UG Design/Arch/Engg,PG/PhD admission,IIT Bombay,S4,PG
+EX_S4_027,AIAPGET,national,national,AYUSH,BAMS/BHMS/BUMS/BSMS,MD/MS AYUSH admission,NTA,S4,PG
+EX_S4_028,INI-CET,national,national,Medical PG,MBBS/BDS,MD/MS/MDS admission,AIIMS,S4,PG
+EX_S4_101,TNSET,state,Tamil Nadu,Teaching,PG,Assistant Professor eligibility,State Agency,S4,PG
+EX_S4_102,TN Assistant Professor Recruitment,state,Tamil Nadu,Teaching,PG + NET/SET/PhD,Recruitment,TRB/Universities,S4,PG
+EX_S4_103,TN Medical PG,state,Tamil Nadu,Medical PG,MBBS,PG admission,TN DME,S4,PG
+EX_S4_104,TN AYUSH PG,state,Tamil Nadu,AYUSH PG,BAMS/BHMS/BUMS/BSMS,PG admission,State AYUSH,S4,PG
+EX_S4_105,TNAU PG Entrance,state,Tamil Nadu,Agriculture PG,BSc Agri,PG/PhD admission,TNAU,S4,PG
+EX_S4_106,TN PhD Entrance,state,Tamil Nadu,PhD Entrance,PG,PhD admission,TN Universities,S4,PG
+EX_S4_107,APSET,state,Andhra Pradesh,Teaching,PG,Assistant Professor eligibility,APSET Agency,S4,PG
+EX_S4_108,AP Assistant Professor Recruitment,state,Andhra Pradesh,Teaching,PG + NET/SET/PhD,Recruitment,AP Universities,S4,PG
+EX_S4_109,AP Medical PG,state,Andhra Pradesh,Medical PG,MBBS,PG admission,DME AP,S4,PG
+EX_S4_110,AP Agriculture PG Entrance,state,Andhra Pradesh,Agriculture PG,BSc Agri,PG/PhD admission,AP Agri Universities,S4,PG
+EX_S4_111,AP PhD Entrance,state,Andhra Pradesh,PhD Entrance,PG,PhD admission,AP Universities,S4,PG
+EX_S4_112,TS SET,state,Telangana,Teaching,PG,Assistant Professor eligibility,Osmania University,S4,PG
+EX_S4_113,TS Assistant Professor Recruitment,state,Telangana,Teaching,PG + NET/SET/PhD,Recruitment,TS Universities,S4,PG
+EX_S4_114,TS Medical PG,state,Telangana,Medical PG,MBBS,PG admission,Kaloji University,S4,PG
+EX_S4_115,TS Agriculture PG Entrance,state,Telangana,Agriculture PG,BSc Agri,PG/PhD admission,PJTSAU,S4,PG
+EX_S4_116,TS PhD Entrance,state,Telangana,PhD Entrance,PG,PhD admission,TS Universities,S4,PG
+EX_S4_117,KSET,state,Karnataka,Teaching,PG,Assistant Professor eligibility,KSET Center,S4,PG
+EX_S4_118,Karnataka Assistant Professor Recruitment,state,Karnataka,Teaching,PG + NET/SET/PhD,Recruitment,KA Universities,S4,PG
+EX_S4_119,Karnataka Medical PG,state,Karnataka,Medical PG,MBBS,PG admission,KEA/DME,S4,PG
+EX_S4_120,Karnataka Agriculture PG Entrance,state,Karnataka,Agriculture PG,BSc Agri,PG/PhD admission,KA Agri Universities,S4,PG
+EX_S4_121,Karnataka PhD Entrance,state,Karnataka,PhD Entrance,PG,PhD admission,KA Universities,S4,PG
+EX_S4_122,MH-SET,state,Maharashtra,Teaching,PG,Assistant Professor eligibility,SPPU/SET Agency,S4,PG
+EX_S4_123,Maharashtra Assistant Professor Recruitment,state,Maharashtra,Teaching,PG + NET/SET/PhD,Recruitment,MH Universities,S4,PG
+EX_S4_124,Maharashtra Medical PG,state,Maharashtra,Medical PG,MBBS,PG admission,DMER MH,S4,PG
+EX_S4_125,Maharashtra Agriculture PG Entrance,state,Maharashtra,Agriculture PG,BSc Agri,PG/PhD admission,MH Agri Universities,S4,PG
+EX_S4_126,MH PhD Entrance,state,Maharashtra,PhD Entrance,PG,PhD admission,MH Universities,S4,PG
+EX_S4_127,WB SET,state,West Bengal,Teaching,PG,Assistant Professor eligibility,WBCSC,S4,PG
+EX_S4_128,WB Assistant Professor Recruitment,state,West Bengal,Teaching,PG + NET/SET/PhD,Recruitment,WB Universities,S4,PG
+EX_S4_129,WB Medical PG,state,West Bengal,Medical PG,MBBS,PG admission,WB Health Dept,S4,PG
+EX_S4_130,WB Agriculture PG Entrance,state,West Bengal,Agriculture PG,BSc Agri,PG/PhD admission,WB Agri Universities,S4,PG
+EX_S4_131,WB PhD Entrance,state,West Bengal,PhD Entrance,PG,PhD admission,WB Universities,S4,PG
+EX_S4_132,HP SET,state,Himachal Pradesh,Teaching,PG,Assistant Professor eligibility,HPPSC/Agency,S4,PG
+EX_S4_133,GSET,state,Gujarat,Teaching,PG,Assistant Professor eligibility,GSET Agency,S4,PG
+EX_S4_134,J&K SET,state,Jammu and Kashmir,Teaching,PG,Assistant Professor eligibility,University of Jammu/KU,S4,PG
+EX_S4_135,Assam SET,state,Assam,Teaching,PG,Assistant Professor eligibility,SLET Commission,S4,PG

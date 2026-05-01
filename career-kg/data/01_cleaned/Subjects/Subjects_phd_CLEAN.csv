@@ -1,0 +1,42 @@
+req_id,applies_to_type,applies_to_id,subject_name,requirement_level,min_level,notes
+SR701,stream,PHD_CS,M.Tech / M.Sc / MCA (CS/IT),mandatory,PG,Computer science research
+SR702,stream,PHD_MECH,M.Tech / ME Mechanical,mandatory,PG,Mechanical engineering research
+SR703,stream,PHD_CIVIL,M.Tech / ME Civil,mandatory,PG,Civil engineering research
+SR704,stream,PHD_EEE,M.Tech / ME Electrical,mandatory,PG,Electrical engineering research
+SR705,stream,PHD_BIOTECH,M.Sc / M.Tech Biotechnology,mandatory,PG,Biotech research
+SR706,stream,PHD_PHY,M.Sc Physics,mandatory,PG,Physics research
+SR707,stream,PHD_CHEM,M.Sc Chemistry,mandatory,PG,Chemistry research
+SR708,stream,PHD_MATH,M.Sc Mathematics / Statistics,mandatory,PG,Mathematics research
+SR709,stream,PHD_ENV,M.Sc Environmental Science,mandatory,PG,Environmental research
+SR710,stream,PHD_MGMT,MBA / PGDM,mandatory,PG,Management research
+SR711,stream,PHD_ECO,MA Economics,mandatory,PG,Economic research
+SR712,stream,PHD_PSY,MA / M.Sc Psychology,mandatory,PG,Psychology research
+SR713,stream,PHD_ENG_LIT,MA English Literature,mandatory,PG,Literary research
+SR714,stream,PHD_HIS,MA History,mandatory,PG,Historical research
+SR715,stream,PHD_POL,MA Political Science,mandatory,PG,Political research
+SR716,stream,PHD_SOC,MA Sociology,mandatory,PG,Sociology research
+SR717,stream,PHD_PHILO,MA Philosophy,mandatory,PG,Philosophy research
+SR718,stream,PHD_LAW,LLM,mandatory,PG,Legal research
+SR719,stream,PHD_EDU,M.Ed,mandatory,PG,Education research
+SR720,stream,PHD_SW,MSW,mandatory,PG,Social work research
+SR721,stream,PHD_FINEART,MFA / M.Des,mandatory,PG,Fine arts research
+SR722,stream,PHD_DESIGN,M.Des,mandatory,PG,Design research
+SR723,stream,PHD_HM,MHM / MBA Hospitality,mandatory,PG,Hospitality research
+SR724,stream,PHD_PHARM,M.Pharm,mandatory,PG,Pharmaceutical research
+SR725,stream,PHD_NURS,M.Sc Nursing,mandatory,PG,Nursing research
+SR726,stream,PHD_AGRI,M.Sc Agriculture,mandatory,PG,Agricultural research
+SR727,stream,PHD_VET,M.V.Sc,mandatory,PG,Veterinary research
+SR728,stream,PHD_SANS,MA Sanskrit / IKS,mandatory,PG,Indic knowledge research
+SR729,stream,PHD_PE,M.P.Ed / M.Sc Sports Science,mandatory,PG,Sports science research
+SR730,stream,PHD_HOSP,MHM / MBA Hospitality,mandatory,PG,Hospitality policy research
+SR731,stream,PHD_JOUR,MA Journalism / Mass Comm,mandatory,PG,Media research
+SR732,stream,PHD_MUSIC,MA Music,mandatory,PG,Music research
+SR733,stream,PHD_LANG,MA Punjabi / Hindi,mandatory,PG,Language research
+SR734,stream,PHD_DENTAL,MDS,mandatory,PG,Dental research
+SR735,stream,PHD_ANAT,MD / MS Medical,mandatory,PG,Medical anatomy research
+SR736,stream,PHD_PHYSIO,MD / MS Medical,mandatory,PG,Physiology research
+SR737,stream,PHD_BOT,M.Sc Botany,mandatory,PG,Botanical research
+SR738,stream,PHD_ZOO,M.Sc Zoology,mandatory,PG,Zoology research
+SR739,stream,PHD_NEURO,M.Sc / MD Neuroscience,mandatory,PG,Neuro research
+SR740,stream,PHD_BIOINFO,M.Sc / M.Tech Bioinformatics,mandatory,PG,Bioinformatics research
+SR741,stream,PHD_IT,M.Tech / MCA / M.Sc IT,mandatory,PG,Advanced IT research

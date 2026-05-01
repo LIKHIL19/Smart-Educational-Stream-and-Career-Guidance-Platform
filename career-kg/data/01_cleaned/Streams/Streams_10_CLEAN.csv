@@ -1,0 +1,60 @@
+stream_id,stream_name,stage_id,stream_category,stream_group,core_subjects,typical_outcomes,progression_type,is_terminal,stage_id_canonical
+MPC,MPC (Maths-Physics-Chemistry),S1,academic,Science,Maths; Physics; Chemistry,Engineering; IT,higher_education,no,S10
+BIPC,BiPC (Biology-Physics-Chemistry),S1,academic,Science,Biology; Physics; Chemistry,Medicine; Biotech,higher_education,no,S10
+PCMB,PCMB,S1,academic,Science,Physics; Chemistry; Maths; Biology,Engineering; Medical,higher_education,no,S10
+PCMC,PCMC,S1,academic,Science,Physics; Chemistry; Maths; Computer Science,Software; IT,higher_education,no,S10
+PCME,PCME,S1,academic,Science,Physics; Chemistry; Maths; Electronics,Electronics Engineering,higher_education,no,S10
+BIO_MATH_TN,Biology-Maths Group (TN),S1,academic,Science,Biology; Maths; Physics; Chemistry,Medicine; Biotech,higher_education,no,S10
+CS_GROUP_TN,Computer Science Group (TN),S1,academic,Science,Computer Science; Maths; Physics; Chemistry,IT; Engineering,higher_education,no,S10
+CEC,CEC,S1,academic,Commerce,Civics; Economics; Commerce,Business; Law,higher_education,no,S10
+MEC,MEC,S1,academic,Commerce,Maths; Economics; Commerce,Finance; Economics,higher_education,no,S10
+MEA,MEA,S1,academic,Commerce,Maths; Economics; Accountancy,Banking; Statistics,higher_education,no,S10
+HEC,HEC,S1,academic,Arts,History; Economics; Civics,Civil Services,higher_education,no,S10
+CED,CED,S1,academic,Arts,Civics; Economics; History,Governance; Policy,higher_education,no,S10
+COM_TN,Commerce Group (TN),S1,academic,Commerce,Commerce; Accountancy; Economics; Business Maths,CA; B.Com,higher_education,no,S10
+COM_CS,Commerce with Computer Science,S1,academic,Commerce,Accountancy; Economics; Business Studies; Computer Science,IT-Commerce,higher_education,no,S10
+COM_STATS,Commerce with Statistics,S1,academic,Commerce,Accountancy; Business Studies; Statistics; Economics,Analytics,higher_education,no,S10
+ARTS_TN,Arts/Humanities Group (TN),S1,academic,Arts,History; Economics; Political Science; Sociology,Law; Teaching,higher_education,no,S10
+LANG_HUM,Languages + Humanities,S1,academic,Arts,Languages; History; Economics; Political Science,Civil Services,higher_education,no,S10
+CAHC,CAHC,S1,academic,Arts,Computer Science; Accountancy; History; Civics,Hybrid Careers,higher_education,no,S10
+VOC_ITES,Vocational ITES (TN-108),S1,vocational,Skill,IT Skills,Software Support; BPO,job,yes,S10
+VOC_OFFICE,Vocational Office Secretary (TN-134),S1,vocational,Skill,Typing; Shorthand,Admin Jobs,job,yes,S10
+VOC_MACH,Vocational General Machinist (TN-124),S1,vocational,Technical,Machine Tools,Manufacturing Jobs,job,yes,S10
+VOC_ELEC,Vocational Electronics (TN-126),S1,vocational,Technical,Circuits; Repairs,Technician Roles,job,yes,S10
+VOC_HOME,Vocational Home Science,S1,vocational,Skill,Nutrition; Child Care,Domestic Skills,job,yes,S10
+DESIGN,Design / Fine Arts,S1,academic,Arts,Art; Graphics; Languages,Design; Animation,higher_education,no,S10
+DIP_MECH,Diploma Mechanical Engineering,S1,vocational,Technical,Machines; Manufacturing,Factory Jobs; B.Tech Lateral,both,no,S10
+DIP_CIVIL,Diploma Civil Engineering,S1,vocational,Technical,Construction; Surveying,Infrastructure Roles,both,no,S10
+DIP_EE,Diploma Electrical Engineering,S1,vocational,Technical,Power Systems,Electrical Roles,both,no,S10
+DIP_CS,Diploma Computer Science,S1,vocational,Technical,Programming; Networks,IT Jobs,both,no,S10
+DIP_ECE,Diploma Electronics & Communication,S1,vocational,Technical,Circuits; Telecom,Hardware Tech,both,no,S10
+DIP_AUTO,Diploma Automobile Engineering,S1,vocational,Technical,Vehicles; Repairs,Auto Service,both,no,S10
+DIP_HM,Diploma Hotel Management,S1,vocational,Skill,Hospitality,Tourism Jobs,job,yes,S10
+DIP_FASHION,Diploma Fashion Designing,S1,vocational,Skill,Garments; Styling,Apparel Industry,job,yes,S10
+DIP_PARAMED,Diploma Nursing/Paramedical,S1,vocational,Medical,Medical Assistance,Healthcare,job,yes,S10
+DIP_ANIM,Diploma Animation & VFX,S1,vocational,Skill,Graphics; 3D Modeling,Media,job,yes,S10
+DIP_DM,Diploma Digital Marketing,S1,vocational,Skill,SEO; Social Media,Online Business,job,yes,S10
+DIP_GRAPHIC,Diploma Graphic Designing,S1,vocational,Skill,Photoshop; Layouts,Advertising,job,yes,S10
+DIP_PHOTO,Diploma Photography,S1,vocational,Skill,Camera; Editing,Freelance,job,yes,S10
+DIP_WEB,Diploma Web Development,S1,vocational,Skill,Web Coding,Web Designer,job,yes,S10
+DLED,Diploma Elementary Education (D.El.Ed),S1,vocational,Education,Teaching Basics,Primary Teacher,job,yes,S10
+ITI_FITTER,ITI Fitter,S1,vocational,Technical,Assembly; Tools,Industrial Jobs,job,yes,S10
+ITI_ELEC,ITI Electrician,S1,vocational,Technical,Wiring; Repairs,Electrical Work,job,yes,S10
+ITI_WELDER,ITI Welder,S1,vocational,Technical,Welding,Fabrication,job,yes,S10
+ITI_PLUMB,ITI Plumber,S1,vocational,Technical,Plumbing,Maintenance,job,yes,S10
+ITI_DIESEL,ITI Mechanic Diesel,S1,vocational,Technical,Engine Repair,Transport,job,yes,S10
+ITI_MOTOR,ITI Mechanic Motor Vehicle,S1,vocational,Technical,Auto Service,Garages,job,yes,S10
+ITI_TURNER,ITI Turner,S1,vocational,Technical,Lathe Machining,Workshops,job,yes,S10
+ITI_CARP,ITI Carpenter,S1,vocational,Technical,Woodwork,Construction,job,yes,S10
+ITI_RAC,ITI Refrigeration & AC Technician,S1,vocational,Technical,Cooling Systems,Service Industry,job,yes,S10
+ITI_DRA_CIV,ITI Draughtsman Civil,S1,vocational,Technical,Blueprints; Surveying,Architecture Support,job,yes,S10
+ITI_DRA_MECH,ITI Draughtsman Mechanical,S1,vocational,Technical,CAD Designs,Engineering Support,job,yes,S10
+MERCHANT,Merchant Navy GP Rating,S1,vocational,Defence,Ship Operations,Seafaring,job,yes,S10
+NDA,NDA,S1,competitive,Defence,Defence Training,Armed Forces,job,yes,S10
+NSQF_RETAIL,NSQF Retail,S1,vocational,Skill,Sales Skills,Retail Jobs,job,yes,S10
+NSQF_BANK,NSQF Banking & Financial Services,S1,vocational,Finance,Accounts; Loans,Finance Assistant,job,yes,S10
+NSQF_AGRI,NSQF Agriculture,S1,vocational,Agriculture,Farming Tech,Rural Jobs,job,yes,S10
+NSQF_HEALTH,NSQF Health Care,S1,vocational,Medical,Basic Nursing,Hospitals,job,yes,S10
+PMKVY_TAILOR,PMKVY/MSME Tailoring,S1,vocational,Skill,Stitching,Garment Making,job,yes,S10
+PMKVY_BEAUTY,PMKVY/MSME Beauty & Wellness,S1,vocational,Skill,Salon Skills,Cosmetology,job,yes,S10
+PMKVY_DRIVE,PMKVY/MSME Driving,S1,vocational,Skill,Vehicle Driving,Logistics,job,yes,S10

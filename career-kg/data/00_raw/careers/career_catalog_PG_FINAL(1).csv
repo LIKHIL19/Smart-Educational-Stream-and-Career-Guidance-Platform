@@ -1,0 +1,93 @@
+career_id,career_name,career_category,related_streams,typical_duties,required_skills,recommended_education_path,job_type,is_government_role,future_growth_outlook,work_environment,difficulty_level
+PG_001,Senior Software Architect,IT Leadership,IT,Enterprise system architecture and governance,System design;technical leadership,M.Tech/M.S plus experience,Full-time,No,High,Office,High
+PG_002,AI Research Lead,AI and Research,Computer Science,Machine learning research leadership,Advanced ML;mathematics,PhD AI or ML,Full-time,No,High,Research lab,High
+PG_003,Data Science Manager,Analytics Leadership,Data Science,Analytics team leadership,Data strategy;management,M.Sc or MBA plus experience,Full-time,No,High,Office,High
+PG_004,Cybersecurity Head,IT Security Leadership,IT,Enterprise security operations,Cyber risk leadership,M.Tech or certifications plus experience,Full-time,No,High,SOC or Office,High
+PG_005,Cloud Solutions Architect,Cloud Architecture,IT,Multi cloud strategy design,Cloud architecture,M.Tech or B.Tech plus experience,Full-time,No,High,Office,High
+PG_006,Investment Banking Director,Finance Leadership,Commerce,Mergers and acquisitions deal leadership,Financial structuring,MBA Finance,Full-time,No,High,Office,High
+PG_007,Strategy Consultant,Management Consulting,Management,Enterprise transformation initiatives,Strategic analysis,MBA plus consulting experience,Full-time,No,High,Client site,High
+PG_008,Chief Marketing Officer,Executive Leadership,Management,Brand and growth strategy ownership,Marketing leadership,MBA Marketing,Full-time,No,High,Office,High
+PG_009,HR Director,HR Leadership,Management,Talent and culture strategy,HR strategy,MBA HR,Full-time,No,High,Office,High
+PG_010,Finance Controller,Finance and Accounting,Commerce,Financial reporting and controls,Accounting leadership,CA or MBA,Full-time,No,High,Office,High
+PG_011,Chief Operating Officer,Executive Leadership,Management,Operations optimization,Operational leadership,MBA,Full-time,No,High,Office,High
+PG_012,Legal Counsel,Corporate Legal,Law,In house legal advisory,Corporate law,LLM or LLB plus experience,Full-time,No,High,Office,High
+PG_013,Research Director,Scientific Leadership,Science,Research program leadership,Research strategy,PhD,Full-time,Yes,High,Lab or University,High
+PG_014,Dean or Professor,Academic Leadership,Any,Academic administration,Academic governance,PhD,Full-time,Yes,Stable,University,High
+PG_015,Hospital CEO,Healthcare Leadership,Management,Hospital chain management,Healthcare leadership,MHA or MBA Healthcare,Full-time,No,High,Hospital,High
+PG_016,Pharma R and D Head,Pharmaceutical Research,Pharmacy,Drug discovery leadership,Research strategy,PhD Pharmacy,Full-time,No,High,R and D lab,High
+PG_017,Policy Advisor,Public Policy,Arts,Policy formulation,Policy analysis,MPP or PhD,Full-time,Yes,High,Office,High
+PG_018,Economist,Economics and Policy,Economics,Economic forecasting,Econometrics,PhD Economics,Full-time,Yes,High,Research office,High
+PG_019,Actuarial Consultant,Insurance and Risk,Commerce,Risk modeling advisory,Advanced actuarial skills,Actuarial Fellowship,Full-time,No,High,Office,High
+PG_020,Forensic Accounting Expert,Financial Investigation,Commerce,Fraud investigation,Forensic audit,CA or CFE,Full-time,No,High,Office,High
+PG_021,Surgical Specialist,Medical Specialist,Medical,Advanced surgical procedures,Clinical mastery,MS or MCh,Full-time,No,High,Hospital,High
+PG_022,Radiology Consultant,Medical Specialist,Medical,Diagnostic imaging leadership,Imaging expertise,MD Radiology,Full-time,No,High,Hospital,High
+PG_023,Public Health Director,Public Health Leadership,Medical,Disease control programs,Public health strategy,MPH or MD,Full-time,Yes,High,Government office,High
+PG_024,Medical Superintendent,Hospital Administration,Medical,Clinical administration,Hospital operations,MD or MHA,Full-time,Yes,Stable,Hospital,High
+PG_025,Venture Capital Analyst,Investment Analysis,Commerce,Startup evaluation,Valuation,MBA Finance,Full-time,No,High,Office,High
+PG_026,Private Equity Manager,Investment Management,Commerce,Portfolio management,Financial analysis,MBA Finance,Full-time,No,High,Office,High
+PG_027,Hedge Fund Manager,Capital Markets,Commerce,Trading strategies,Quantitative finance,MBA or PhD,Full-time,No,High,Office,High
+PG_028,Quantitative Analyst,Quant Finance,Mathematics,Algorithmic trading,Statistics;coding,Masters or PhD Quant,Full-time,No,High,Office,High
+PG_029,Risk Management Director,Enterprise Risk,Commerce,Enterprise risk frameworks,Risk governance,MBA or FRM,Full-time,No,High,Office,High
+PG_030,Compliance Director,Regulatory Affairs,Commerce,Regulatory oversight,Compliance law,MBA or LLM,Full-time,No,High,Office,High
+PG_031,ESG Consultant,Sustainability,Science,ESG reporting,Sustainability strategy,MBA or Environmental Science,Full-time,No,High,Office,High
+PG_032,Digital Transformation Head,Technology Leadership,IT,Enterprise technology modernization,Digital strategy,MBA or Engineering,Full-time,No,High,Office,High
+PG_033,Chief Product Officer,Product Leadership,IT,Product roadmap ownership,Product strategy,MBA or B.Tech,Full-time,No,High,Office,High
+PG_034,Engineering VP,Engineering Leadership,Engineering,Technology team leadership,Engineering management,M.Tech plus experience,Full-time,No,High,Office,High
+PG_035,Supply Chain Director,Supply Chain Leadership,Management,Global logistics strategy,Supply chain leadership,MBA Operations,Full-time,No,High,Office,High
+PG_036,Procurement Director,Sourcing Leadership,Management,Strategic sourcing,Vendor negotiation,MBA,Full-time,No,High,Office,High
+PG_037,Real Estate Portfolio Manager,Real Estate Finance,Management,Property investment management,Investment analysis,MBA Finance,Full-time,No,High,Office,High
+PG_038,Infrastructure Project Director,Infrastructure Leadership,Civil,Mega project execution,Project leadership,M.Tech or MBA,Full-time,Yes,High,Site or Office,High
+PG_039,Urban Development Consultant,Urban Planning,Planning,Smart city planning,Urban policy,M.Plan or PhD,Full-time,Yes,High,Office,High
+PG_040,Media House CEO,Media Leadership,Management,Media business strategy,Executive leadership,MBA,Full-time,No,High,Office,High
+PG_041,Film Production Head,Entertainment Finance,Arts,Film financing,Production leadership,Film degree or MBA,Full-time,No,High,Studio,High
+PG_042,Music Label Executive,Music Business,Arts,Artist management,Music business management,MBA,Full-time,No,High,Office,High
+PG_043,Luxury Brand Director,Luxury Management,Management,Brand leadership,Luxury brand strategy,MBA,Full-time,No,High,Office,High
+PG_044,Hospitality Chain CEO,Hospitality Leadership,Management,Global hotel operations,Hospitality leadership,MBA Hospitality,Full-time,No,High,Corporate office,High
+PG_045,Airline Operations Director,Aviation Leadership,Aviation,Flight network strategy,Aviation operations,MBA Aviation,Full-time,No,High,Airport HQ,High
+PG_046,Port Authority Manager,Maritime Operations,Marine,Port terminal management,Port operations,MBA or Marine Engineering,Full-time,Yes,High,Port,High
+PG_047,Nuclear Plant Director,Nuclear Operations,Nuclear Engineering,Reactor safety leadership,Nuclear engineering,PhD or M.Tech,Full-time,Yes,High,Plant,High
+PG_048,Space Program Manager,Aerospace Leadership,Aerospace,Satellite mission management,Mission planning,M.Tech or PhD,Full-time,Yes,High,Space center,High
+PG_049,Defense R and D Director,Defense Research,Engineering,Weapons R and D oversight,Defense systems,PhD,Full-time,Yes,High,Research lab,High
+PG_050,Diplomatic Service Officer,Foreign Service,Arts,International diplomacy,Foreign policy,IFS Exam,Full-time,Yes,High,Embassies,High
+PG_051,Central Bank Executive,Monetary Policy,Economics,Policy formulation,Macroeconomics,Masters or PhD,Full-time,Yes,High,Central bank,High
+PG_052,Stock Exchange Regulator,Market Regulation,Commerce,Market oversight,Capital markets law,SEBI selection,Full-time,Yes,High,Office,High
+PG_053,Judicial Services,Judiciary,Law,Judicial adjudication,Constitutional law,Judicial exam,Full-time,Yes,High,Court,High
+PG_054,Chief Risk Officer,Executive Risk,Commerce,Enterprise risk strategy,Risk leadership,MBA or FRM,Full-time,No,High,Office,High
+PG_055,Chief Compliance Officer,Executive Compliance,Commerce,Global compliance,Regulatory governance,MBA or LLM,Full-time,No,High,Office,High
+PG_056,Chief Information Security Officer,Cyber Leadership,IT,Security architecture,Cybersecurity leadership,M.Tech plus experience,Full-time,No,High,Office,High
+PG_057,Chief Data Officer,Data Leadership,IT,Data governance,Data strategy,Masters plus experience,Full-time,No,High,Office,High
+PG_058,Chief Sustainability Officer,ESG Leadership,Science,ESG integration,Sustainability governance,MBA Sustainability,Full-time,No,High,Office,High
+PG_059,Global Head of Innovation,Innovation Leadership,Engineering,R and D portfolio management,Innovation strategy,PhD or MBA,Full-time,No,High,Office,High
+PG_060,Managing Partner,Professional Services,Management,Firm leadership,Executive management,MBA or CA,Full-time,No,High,Office,High
+PG_061,Portfolio Fund Manager,Asset Management,Commerce,Multi asset investing,Portfolio strategy,MBA Finance,Full-time,No,High,Office,High
+PG_062,Head of Mergers and Acquisitions,Corporate Finance,Commerce,Deal execution,M and A strategy,MBA or CA,Full-time,No,High,Office,High
+PG_063,Turnaround Specialist,Corporate Restructuring,Management,Distressed asset revival,Restructuring strategy,MBA,Contract,No,High,Client site,High
+PG_064,Private Jet Operations Director,Aviation Luxury,Aviation,Charter operations management,Aviation management,MBA Aviation,Full-time,No,Moderate,Airport HQ,High
+PG_065,Luxury Yacht Captain,Maritime Elite,Marine,Vessel command,Navigation mastery,Master Mariner,Full-time,No,Moderate,Ship,High
+PG_066,International Arbitration Counsel,Global Legal,Law,International dispute resolution,Arbitration law,LLM,Full-time,No,High,Office,High
+PG_067,Supreme Court Advocate,Constitutional Law,Law,Apex court litigation,Advanced advocacy,LLM plus AOR exam,Full-time,No,High,Court,High
+PG_068,Anti Trust Regulator,Competition Law,Law,Market competition enforcement,Competition law,Selection exam,Full-time,Yes,High,Office,High
+PG_069,Chief Medical Officer,Healthcare Policy,Medical,Medical governance,Clinical leadership,MD,Full-time,No,High,Office or Hospital,High
+PG_070,Drug Regulatory Affairs Head,Pharma Regulation,Pharmacy,Drug approvals,Regulatory law,PhD or M.Pharm,Full-time,No,High,Office,High
+PG_071,Clinical Trial Director,Clinical Research,Medical,Clinical trials oversight,Trial governance,PhD or MD,Full-time,No,High,Hospital or Office,High
+PG_072,Epidemic Intelligence Officer,Public Health Surveillance,Medical,Disease intelligence,Data epidemiology,MD or MPH,Full-time,Yes,High,Field or Office,High
+PG_073,Global Health Policy Advisor,Global Health,Medical,International health policy,Health diplomacy,PhD or MPH,Full-time,Yes,High,International office,High
+PG_074,Nuclear Medicine Specialist,Medical Specialist,Medical,Radioisotope therapy,Advanced nuclear medicine,DM Nuclear Medicine,Full-time,No,High,Hospital,High
+PG_075,Transplant Surgeon,Medical Specialist,Medical,Organ transplant procedures,Advanced surgery,MCh,Full-time,No,High,Hospital,High
+PG_076,Robotics Surgery Lead,Advanced Surgery,Medical,Robotic surgical programs,Robotic surgery,MCh plus robotics training,Full-time,No,High,Hospital,High
+PG_077,Chief Academic Officer,Academic Leadership,Education,Curriculum leadership,Academic governance,PhD,Full-time,Yes,High,University,High
+PG_078,Vice Chancellor,University Leadership,Education,Institution leadership,Academic administration,PhD,Full-time,Yes,High,University,High
+PG_079,Nobel Laureate Researcher,Elite Research,Science,Frontier science research,Scientific excellence,PhD,Full-time,No,Exceptional,Research institute,Extreme
+PG_080,TED Fellow,Thought Leadership,Any,Global innovation advocacy,Thought leadership,Selection based,Contract,No,Exceptional,Global forums,High
+PG_081,World Economic Forum Young Leader,Global Policy Leadership,Any,Global policy engagement,Leadership,Selection based,Contract,No,Exceptional,Global forums,High
+PG_082,Rhodes Scholar,Academic Excellence,Any,Oxford research leadership,Academic excellence,Selection based,Contract,No,Exceptional,University,High
+PG_083,Chief Evangelist,Tech Advocacy,IT,Product vision promotion,Communication;strategy,MBA or Engineering,Full-time,No,High,Office,High
+PG_084,Futurist Consultant,Strategic Foresight,Management,Trend forecasting,System thinking,Masters plus experience,Contract,No,High,Office,High
+PG_085,Quantum Computing Lead,Quantum Technology,Physics,Quantum systems research,Quantum mechanics,PhD Physics or CS,Full-time,No,High,Research lab,Extreme
+PG_086,Space Commercialization Director,Space Economy,Aerospace,Satellite business strategy,Space business,MBA or Aerospace,Full-time,No,High,Office,High
+PG_087,Deep Sea Exploration Director,Ocean Research,Marine,Ocean resource mapping,Marine systems,PhD Marine Science,Full-time,Yes,High,Research vessel,Extreme
+PG_088,Antarctic Research Station Head,Polar Research,Science,Polar science leadership,Extreme operations management,PhD,Full-time,Yes,High,Polar station,Extreme
+PG_089,Chief Wildlife Warden,Forest Administration,Forestry,Wildlife enforcement,Conservation law,IFS Exam,Full-time,Yes,Stable,Forest regions,High
+PG_090,UNESCO World Heritage Director,Cultural Preservation,Arts,Heritage site management,Heritage policy,Masters or PhD,Full-time,Yes,High,Global sites,High
+PG_091,Arctic Council Science Advisor,Climate Policy,Science,Polar climate advisory,Climate science,PhD,Contract,Yes,High,International forums,High
+PG_092,Global Seed Vault Curator,Agricultural Heritage,Agriculture,Seed conservation,Genetics;preservation,PhD Agriculture or Biology,Full-time,Yes,High,Secure facility,High

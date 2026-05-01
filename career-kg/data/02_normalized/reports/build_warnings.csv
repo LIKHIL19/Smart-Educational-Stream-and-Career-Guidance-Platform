@@ -1,0 +1,8 @@
+entity,reason,file
+Subject,No stream_id column; cannot create edges,Subjects_10_CLEAN.csv
+Subject,No stream_id column; cannot create edges,Subjects_12_CLEAN.csv
+Subject,No stream_id column; cannot create edges,Subjects_diploma_CLEAN.csv
+Subject,No stream_id column; cannot create edges,Subjects_pg_CLEAN.csv
+Subject,No stream_id column; cannot create edges,Subjects_phd_CLEAN.csv
+Subject,No stream_id column; cannot create edges,Subjects_ug_CLEAN.csv
+Subject,No stream_id column; cannot create edges,Subjects_vocationals_CLEAN.csv

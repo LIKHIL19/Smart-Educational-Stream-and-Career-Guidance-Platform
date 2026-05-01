@@ -1,8 +1,0 @@
-stage_id,stage_name,level,qualification_type,terminal,age_range
-S10,Secondary School (Class 10),1,school,no,14 - 16
-S12,Higher Secondary (Class 12),2,school,no,16 - 18
-DIP,Polytechnic Diploma,2,diploma,no,15 - 19
-ITI,Vocational / ITI,2,certificate,yes,15 - 18
-UG,Undergraduate (Bachelor's),3,undergraduate,no,18 - 22
-PG,Postgraduate (Master's),4,postgraduate,no,21 - 25
-PHD,Doctorate (PhD),5,postgraduate,yes,24 - 30

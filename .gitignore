@@ -1,19 +1,52 @@
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-env/
-venv/
-ENV/
-.venv
 *.egg-info/
 dist/
 build/
-.DS_Store
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Environment and local config
 .env
-*.log
+.env.*
+!.env.example
+
+# IDE and OS files
+.DS_Store
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Logs and generated reports
+*.log
+cross_validation_terminal_output.txt
+app/outputs/
+
+# Datasets, raw documents, processed artifacts, and local vector stores
+career-kg/data/
+career-rag/data/
+**/data/raw/
+**/data/processed/
+**/data/chroma/
+**/data/raw_pdfs/
+*.pdf
+*.csv
+*.xls
+*.xlsx
+*.jsonl
+*.sqlite
+*.sqlite3
+*.bin
+*.pickle
+
+# Local app/runtime state
+frontend/users.json

@@ -39,10 +39,8 @@ career-rag/data/
 **/data/chroma/
 **/data/raw_pdfs/
 *.pdf
-*.csv
 *.xls
 *.xlsx
-*.jsonl
 *.sqlite
 *.sqlite3
 *.bin
@@ -50,3 +48,9 @@ career-rag/data/
 
 # Local app/runtime state
 frontend/users.json
+
+# Allow specific evaluation dataset
+!app/data/career_guidance_eval_queries.csv
+
+# Git attributes
+.gitattributes

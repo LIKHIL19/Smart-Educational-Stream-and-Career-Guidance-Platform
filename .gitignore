@@ -30,7 +30,6 @@ ENV/
 *.log
 cross_validation_terminal_output.txt
 app/outputs/
-
 # Datasets, raw documents, processed artifacts, and local vector stores
 career-kg/data/
 career-rag/data/
